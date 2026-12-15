@@ -68,6 +68,19 @@ uv run python -m serdes_flow.design_viewer --open
 
 Simulator & PDK paths are configured in [config/pdk.toml](config/pdk.toml) and [config/tools.toml](config/tools.toml) with portable environment-variable & git-ignored `config/local.toml` overrides (see [config/local.toml.example](config/local.toml.example)). Contributor conventions and the reusable cross-project migration playbook are documented in [AGENTS.md](AGENTS.md), [docs/README.md](docs/README.md), and [docs/overview/template_playbook.md](docs/overview/template_playbook.md).
 
+## Auto-Generated Xschem Schematics (12/12 SVS Verified)
+
+All **12 core 5 Gb/s SKY130 SerDes SPICE blocks** in this repository (`2,043` flattened devices, `122` `.sch`, `114` `.sym`, `12` `xschemrc`, up to `32`-module `ldo_hv18` and `962`-device `28`-module `pi_v4_5g`) can be converted into drillable **Xschem** projects with **`12/12` `1-WL SVS` structural equivalence** via [`why250/cktir`](https://github.com/why250/cktir):
+
+```bash
+pip install "cktir[eda]"
+git clone https://github.com/why250/cktir.git
+python cktir/examples/cross_eda_migration_showcase/materialize_serdes_xschem.py --serdes-repo . -o ./out_xschem --zip ./serdes_sky130_xschem.zip
+```
+
+- **Zero-Install Interactive Schematic Preview:** [SKY130 SerDes 5G (`12/12`) → Xschem Live Demo](https://why250.github.io/cktir-flow/serdes_xschem_12x12.html)
+- **Prebuilt Xschem Bundle (1-Click Download):** [`serdes_sky130_xschem.zip` (Latest `cktir` Release)](https://github.com/why250/cktir/releases/latest/download/serdes_sky130_xschem.zip)
+
 ## Documentation Map
 
 | Topic | Entry Point |
