@@ -1,0 +1,1509 @@
+{
+  "module_name": "lf_5g_prog_pdk",
+  "branches": [],
+  "mirrors": [],
+  "places": [
+    {
+      "ref": "Xcp",
+      "orient": "R0",
+      "at": [
+        80,
+        260
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xr0",
+      "orient": "R90",
+      "at": [
+        160,
+        120
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xr1",
+      "orient": "R90",
+      "at": [
+        360,
+        120
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xr2",
+      "orient": "R90",
+      "at": [
+        560,
+        120
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xr3s",
+      "orient": "R90",
+      "at": [
+        760,
+        120
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xtg0_p",
+      "orient": "R270",
+      "at": [
+        610,
+        220
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xtg0_n",
+      "orient": "R90",
+      "at": [
+        610,
+        310
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xtg1_p",
+      "orient": "R270",
+      "at": [
+        970,
+        220
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xtg1_n",
+      "orient": "R90",
+      "at": [
+        970,
+        310
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xtg2_p",
+      "orient": "R270",
+      "at": [
+        1310,
+        220
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xtg2_n",
+      "orient": "R90",
+      "at": [
+        1310,
+        310
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xr3",
+      "orient": "R90",
+      "at": [
+        160,
+        40
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xc3",
+      "orient": "R0",
+      "at": [
+        280,
+        40
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xci_m0",
+      "orient": "R0",
+      "at": [
+        1380,
+        120
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xci_m1",
+      "orient": "R0",
+      "at": [
+        1480,
+        120
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xci_m2",
+      "orient": "R0",
+      "at": [
+        1580,
+        120
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xci_m3",
+      "orient": "R0",
+      "at": [
+        1680,
+        120
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xci_c0",
+      "orient": "R0",
+      "at": [
+        1780,
+        120
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xci_c1",
+      "orient": "R0",
+      "at": [
+        1880,
+        120
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xci_c2",
+      "orient": "R0",
+      "at": [
+        1980,
+        120
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xci_c3",
+      "orient": "R0",
+      "at": [
+        2080,
+        120
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xn00_pa",
+      "orient": "R0",
+      "at": [
+        380,
+        500
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xn00_pb",
+      "orient": "R0",
+      "at": [
+        380,
+        580
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xn00_na",
+      "orient": "R0",
+      "at": [
+        360,
+        680
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xn00_nb",
+      "orient": "R0",
+      "at": [
+        440,
+        680
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xib00_p",
+      "orient": "R0",
+      "at": [
+        540,
+        540
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xib00_n",
+      "orient": "R0",
+      "at": [
+        540,
+        680
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xinv0_p",
+      "orient": "R0",
+      "at": [
+        640,
+        540
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xinv0_n",
+      "orient": "R0",
+      "at": [
+        640,
+        680
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xn01_pa",
+      "orient": "R0",
+      "at": [
+        740,
+        500
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xn01_pb",
+      "orient": "R0",
+      "at": [
+        740,
+        580
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xn01_nb",
+      "orient": "R0",
+      "at": [
+        720,
+        680
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xn01_na",
+      "orient": "MY",
+      "at": [
+        800,
+        680
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xib01_p",
+      "orient": "R0",
+      "at": [
+        920,
+        540
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xib01_n",
+      "orient": "R0",
+      "at": [
+        920,
+        680
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xinv1_p",
+      "orient": "R0",
+      "at": [
+        1020,
+        540
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xinv1_n",
+      "orient": "R0",
+      "at": [
+        1020,
+        680
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xn10_pa",
+      "orient": "R0",
+      "at": [
+        1120,
+        500
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xn10_pb",
+      "orient": "MY",
+      "at": [
+        1120,
+        580
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xn10_na",
+      "orient": "R0",
+      "at": [
+        1100,
+        680
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xn10_nb",
+      "orient": "R0",
+      "at": [
+        1180,
+        680
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xib10_p",
+      "orient": "R0",
+      "at": [
+        1260,
+        540
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xib10_n",
+      "orient": "R0",
+      "at": [
+        1260,
+        680
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    }
+  ],
+  "rails": [],
+  "routes": [
+    {
+      "net": "m00",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Xn00_pa",
+          "D"
+        ],
+        [
+          "Xn00_pb",
+          "S"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 10,
+      "max_bends": 8,
+      "label": false
+    },
+    {
+      "net": "m01",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Xn01_pa",
+          "D"
+        ],
+        [
+          "Xn01_pb",
+          "S"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 10,
+      "max_bends": 8,
+      "label": false
+    },
+    {
+      "net": "m10",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Xn10_pa",
+          "D"
+        ],
+        [
+          "Xn10_pb",
+          "S"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 10,
+      "max_bends": 8,
+      "label": false
+    },
+    {
+      "net": "rz0_b",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Xinv0_n",
+          "D"
+        ],
+        [
+          "Xinv0_p",
+          "D"
+        ],
+        [
+          "Xn01_nb",
+          "G"
+        ],
+        [
+          "Xn01_pb",
+          "G"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 10,
+      "max_bends": 8,
+      "label": false
+    },
+    {
+      "net": "rz1_b",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Xinv1_n",
+          "D"
+        ],
+        [
+          "Xinv1_p",
+          "D"
+        ],
+        [
+          "Xn10_na",
+          "G"
+        ],
+        [
+          "Xn10_pa",
+          "G"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 10,
+      "max_bends": 8,
+      "label": false
+    },
+    {
+      "net": "s00_b",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Xib00_n",
+          "D"
+        ],
+        [
+          "Xib00_p",
+          "D"
+        ],
+        [
+          "Xtg0_p",
+          "G"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 10,
+      "max_bends": 8,
+      "label": false
+    },
+    {
+      "net": "s01_b",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Xib01_n",
+          "D"
+        ],
+        [
+          "Xib01_p",
+          "D"
+        ],
+        [
+          "Xtg1_p",
+          "G"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 10,
+      "max_bends": 8,
+      "label": false
+    },
+    {
+      "net": "s10_b",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Xib10_n",
+          "D"
+        ],
+        [
+          "Xib10_p",
+          "D"
+        ],
+        [
+          "Xtg2_p",
+          "G"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 10,
+      "max_bends": 8,
+      "label": false
+    },
+    {
+      "net": "t0",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Xr0",
+          "N"
+        ],
+        [
+          "Xr1",
+          "P"
+        ],
+        [
+          "Xtg0_n",
+          "D"
+        ],
+        [
+          "Xtg0_p",
+          "D"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 10,
+      "max_bends": 8,
+      "label": false
+    },
+    {
+      "net": "t1",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Xr1",
+          "N"
+        ],
+        [
+          "Xr2",
+          "P"
+        ],
+        [
+          "Xtg1_n",
+          "D"
+        ],
+        [
+          "Xtg1_p",
+          "D"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 10,
+      "max_bends": 8,
+      "label": false
+    },
+    {
+      "net": "t2",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Xr2",
+          "N"
+        ],
+        [
+          "Xr3s",
+          "P"
+        ],
+        [
+          "Xtg2_n",
+          "D"
+        ],
+        [
+          "Xtg2_p",
+          "D"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 10,
+      "max_bends": 8,
+      "label": false
+    },
+    {
+      "net": "vctrl",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Xr3",
+          "N"
+        ],
+        [
+          "Xc3",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 10,
+      "max_bends": 8,
+      "label": false
+    },
+    {
+      "net": "vctrl_cp",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Xr0",
+          "P"
+        ],
+        [
+          "Xr3",
+          "P"
+        ],
+        [
+          "Xcp",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 10,
+      "max_bends": 8,
+      "label": false
+    }
+  ],
+  "stubs": [
+    {
+      "ref": "Xinv0_n",
+      "pin": "G",
+      "net": "rz_sel0",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": true
+    },
+    {
+      "ref": "Xinv0_p",
+      "pin": "G",
+      "net": "rz_sel0",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn00_nb",
+      "pin": "G",
+      "net": "rz_sel0",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn00_pb",
+      "pin": "G",
+      "net": "rz_sel0",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn10_nb",
+      "pin": "G",
+      "net": "rz_sel0",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn10_pb",
+      "pin": "G",
+      "net": "rz_sel0",
+      "direction": "right",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xinv1_n",
+      "pin": "G",
+      "net": "rz_sel1",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": true
+    },
+    {
+      "ref": "Xinv1_p",
+      "pin": "G",
+      "net": "rz_sel1",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn00_na",
+      "pin": "G",
+      "net": "rz_sel1",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn00_pa",
+      "pin": "G",
+      "net": "rz_sel1",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn01_na",
+      "pin": "G",
+      "net": "rz_sel1",
+      "direction": "right",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn01_pa",
+      "pin": "G",
+      "net": "rz_sel1",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn00_na",
+      "pin": "D",
+      "net": "s00",
+      "direction": "up",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn00_nb",
+      "pin": "D",
+      "net": "s00",
+      "direction": "up",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn00_pb",
+      "pin": "D",
+      "net": "s00",
+      "direction": "down",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xib00_n",
+      "pin": "G",
+      "net": "s00",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xib00_p",
+      "pin": "G",
+      "net": "s00",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xtg0_n",
+      "pin": "G",
+      "net": "s00",
+      "direction": "down",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn01_na",
+      "pin": "D",
+      "net": "s01",
+      "direction": "up",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn01_nb",
+      "pin": "D",
+      "net": "s01",
+      "direction": "up",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn01_pb",
+      "pin": "D",
+      "net": "s01",
+      "direction": "down",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xib01_n",
+      "pin": "G",
+      "net": "s01",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xib01_p",
+      "pin": "G",
+      "net": "s01",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xtg1_n",
+      "pin": "G",
+      "net": "s01",
+      "direction": "down",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn10_na",
+      "pin": "D",
+      "net": "s10",
+      "direction": "up",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn10_nb",
+      "pin": "D",
+      "net": "s10",
+      "direction": "up",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xn10_pb",
+      "pin": "D",
+      "net": "s10",
+      "direction": "down",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xib10_n",
+      "pin": "G",
+      "net": "s10",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xib10_p",
+      "pin": "G",
+      "net": "s10",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xtg2_n",
+      "pin": "G",
+      "net": "s10",
+      "direction": "down",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xr3",
+      "pin": "N",
+      "net": "vctrl",
+      "direction": "right",
+      "length": 20,
+      "show_port_circle": true
+    },
+    {
+      "ref": "Xr0",
+      "pin": "P",
+      "net": "vctrl_cp",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": true
+    },
+    {
+      "ref": "Xr3s",
+      "pin": "N",
+      "net": "z",
+      "direction": "right",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xtg0_n",
+      "pin": "S",
+      "net": "z",
+      "direction": "right",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xtg0_p",
+      "pin": "S",
+      "net": "z",
+      "direction": "right",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xtg1_n",
+      "pin": "S",
+      "net": "z",
+      "direction": "right",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xtg1_p",
+      "pin": "S",
+      "net": "z",
+      "direction": "right",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xtg2_n",
+      "pin": "S",
+      "net": "z",
+      "direction": "right",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xtg2_p",
+      "pin": "S",
+      "net": "z",
+      "direction": "right",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xci_m0",
+      "pin": "P",
+      "net": "z",
+      "direction": "up",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xci_m1",
+      "pin": "P",
+      "net": "z",
+      "direction": "up",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xci_m2",
+      "pin": "P",
+      "net": "z",
+      "direction": "up",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xci_m3",
+      "pin": "P",
+      "net": "z",
+      "direction": "up",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xci_c0",
+      "pin": "G",
+      "net": "z",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xci_c1",
+      "pin": "G",
+      "net": "z",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xci_c2",
+      "pin": "G",
+      "net": "z",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    },
+    {
+      "ref": "Xci_c3",
+      "pin": "G",
+      "net": "z",
+      "direction": "left",
+      "length": 20,
+      "show_port_circle": false
+    }
+  ],
+  "markers": [
+    {
+      "ref": "Xinv0_p",
+      "pin": "S",
+      "net": "vdd",
+      "role": "power",
+      "direction": "up",
+      "length": 10
+    },
+    {
+      "ref": "Xinv1_p",
+      "pin": "S",
+      "net": "vdd",
+      "role": "power",
+      "direction": "up",
+      "length": 10
+    },
+    {
+      "ref": "Xn00_pa",
+      "pin": "S",
+      "net": "vdd",
+      "role": "power",
+      "direction": "up",
+      "length": 10
+    },
+    {
+      "ref": "Xib00_p",
+      "pin": "S",
+      "net": "vdd",
+      "role": "power",
+      "direction": "up",
+      "length": 10
+    },
+    {
+      "ref": "Xn01_pa",
+      "pin": "S",
+      "net": "vdd",
+      "role": "power",
+      "direction": "up",
+      "length": 10
+    },
+    {
+      "ref": "Xib01_p",
+      "pin": "S",
+      "net": "vdd",
+      "role": "power",
+      "direction": "up",
+      "length": 10
+    },
+    {
+      "ref": "Xn10_pa",
+      "pin": "S",
+      "net": "vdd",
+      "role": "power",
+      "direction": "up",
+      "length": 10
+    },
+    {
+      "ref": "Xib10_p",
+      "pin": "S",
+      "net": "vdd",
+      "role": "power",
+      "direction": "up",
+      "length": 10
+    },
+    {
+      "ref": "Xinv0_n",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xinv1_n",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xn00_na",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xn00_nb",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xib00_n",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xn01_na",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xn01_nb",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xib01_n",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xn10_na",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xn10_nb",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xib10_n",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xci_m0",
+      "pin": "N",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xci_m1",
+      "pin": "N",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xci_m2",
+      "pin": "N",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xci_m3",
+      "pin": "N",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xci_c0",
+      "pin": "D",
+      "net": "vss",
+      "role": "ground",
+      "direction": "up",
+      "length": 10
+    },
+    {
+      "ref": "Xci_c0",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xci_c1",
+      "pin": "D",
+      "net": "vss",
+      "role": "ground",
+      "direction": "up",
+      "length": 10
+    },
+    {
+      "ref": "Xci_c1",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xci_c2",
+      "pin": "D",
+      "net": "vss",
+      "role": "ground",
+      "direction": "up",
+      "length": 10
+    },
+    {
+      "ref": "Xci_c2",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xci_c3",
+      "pin": "D",
+      "net": "vss",
+      "role": "ground",
+      "direction": "up",
+      "length": 10
+    },
+    {
+      "ref": "Xci_c3",
+      "pin": "S",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xcp",
+      "pin": "N",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    },
+    {
+      "ref": "Xc3",
+      "pin": "N",
+      "net": "vss",
+      "role": "ground",
+      "direction": "down",
+      "length": 10
+    }
+  ],
+  "repeats": []
+}
