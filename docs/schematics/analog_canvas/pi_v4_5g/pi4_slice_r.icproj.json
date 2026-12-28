@@ -1,0 +1,2734 @@
+{
+  "schemaVersion": 93,
+  "id": "project-7041800c-67ce-492d-8c71-9a48efab728e",
+  "name": "pi4_slice_r",
+  "topDocumentId": "main",
+  "defaults": {
+    "instance": { "mirror": "none", "rotation": 0 },
+    "instancesByType": {},
+    "label": { "alignment": "middle", "locked": false, "rotation": 0 },
+    "routeLeg": { "mode": "manual" }
+  },
+  "documents": [
+    {
+      "id": "main",
+      "name": "dut",
+      "netlist": {
+        "formalParameters": [],
+        "name": "dut",
+        "terminals": [
+          {
+            "direction": "passive",
+            "id": "terminal-c52404e1225f1e30",
+            "interfaceInstanceIds": ["instance-3b8b487e-425a-4f82-ac01-4589dc4c4a92"],
+            "name": "ca",
+            "netId": "net-cell-pin-c52404e1225f1e30",
+            "signal": {
+              "expression": "ca",
+              "members": [
+                {
+                  "id": "signal-member-f48c33bbba6ae726",
+                  "name": "ca",
+                  "netId": "net-cell-pin-c52404e1225f1e30"
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-8fc0e41b0a62bac0",
+            "interfaceInstanceIds": ["instance-cb686dc3-044d-4032-b3cb-0a19edca15e3"],
+            "name": "cb",
+            "netId": "net-cell-pin-8fc0e41b0a62bac0",
+            "signal": {
+              "expression": "cb",
+              "members": [
+                {
+                  "id": "signal-member-81036da0d96c053e",
+                  "name": "cb",
+                  "netId": "net-cell-pin-8fc0e41b0a62bac0"
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-8f3b1e7811bdc525",
+            "interfaceInstanceIds": ["instance-89f805b7-e00d-4236-8a60-8f62f3b9dae1"],
+            "name": "f",
+            "netId": "net-cell-pin-8f3b1e7811bdc525",
+            "signal": {
+              "expression": "f",
+              "members": [
+                {
+                  "id": "signal-member-99b7c0e7ba1ac1df",
+                  "name": "f",
+                  "netId": "net-cell-pin-8f3b1e7811bdc525"
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-b8ac472cb6dd3b5f",
+            "interfaceInstanceIds": ["instance-e9773462-9138-40ad-a706-154f32c7418f"],
+            "name": "fb",
+            "netId": "net-cell-pin-b8ac472cb6dd3b5f",
+            "signal": {
+              "expression": "fb",
+              "members": [
+                {
+                  "id": "signal-member-a71a22bcf428b76e",
+                  "name": "fb",
+                  "netId": "net-cell-pin-b8ac472cb6dd3b5f"
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-1e8b382f72d52f55",
+            "interfaceInstanceIds": ["instance-867cfa26-4a5d-4607-864f-cb5feee74070"],
+            "name": "mix",
+            "netId": "net-cell-pin-1e8b382f72d52f55",
+            "signal": {
+              "expression": "mix",
+              "members": [
+                {
+                  "id": "signal-member-87fb0603033c7d9f",
+                  "name": "mix",
+                  "netId": "net-cell-pin-1e8b382f72d52f55"
+                }
+              ]
+            }
+          },
+          {
+            "direction": "inout",
+            "id": "terminal-9a0d79dec67a7542",
+            "interfaceInstanceIds": ["sup_1"],
+            "name": "VDD",
+            "netId": "net-cell-pin-9a0d79dec67a7542"
+          },
+          {
+            "direction": "inout",
+            "id": "terminal-9a0d78dec67a738f",
+            "interfaceInstanceIds": ["sup_2"],
+            "name": "VDD",
+            "netId": "net-cell-pin-9a0d77dec67a71dc"
+          },
+          {
+            "direction": "inout",
+            "id": "terminal-9a0d77dec67a71dc",
+            "interfaceInstanceIds": ["sup_3"],
+            "name": "VDD",
+            "netId": "net-cell-pin-9a0d77dec67a71dc"
+          },
+          {
+            "direction": "inout",
+            "id": "terminal-9a0d76dec67a7029",
+            "interfaceInstanceIds": ["sup_4"],
+            "name": "VDD",
+            "netId": "net-cell-pin-9a0d76dec67a7029"
+          },
+          {
+            "direction": "inout",
+            "id": "terminal-9a0d75dec67a6e76",
+            "interfaceInstanceIds": ["sup_5"],
+            "name": "VDD",
+            "netId": "net-cell-pin-9a0d75dec67a6e76"
+          },
+          {
+            "direction": "inout",
+            "id": "terminal-9a0d74dec67a6cc3",
+            "interfaceInstanceIds": ["sup_6"],
+            "name": "VDD",
+            "netId": "net-cell-pin-9a0d74dec67a6cc3"
+          },
+          {
+            "direction": "inout",
+            "id": "terminal-9a0d73dec67a6b10",
+            "interfaceInstanceIds": ["sup_7"],
+            "name": "VDD",
+            "netId": "net-cell-pin-9a0d73dec67a6b10"
+          }
+        ]
+      },
+      "presentation": {
+        "cellSymbol": {
+          "pinPlacements": [
+            {
+              "offset": 0,
+              "side": "north",
+              "terminalId": "terminal-9a0d79dec67a7542"
+            }
+          ]
+        },
+        "compactness": "normal",
+        "grid": 10,
+        "labelSubscriptAfterFirst": false,
+        "labelSubscriptItalic": false,
+        "styleProfileId": "razavi-textbook-v1"
+      },
+      "instances": [
+        {
+          "type": "hierarchical-symbol-bd24febb6a337daf",
+          "name": "Xsa",
+          "id": "instance-0a158486-4c48-43cb-a6eb-90ef7cf79d06",
+          "coordinate": [270, 240],
+          "parameters": {},
+          "target": { "childDocumentId": "pi4_tgate_lvt", "kind": "subcircuit" },
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [207, 151], "offset": [-63, -89] },
+              "bind": "name",
+              "format": {
+                "runs": [
+                  {
+                    "children": ["X"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["sa"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "id": "instance-label-instance-0a158486-4c48-43cb-a6eb-90ef7cf79d06",
+              "kind": "instance-label",
+              "order": 0
+            },
+            {
+              "anchor": { "fallback": [270, 345], "offset": [0, 105] },
+              "id": "instance-master-instance-0a158486-4c48-43cb-a6eb-90ef7cf79d06",
+              "kind": "instance-value",
+              "order": 1,
+              "text": {
+                "runs": [
+                  {
+                    "children": ["pi4_tgate_lvt"],
+                    "styles": ["bold"]
+                  }
+                ]
+              },
+              "visible": false
+            }
+          ]
+        },
+        {
+          "type": "hierarchical-symbol-bd24febb6a337daf",
+          "name": "Xsb",
+          "id": "instance-5f3326db-d570-4935-8cea-d64b9f068790",
+          "coordinate": [270, 480],
+          "parameters": {},
+          "target": { "childDocumentId": "pi4_tgate_lvt", "kind": "subcircuit" },
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [219, 399], "offset": [-51, -81] },
+              "bind": "name",
+              "id": "instance-label-instance-5f3326db-d570-4935-8cea-d64b9f068790",
+              "kind": "instance-label",
+              "order": 2
+            },
+            {
+              "anchor": { "fallback": [270, 585], "offset": [0, 105] },
+              "id": "instance-master-instance-5f3326db-d570-4935-8cea-d64b9f068790",
+              "kind": "instance-value",
+              "order": 3,
+              "text": {
+                "runs": [
+                  {
+                    "children": ["pi4_tgate_lvt"],
+                    "styles": ["bold"]
+                  }
+                ]
+              },
+              "visible": false
+            }
+          ]
+        },
+        {
+          "type": "hierarchical-symbol-bd24febb6a337daf",
+          "name": "Xda",
+          "id": "instance-be7d5cf9-94ec-468a-a262-2778027e9336",
+          "coordinate": [270, 720],
+          "parameters": {},
+          "target": { "childDocumentId": "pi4_tgate_lvt", "kind": "subcircuit" },
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [219, 639], "offset": [-51, -81] },
+              "bind": "name",
+              "id": "instance-label-instance-be7d5cf9-94ec-468a-a262-2778027e9336",
+              "kind": "instance-label",
+              "order": 4
+            },
+            {
+              "anchor": { "fallback": [270, 825], "offset": [0, 105] },
+              "id": "instance-master-instance-be7d5cf9-94ec-468a-a262-2778027e9336",
+              "kind": "instance-value",
+              "order": 5,
+              "text": {
+                "runs": [
+                  {
+                    "children": ["pi4_tgate_lvt"],
+                    "styles": ["bold"]
+                  }
+                ]
+              },
+              "visible": false
+            }
+          ]
+        },
+        {
+          "type": "hierarchical-symbol-bd24febb6a337daf",
+          "name": "Xdb",
+          "id": "instance-1e0380ae-b6ee-4183-81cd-0c977f2b05c2",
+          "coordinate": [270, 960],
+          "parameters": {},
+          "target": { "childDocumentId": "pi4_tgate_lvt", "kind": "subcircuit" },
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [219, 879], "offset": [-51, -81] },
+              "bind": "name",
+              "id": "instance-label-instance-1e0380ae-b6ee-4183-81cd-0c977f2b05c2",
+              "kind": "instance-label",
+              "order": 6
+            },
+            {
+              "anchor": { "fallback": [270, 1065], "offset": [0, 105] },
+              "id": "instance-master-instance-1e0380ae-b6ee-4183-81cd-0c977f2b05c2",
+              "kind": "instance-value",
+              "order": 7,
+              "text": {
+                "runs": [
+                  {
+                    "children": ["pi4_tgate_lvt"],
+                    "styles": ["bold"]
+                  }
+                ]
+              },
+              "visible": false
+            }
+          ]
+        },
+        {
+          "type": "pmos",
+          "name": "Xinv_p",
+          "id": "instance-78828956-c9d1-4f6f-929d-412525a62141",
+          "variant": "textbook-3terminal",
+          "coordinate": [810, 240],
+          "parameters": {},
+          "target": {
+            "definitionId": "external-subcircuit-27f716b14d59fc10",
+            "kind": "external-subcircuit"
+          },
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [824, 245], "offset": [14, 5] },
+              "bind": "name",
+              "id": "instance-label-instance-78828956-c9d1-4f6f-929d-412525a62141",
+              "kind": "instance-label",
+              "order": 8
+            }
+          ],
+          "followGlobal": true,
+          "mosBulkBinding": { "netId": "net-cell-pin-9a0d79dec67a7542", "origin": "cell-default" },
+          "placementDefaults": { "l": "150n", "m": "1", "nf": "1", "w": "1u" }
+        },
+        {
+          "type": "nmos",
+          "name": "Xinv_n",
+          "id": "instance-8aff4391-7d33-4ec5-ab3f-052a0530d993",
+          "variant": "textbook-3terminal",
+          "coordinate": [810, 450],
+          "parameters": {},
+          "target": {
+            "definitionId": "external-subcircuit-e5ee3d17d0c7c89a",
+            "kind": "external-subcircuit"
+          },
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [825, 455], "offset": [15, 5] },
+              "bind": "name",
+              "id": "instance-label-instance-8aff4391-7d33-4ec5-ab3f-052a0530d993",
+              "kind": "instance-label",
+              "order": 9
+            }
+          ],
+          "followGlobal": true,
+          "mosBulkBinding": { "netId": "net-power-sup_8", "origin": "cell-default" },
+          "placementDefaults": { "l": "150n", "m": "1", "nf": "1", "w": "1u" }
+        },
+        {
+          "type": "pmos",
+          "name": "Xdp",
+          "id": "instance-f5bd6d4e-8c28-45ef-a440-71c13a6e4932",
+          "variant": "textbook-3terminal",
+          "coordinate": [810, 720],
+          "parameters": {},
+          "target": {
+            "definitionId": "external-subcircuit-27f716b14d59fc10",
+            "kind": "external-subcircuit"
+          },
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [824, 725], "offset": [14, 5] },
+              "bind": "name",
+              "format": {
+                "runs": [
+                  {
+                    "children": ["X"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["dp"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "id": "instance-label-instance-f5bd6d4e-8c28-45ef-a440-71c13a6e4932",
+              "kind": "instance-label",
+              "order": 10
+            }
+          ],
+          "followGlobal": true,
+          "mosBulkBinding": { "netId": "net-cell-pin-9a0d79dec67a7542", "origin": "cell-default" },
+          "placementDefaults": { "l": "150n", "m": "1", "nf": "1", "w": "1u" }
+        },
+        {
+          "type": "nmos",
+          "name": "Xdn",
+          "id": "instance-dcff3ca8-5585-4134-b6b8-ba473857f96e",
+          "variant": "textbook-3terminal",
+          "coordinate": [810, 930],
+          "parameters": {},
+          "target": {
+            "definitionId": "external-subcircuit-e5ee3d17d0c7c89a",
+            "kind": "external-subcircuit"
+          },
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [825, 935], "offset": [15, 5] },
+              "bind": "name",
+              "format": {
+                "runs": [
+                  {
+                    "children": ["X"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["dn"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "id": "instance-label-instance-dcff3ca8-5585-4134-b6b8-ba473857f96e",
+              "kind": "instance-label",
+              "order": 11
+            }
+          ],
+          "followGlobal": true,
+          "mosBulkBinding": { "netId": "net-power-sup_8", "origin": "cell-default" },
+          "placementDefaults": { "l": "150n", "m": "1", "nf": "1", "w": "1u" }
+        },
+        {
+          "type": "resistor",
+          "name": "Xres",
+          "id": "instance-daada2e2-edba-41f0-a0e2-b39c981375de",
+          "coordinate": [1050, 340],
+          "rotation": 270,
+          "parameters": { "value": "1k" },
+          "target": { "deviceClass": "resistor", "kind": "primitive" },
+          "labels": [
+            {
+              "anchor": { "fallback": [1050, 306], "offset": [0, -34] },
+              "bind": "name",
+              "format": {
+                "runs": [
+                  {
+                    "children": ["X"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["res"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "id": "instance-label-instance-daada2e2-edba-41f0-a0e2-b39c981375de",
+              "kind": "instance-label",
+              "order": 12
+            },
+            {
+              "anchor": { "fallback": [1050, 326], "offset": [0, -14] },
+              "bind": "value",
+              "id": "instance-value-instance-daada2e2-edba-41f0-a0e2-b39c981375de",
+              "kind": "instance-value",
+              "order": 13
+            }
+          ]
+        },
+        {
+          "type": "port",
+          "id": "instance-3b8b487e-425a-4f82-ac01-4589dc4c4a92",
+          "coordinate": [340, 200],
+          "rotation": 180,
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [360, 205], "offset": [20, 5] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-c52404e1225f1e30" },
+              "id": "instance-label-instance-3b8b487e-425a-4f82-ac01-4589dc4c4a92",
+              "kind": "instance-label",
+              "order": 14
+            }
+          ]
+        },
+        {
+          "type": "port",
+          "id": "instance-cb686dc3-044d-4032-b3cb-0a19edca15e3",
+          "coordinate": [340, 440],
+          "rotation": 180,
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [360, 445], "offset": [20, 5] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-8fc0e41b0a62bac0" },
+              "id": "instance-label-instance-cb686dc3-044d-4032-b3cb-0a19edca15e3",
+              "kind": "instance-label",
+              "order": 15
+            }
+          ]
+        },
+        {
+          "type": "port",
+          "id": "instance-89f805b7-e00d-4236-8a60-8f62f3b9dae1",
+          "coordinate": [340, 280],
+          "rotation": 180,
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [360, 285], "offset": [20, 5] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-8f3b1e7811bdc525" },
+              "id": "instance-label-instance-89f805b7-e00d-4236-8a60-8f62f3b9dae1",
+              "kind": "instance-label",
+              "order": 16
+            }
+          ]
+        },
+        {
+          "type": "port",
+          "id": "instance-e9773462-9138-40ad-a706-154f32c7418f",
+          "coordinate": [340, 260],
+          "rotation": 180,
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [360, 265], "offset": [20, 5] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-b8ac472cb6dd3b5f" },
+              "id": "instance-label-instance-e9773462-9138-40ad-a706-154f32c7418f",
+              "kind": "instance-label",
+              "order": 17
+            }
+          ]
+        },
+        {
+          "type": "port",
+          "id": "instance-867cfa26-4a5d-4607-864f-cb5feee74070",
+          "coordinate": [1140, 340],
+          "rotation": 180,
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [1160, 345], "offset": [20, 5] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-1e8b382f72d52f55" },
+              "id": "instance-label-instance-867cfa26-4a5d-4607-864f-cb5feee74070",
+              "kind": "instance-label",
+              "order": 18
+            }
+          ]
+        },
+        {
+          "type": "vdd-port",
+          "id": "sup_1",
+          "coordinate": [810, 190],
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [830, 200], "offset": [20, 10] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-9a0d79dec67a7542" },
+              "format": {
+                "runs": [
+                  {
+                    "children": ["V"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["DD"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "id": "power-label-sup_1",
+              "kind": "power-label",
+              "netId": "net-cell-pin-9a0d79dec67a7542",
+              "order": 19
+            }
+          ]
+        },
+        {
+          "type": "vdd-port",
+          "id": "sup_2",
+          "coordinate": [810, 670],
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [830, 662], "offset": [20, -8] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-9a0d78dec67a738f" },
+              "format": {
+                "runs": [
+                  {
+                    "children": ["V"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["DD"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "id": "power-label-sup_2",
+              "kind": "power-label",
+              "netId": "net-cell-pin-9a0d77dec67a71dc",
+              "order": 20
+            }
+          ]
+        },
+        {
+          "type": "vdd-port",
+          "id": "sup_3",
+          "coordinate": [810, 670],
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [830, 680], "offset": [20, 10] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-9a0d77dec67a71dc" },
+              "format": {
+                "runs": [
+                  {
+                    "children": ["V"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["DD"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "id": "power-label-sup_3",
+              "kind": "power-label",
+              "netId": "net-cell-pin-9a0d77dec67a71dc",
+              "order": 21
+            }
+          ]
+        },
+        {
+          "type": "vdd-port",
+          "id": "sup_4",
+          "coordinate": [270, 190],
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [290, 200], "offset": [20, 10] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-9a0d76dec67a7029" },
+              "format": {
+                "runs": [
+                  {
+                    "children": ["V"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["DD"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "id": "power-label-sup_4",
+              "kind": "power-label",
+              "netId": "net-cell-pin-9a0d76dec67a7029",
+              "order": 22
+            }
+          ]
+        },
+        {
+          "type": "vdd-port",
+          "id": "sup_5",
+          "coordinate": [270, 430],
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [290, 440], "offset": [20, 10] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-9a0d75dec67a6e76" },
+              "format": {
+                "runs": [
+                  {
+                    "children": ["V"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["DD"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "id": "power-label-sup_5",
+              "kind": "power-label",
+              "netId": "net-cell-pin-9a0d75dec67a6e76",
+              "order": 23
+            }
+          ]
+        },
+        {
+          "type": "vdd-port",
+          "id": "sup_6",
+          "coordinate": [270, 670],
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [290, 680], "offset": [20, 10] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-9a0d74dec67a6cc3" },
+              "format": {
+                "runs": [
+                  {
+                    "children": ["V"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["DD"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "id": "power-label-sup_6",
+              "kind": "power-label",
+              "netId": "net-cell-pin-9a0d74dec67a6cc3",
+              "order": 24
+            }
+          ]
+        },
+        {
+          "type": "vdd-port",
+          "id": "sup_7",
+          "coordinate": [270, 910],
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [290, 920], "offset": [20, 10] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-9a0d73dec67a6b10" },
+              "format": {
+                "runs": [
+                  {
+                    "children": ["V"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["DD"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "id": "power-label-sup_7",
+              "kind": "power-label",
+              "netId": "net-cell-pin-9a0d73dec67a6b10",
+              "order": 25
+            }
+          ]
+        },
+        {
+          "type": "ground",
+          "id": "sup_8",
+          "coordinate": [810, 510]
+        },
+        {
+          "type": "ground",
+          "id": "sup_9",
+          "coordinate": [810, 990]
+        },
+        {
+          "type": "ground",
+          "id": "sup_10",
+          "coordinate": [810, 990]
+        },
+        {
+          "type": "ground",
+          "id": "sup_11",
+          "coordinate": [270, 300]
+        },
+        {
+          "type": "ground",
+          "id": "sup_12",
+          "coordinate": [270, 540]
+        },
+        {
+          "type": "ground",
+          "id": "sup_13",
+          "coordinate": [270, 780]
+        },
+        {
+          "type": "ground",
+          "id": "sup_14",
+          "coordinate": [270, 1020]
+        }
+      ],
+      "routes": [
+        {
+          "id": "wire-edab96f4-49d1-4b70-9013-5ee657d3abb8-route",
+          "legs": [
+            {
+              "bend": "route-bend-95d898a83c3b173b",
+              "coordinate": [810, 220],
+              "id": "route-leg-95d898a83c3b173b"
+            },
+            {
+              "id": "route-leg-95d897a83c3b1588",
+              "terminal": ["sup_1", "P"]
+            }
+          ],
+          "start": { "terminal": ["instance-78828956-c9d1-4f6f-929d-412525a62141", "S"] }
+        },
+        {
+          "id": "wire-155cc66c-c6e8-4893-bcbe-76d5d15c513b-route",
+          "legs": [
+            {
+              "bend": "route-bend-dc65931bee43bfaf",
+              "coordinate": [810, 470],
+              "id": "route-leg-dc65931bee43bfaf"
+            },
+            {
+              "id": "route-leg-dc65921bee43bdfc",
+              "terminal": ["sup_8", "0"]
+            }
+          ],
+          "start": { "terminal": ["instance-8aff4391-7d33-4ec5-ab3f-052a0530d993", "S"] }
+        },
+        {
+          "id": "wire-d86af5e0-9249-40bf-acb0-cfff332fde2f-route",
+          "legs": [
+            {
+              "bend": "route-bend-c29f5cdde64ba068",
+              "coordinate": [340, 160],
+              "id": "route-leg-c29f5cdde64ba068"
+            },
+            {
+              "bend": "route-bend-c29f5ddde64ba21b",
+              "coordinate": [220, 160],
+              "id": "route-leg-c29f5ddde64ba21b"
+            },
+            {
+              "id": "route-leg-c29f5edde64ba3ce",
+              "terminal": ["instance-0a158486-4c48-43cb-a6eb-90ef7cf79d06", "a"]
+            }
+          ],
+          "start": { "terminal": ["instance-3b8b487e-425a-4f82-ac01-4589dc4c4a92", "P"] }
+        },
+        {
+          "id": "wire-c609bf3e-c375-4b93-98a4-256d63a24da5-route",
+          "legs": [
+            {
+              "bend": "route-bend-0839ed02bf77d5ec",
+              "coordinate": [210, 220],
+              "id": "route-leg-0839ed02bf77d5ec"
+            },
+            {
+              "bend": "route-bend-0839ee02bf77d79f",
+              "coordinate": [210, 700],
+              "id": "route-leg-0839ee02bf77d79f"
+            },
+            {
+              "id": "route-leg-0839ef02bf77d952",
+              "terminal": ["instance-be7d5cf9-94ec-468a-a262-2778027e9336", "a"]
+            }
+          ],
+          "start": { "terminal": ["instance-0a158486-4c48-43cb-a6eb-90ef7cf79d06", "a"] }
+        },
+        {
+          "id": "wire-e12ba5ed-4f1c-460c-8d1d-e50999f511c9-route",
+          "legs": [
+            {
+              "bend": "route-bend-10c034681182ed68",
+              "coordinate": [340, 400],
+              "id": "route-leg-10c034681182ed68"
+            },
+            {
+              "bend": "route-bend-10c035681182ef1b",
+              "coordinate": [220, 400],
+              "id": "route-leg-10c035681182ef1b"
+            },
+            {
+              "id": "route-leg-10c036681182f0ce",
+              "terminal": ["instance-5f3326db-d570-4935-8cea-d64b9f068790", "a"]
+            }
+          ],
+          "start": { "terminal": ["instance-cb686dc3-044d-4032-b3cb-0a19edca15e3", "P"] }
+        },
+        {
+          "id": "wire-58b8df8d-0f18-4216-aa9e-95a0338deac8-route",
+          "legs": [
+            {
+              "bend": "route-bend-74bec00cd2449546",
+              "coordinate": [200, 460],
+              "id": "route-leg-74bec00cd2449546"
+            },
+            {
+              "bend": "route-bend-74bec10cd24496f9",
+              "coordinate": [200, 940],
+              "id": "route-leg-74bec10cd24496f9"
+            },
+            {
+              "id": "route-leg-74bebe0cd24491e0",
+              "terminal": ["instance-1e0380ae-b6ee-4183-81cd-0c977f2b05c2", "a"]
+            }
+          ],
+          "start": { "terminal": ["instance-5f3326db-d570-4935-8cea-d64b9f068790", "a"] }
+        },
+        {
+          "end": { "junction": "junction-canonical-c5327e8809eea605" },
+          "id": "wire-b7203d4a-d19b-49eb-a1e5-32f876d1b7f3-route",
+          "legId": "route-leg-9eea79c4a6c4483b",
+          "start": { "terminal": ["instance-daada2e2-edba-41f0-a0e2-b39c981375de", "1"] }
+        },
+        {
+          "end": { "junction": "junction-canonical-c5327e8809eea605" },
+          "id": "wire-32c64383-a6cb-4b69-b5db-99fbadfa2bac-route",
+          "legId": "route-leg-44921b3e993545b1",
+          "start": { "terminal": ["instance-78828956-c9d1-4f6f-929d-412525a62141", "D"] }
+        },
+        {
+          "end": { "terminal": ["instance-8aff4391-7d33-4ec5-ab3f-052a0530d993", "D"] },
+          "id": "route-canonical-0666aedb3d0ad99f",
+          "legId": "route-leg-2c20783bd9f69f0c",
+          "start": { "junction": "junction-canonical-c5327e8809eea605" }
+        },
+        {
+          "end": { "junction": "junction-canonical-1ff4897f5cd6931f" },
+          "id": "wire-35937d92-33d9-46f9-8aa7-5f520ad6f578-route-a-wire-c6b9e5d1-3ada-4d63-80a0-e58756a029d4-from",
+          "legId": "route-leg-bd08423f51d718bd",
+          "start": { "junction": "wire-c6b9e5d1-3ada-4d63-80a0-e58756a029d4-from-junction" }
+        },
+        {
+          "end": { "terminal": ["instance-be7d5cf9-94ec-468a-a262-2778027e9336", "b"] },
+          "id": "wire-35937d92-33d9-46f9-8aa7-5f520ad6f578-route-b-wire-c6b9e5d1-3ada-4d63-80a0-e58756a029d4-from",
+          "legId": "route-leg-bd083e3f51d711f1",
+          "start": { "junction": "wire-c6b9e5d1-3ada-4d63-80a0-e58756a029d4-from-junction" }
+        },
+        {
+          "id": "wire-c6b9e5d1-3ada-4d63-80a0-e58756a029d4-route",
+          "legs": [
+            {
+              "bend": "route-bend-475ff346c478b003",
+              "coordinate": [210, 960],
+              "id": "route-leg-475ff346c478b003"
+            },
+            {
+              "id": "route-leg-475ff246c478ae50",
+              "terminal": ["instance-1e0380ae-b6ee-4183-81cd-0c977f2b05c2", "b"]
+            }
+          ],
+          "start": { "junction": "junction-canonical-1ff4897f5cd6931f" }
+        },
+        {
+          "id": "route-canonical-87c823f5e485800f",
+          "legs": [
+            {
+              "bend": "route-bend-50a52b6ae6a1855a",
+              "coordinate": [780, 800],
+              "id": "route-leg-50a52b6ae6a1855a"
+            },
+            {
+              "bend": "route-bend-50a52c6ae6a1870d",
+              "coordinate": [780, 720],
+              "id": "route-leg-50a52c6ae6a1870d"
+            },
+            {
+              "id": "route-leg-50a5296ae6a181f4",
+              "terminal": ["instance-f5bd6d4e-8c28-45ef-a440-71c13a6e4932", "G"]
+            }
+          ],
+          "start": { "junction": "junction-canonical-1ff4897f5cd6931f" }
+        },
+        {
+          "end": { "terminal": ["instance-dcff3ca8-5585-4134-b6b8-ba473857f96e", "G"] },
+          "id": "wire-57268124-2a5c-4063-a59b-fb2101ea381b-route",
+          "legId": "route-leg-b1d6b9918254c751",
+          "start": { "terminal": ["instance-f5bd6d4e-8c28-45ef-a440-71c13a6e4932", "G"] }
+        },
+        {
+          "id": "wire-a7f934d8-689e-45e0-9504-e859c0478065-route",
+          "legs": [
+            {
+              "bend": "route-bend-2ee5418d37eb31d1",
+              "coordinate": [320, 280],
+              "id": "route-leg-2ee5418d37eb31d1"
+            },
+            {
+              "id": "route-leg-2ee5408d37eb301e",
+              "terminal": ["instance-0a158486-4c48-43cb-a6eb-90ef7cf79d06", "enb"]
+            }
+          ],
+          "start": { "terminal": ["instance-89f805b7-e00d-4236-8a60-8f62f3b9dae1", "P"] }
+        },
+        {
+          "id": "wire-2f81f36b-a5cd-45bf-9d29-ebaa38101c29-route",
+          "legs": [
+            {
+              "bend": "route-bend-6cf77a5cbc6e1915",
+              "coordinate": [190, 500],
+              "id": "route-leg-6cf77a5cbc6e1915"
+            },
+            {
+              "bend": "route-bend-6cf7795cbc6e1762",
+              "coordinate": [190, 740],
+              "id": "route-leg-6cf7795cbc6e1762"
+            },
+            {
+              "id": "route-leg-6cf7785cbc6e15af",
+              "terminal": ["instance-be7d5cf9-94ec-468a-a262-2778027e9336", "en"]
+            }
+          ],
+          "start": { "terminal": ["instance-5f3326db-d570-4935-8cea-d64b9f068790", "en"] }
+        },
+        {
+          "id": "wire-6e2fde04-9408-4730-8e0d-5b7fb6f9d0e9-route",
+          "legs": [
+            {
+              "bend": "route-bend-6a6ccd0e23975bd0",
+              "coordinate": [220, 810],
+              "id": "route-leg-6a6ccd0e23975bd0"
+            },
+            {
+              "bend": "route-bend-6a6cce0e23975d83",
+              "coordinate": [320, 810],
+              "id": "route-leg-6a6cce0e23975d83"
+            },
+            {
+              "id": "route-leg-6a6ccf0e23975f36",
+              "terminal": ["instance-1e0380ae-b6ee-4183-81cd-0c977f2b05c2", "enb"]
+            }
+          ],
+          "start": { "terminal": ["instance-be7d5cf9-94ec-468a-a262-2778027e9336", "en"] }
+        },
+        {
+          "id": "wire-b06a9cd5-3e40-485a-86e6-8b80cfcbcd09-route",
+          "legs": [
+            {
+              "bend": "route-bend-a8fbca084dd05fa0",
+              "coordinate": [220, 320],
+              "id": "route-leg-a8fbca084dd05fa0"
+            },
+            {
+              "bend": "route-bend-a8fbcb084dd06153",
+              "coordinate": [320, 320],
+              "id": "route-leg-a8fbcb084dd06153"
+            },
+            {
+              "id": "route-leg-a8fbcc084dd06306",
+              "terminal": ["instance-5f3326db-d570-4935-8cea-d64b9f068790", "enb"]
+            }
+          ],
+          "start": { "terminal": ["instance-0a158486-4c48-43cb-a6eb-90ef7cf79d06", "en"] }
+        },
+        {
+          "end": { "terminal": ["instance-be7d5cf9-94ec-468a-a262-2778027e9336", "enb"] },
+          "id": "wire-922e9b6d-f91b-44bb-bfd0-a051dc044ef0-route",
+          "legId": "route-leg-0bcd9b03fd6b9d0d",
+          "start": { "terminal": ["instance-5f3326db-d570-4935-8cea-d64b9f068790", "enb"] }
+        },
+        {
+          "id": "wire-8eea8f6e-d9d9-4720-b2b1-1963c3bd7069-route",
+          "legs": [
+            {
+              "bend": "route-bend-26853ed1aa0c3802",
+              "coordinate": [330, 720],
+              "id": "route-leg-26853ed1aa0c3802"
+            },
+            {
+              "bend": "route-bend-26853fd1aa0c39b5",
+              "coordinate": [330, 1040],
+              "id": "route-leg-26853fd1aa0c39b5"
+            },
+            {
+              "bend": "route-bend-26853cd1aa0c349c",
+              "coordinate": [210, 1040],
+              "id": "route-leg-26853cd1aa0c349c"
+            },
+            {
+              "bend": "route-bend-26853dd1aa0c364f",
+              "coordinate": [210, 980],
+              "id": "route-leg-26853dd1aa0c364f"
+            },
+            {
+              "id": "route-leg-26853ad1aa0c3136",
+              "terminal": ["instance-1e0380ae-b6ee-4183-81cd-0c977f2b05c2", "en"]
+            }
+          ],
+          "start": { "terminal": ["instance-be7d5cf9-94ec-468a-a262-2778027e9336", "enb"] }
+        },
+        {
+          "end": { "terminal": ["instance-daada2e2-edba-41f0-a0e2-b39c981375de", "2"] },
+          "id": "wire-49656bbf-0bdb-4cc1-af0c-cad110ef7e5e-route",
+          "legId": "route-leg-dc80de3a620387e9",
+          "start": { "terminal": ["instance-867cfa26-4a5d-4607-864f-cb5feee74070", "P"] }
+        },
+        {
+          "end": { "terminal": ["instance-78828956-c9d1-4f6f-929d-412525a62141", "G"] },
+          "id": "wire-dc3d5eb1-3669-4c9c-9304-6cab1e79a106-route",
+          "legId": "route-leg-2326d8f7b39a1b89",
+          "start": { "terminal": ["instance-8aff4391-7d33-4ec5-ab3f-052a0530d993", "G"] }
+        },
+        {
+          "id": "wire-1b3bed6a-e448-411d-bbe7-a370fe134606-route",
+          "legs": [
+            {
+              "bend": "route-bend-31b16cc91e99508a",
+              "coordinate": [190, 240],
+              "id": "route-leg-31b16cc91e99508a"
+            },
+            {
+              "bend": "route-bend-31b16dc91e99523d",
+              "coordinate": [190, 480],
+              "id": "route-leg-31b16dc91e99523d"
+            },
+            {
+              "id": "route-leg-31b16ac91e994d24",
+              "terminal": ["instance-5f3326db-d570-4935-8cea-d64b9f068790", "b"]
+            }
+          ],
+          "start": { "terminal": ["instance-0a158486-4c48-43cb-a6eb-90ef7cf79d06", "b"] }
+        }
+      ],
+      "connections": {
+        "contacts": [
+          [
+            {
+              "terminal": ["sup_2", "P"]
+            },
+            {
+              "terminal": ["sup_3", "P"]
+            }
+          ],
+          [
+            {
+              "terminal": ["sup_10", "0"]
+            },
+            {
+              "terminal": ["sup_9", "0"]
+            }
+          ]
+        ],
+        "unrouted": [
+          [
+            {
+              "terminal": ["instance-78828956-c9d1-4f6f-929d-412525a62141", "B"]
+            },
+            {
+              "terminal": ["instance-78828956-c9d1-4f6f-929d-412525a62141", "S"]
+            },
+            {
+              "terminal": ["instance-f5bd6d4e-8c28-45ef-a440-71c13a6e4932", "B"]
+            }
+          ],
+          [
+            {
+              "terminal": ["instance-8aff4391-7d33-4ec5-ab3f-052a0530d993", "B"]
+            },
+            {
+              "terminal": ["instance-8aff4391-7d33-4ec5-ab3f-052a0530d993", "S"]
+            },
+            {
+              "terminal": ["instance-dcff3ca8-5585-4134-b6b8-ba473857f96e", "B"]
+            }
+          ]
+        ]
+      },
+      "nets": [
+        {
+          "at": { "terminal": ["instance-0a158486-4c48-43cb-a6eb-90ef7cf79d06", "a"] },
+          "id": "net-cell-pin-c52404e1225f1e30"
+        },
+        {
+          "at": { "terminal": ["instance-1e0380ae-b6ee-4183-81cd-0c977f2b05c2", "a"] },
+          "id": "net-cell-pin-8fc0e41b0a62bac0"
+        },
+        {
+          "at": { "terminal": ["instance-0a158486-4c48-43cb-a6eb-90ef7cf79d06", "enb"] },
+          "id": "net-cell-pin-8f3b1e7811bdc525"
+        },
+        {
+          "at": { "terminal": ["instance-e9773462-9138-40ad-a706-154f32c7418f", "P"] },
+          "id": "net-cell-pin-b8ac472cb6dd3b5f"
+        },
+        {
+          "at": { "terminal": ["instance-867cfa26-4a5d-4607-864f-cb5feee74070", "P"] },
+          "id": "net-cell-pin-1e8b382f72d52f55"
+        },
+        {
+          "at": { "terminal": ["instance-78828956-c9d1-4f6f-929d-412525a62141", "B"] },
+          "id": "net-cell-pin-9a0d79dec67a7542"
+        },
+        {
+          "at": { "terminal": ["sup_2", "P"] },
+          "id": "net-cell-pin-9a0d77dec67a71dc"
+        },
+        {
+          "at": { "terminal": ["sup_4", "P"] },
+          "id": "net-cell-pin-9a0d76dec67a7029"
+        },
+        {
+          "at": { "terminal": ["sup_5", "P"] },
+          "id": "net-cell-pin-9a0d75dec67a6e76"
+        },
+        {
+          "at": { "terminal": ["sup_6", "P"] },
+          "id": "net-cell-pin-9a0d74dec67a6cc3"
+        },
+        {
+          "at": { "terminal": ["sup_7", "P"] },
+          "id": "net-cell-pin-9a0d73dec67a6b10"
+        },
+        {
+          "at": { "terminal": ["instance-8aff4391-7d33-4ec5-ab3f-052a0530d993", "B"] },
+          "id": "net-power-sup_8"
+        },
+        {
+          "at": { "terminal": ["sup_10", "0"] },
+          "id": "net-power-sup_10"
+        },
+        {
+          "at": { "terminal": ["sup_11", "0"] },
+          "id": "net-power-sup_11"
+        },
+        {
+          "at": { "terminal": ["sup_12", "0"] },
+          "id": "net-power-sup_12"
+        },
+        {
+          "at": { "terminal": ["sup_13", "0"] },
+          "id": "net-power-sup_13"
+        },
+        {
+          "at": { "terminal": ["sup_14", "0"] },
+          "id": "net-power-sup_14"
+        },
+        {
+          "at": { "terminal": ["instance-78828956-c9d1-4f6f-929d-412525a62141", "D"] },
+          "id": "wire-b7203d4a-d19b-49eb-a1e5-32f876d1b7f3-net"
+        },
+        {
+          "at": { "terminal": ["instance-1e0380ae-b6ee-4183-81cd-0c977f2b05c2", "b"] },
+          "id": "wire-57268124-2a5c-4063-a59b-fb2101ea381b-net"
+        },
+        {
+          "at": { "terminal": ["instance-1e0380ae-b6ee-4183-81cd-0c977f2b05c2", "enb"] },
+          "id": "wire-2f81f36b-a5cd-45bf-9d29-ebaa38101c29-net"
+        },
+        {
+          "at": { "terminal": ["instance-0a158486-4c48-43cb-a6eb-90ef7cf79d06", "en"] },
+          "id": "wire-b06a9cd5-3e40-485a-86e6-8b80cfcbcd09-net"
+        },
+        {
+          "at": { "terminal": ["instance-78828956-c9d1-4f6f-929d-412525a62141", "G"] },
+          "id": "wire-dc3d5eb1-3669-4c9c-9304-6cab1e79a106-net"
+        },
+        {
+          "at": { "terminal": ["instance-0a158486-4c48-43cb-a6eb-90ef7cf79d06", "b"] },
+          "id": "wire-1b3bed6a-e448-411d-bbe7-a370fe134606-net"
+        }
+      ],
+      "junctions": [
+        {
+          "coordinate": [820, 340],
+          "id": "junction-canonical-c5327e8809eea605",
+          "role": "branch"
+        },
+        {
+          "coordinate": [210, 720],
+          "id": "wire-c6b9e5d1-3ada-4d63-80a0-e58756a029d4-from-junction",
+          "role": "branch"
+        },
+        {
+          "coordinate": [210, 800],
+          "id": "junction-canonical-1ff4897f5cd6931f",
+          "role": "branch"
+        }
+      ],
+      "annotations": [],
+      "drafting": { "objects": [] },
+      "mosBulkDefaults": {
+        "nmosNetId": "net-power-sup_8",
+        "pmosNetId": "net-cell-pin-9a0d79dec67a7542"
+      },
+      "connectivityEvidence": [
+        {
+          "id": "connectivity-evidence-cbfc62007509db8e",
+          "kind": "name-claim",
+          "name": "0",
+          "netId": "net-power-sup_8",
+          "owner": { "kind": "power-marker", "objectId": "sup_8" },
+          "powerDomain": "ground",
+          "scope": "global"
+        },
+        {
+          "id": "connectivity-evidence-6e91b5a18bf67a20",
+          "kind": "name-claim",
+          "name": "0",
+          "netId": "net-power-sup_10",
+          "owner": { "kind": "power-marker", "objectId": "sup_9" },
+          "powerDomain": "ground",
+          "scope": "global"
+        },
+        {
+          "id": "connectivity-evidence-034609a21bea0974",
+          "kind": "name-claim",
+          "name": "0",
+          "netId": "net-power-sup_10",
+          "owner": { "kind": "power-marker", "objectId": "sup_10" },
+          "powerDomain": "ground",
+          "scope": "global"
+        },
+        {
+          "id": "connectivity-evidence-db3c85891264872c",
+          "kind": "name-claim",
+          "name": "0",
+          "netId": "net-power-sup_11",
+          "owner": { "kind": "power-marker", "objectId": "sup_11" },
+          "powerDomain": "ground",
+          "scope": "global"
+        },
+        {
+          "id": "connectivity-evidence-30bb9f3536e4db70",
+          "kind": "name-claim",
+          "name": "0",
+          "netId": "net-power-sup_12",
+          "owner": { "kind": "power-marker", "objectId": "sup_12" },
+          "powerDomain": "ground",
+          "scope": "global"
+        },
+        {
+          "id": "connectivity-evidence-17c8058c22131d78",
+          "kind": "name-claim",
+          "name": "0",
+          "netId": "net-power-sup_13",
+          "owner": { "kind": "power-marker", "objectId": "sup_13" },
+          "powerDomain": "ground",
+          "scope": "global"
+        },
+        {
+          "id": "connectivity-evidence-3ba2c853cdd15c1c",
+          "kind": "name-claim",
+          "name": "0",
+          "netId": "net-power-sup_14",
+          "owner": { "kind": "power-marker", "objectId": "sup_14" },
+          "powerDomain": "ground",
+          "scope": "global"
+        }
+      ],
+      "sourceStatus": "connectivity-modified",
+      "revision": 27
+    },
+    {
+      "id": "pi4_tgate_lvt",
+      "name": "pi4_tgate_lvt",
+      "netlist": {
+        "formalParameters": [],
+        "name": "pi4_tgate_lvt",
+        "terminals": [
+          {
+            "direction": "passive",
+            "id": "terminal-6762aa3bab2f398c",
+            "interfaceInstanceIds": ["instance-7a246519-a1af-47a9-b8e5-2eaf8a76c453"],
+            "name": "a",
+            "netId": "net-cell-pin-6762aa3bab2f398c",
+            "signal": {
+              "expression": "a",
+              "members": [
+                {
+                  "id": "signal-member-39c4f2fc2861fcf6",
+                  "name": "a",
+                  "netId": "net-cell-pin-6762aa3bab2f398c"
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-22b579e2261023d9",
+            "interfaceInstanceIds": ["instance-9096c2a4-734f-41b2-8b2f-964bc8788cca"],
+            "name": "b",
+            "netId": "net-cell-pin-22b579e2261023d9",
+            "signal": {
+              "expression": "b",
+              "members": [
+                {
+                  "id": "signal-member-e32941d1047f9bbb",
+                  "name": "b",
+                  "netId": "net-cell-pin-22b579e2261023d9"
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-5185657c5ced54d2",
+            "interfaceInstanceIds": ["instance-52839d0f-cf60-4fc9-8386-ab5c75186dd9"],
+            "name": "en",
+            "netId": "net-cell-pin-5185657c5ced54d2",
+            "signal": {
+              "expression": "en",
+              "members": [
+                {
+                  "id": "signal-member-67d13de917524898",
+                  "name": "en",
+                  "netId": "net-cell-pin-5185657c5ced54d2"
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-0cde39ade0c0e93b",
+            "interfaceInstanceIds": ["instance-5b84684f-dd03-4c40-b6b3-cd98669e11c4"],
+            "name": "enb",
+            "netId": "net-cell-pin-0cde39ade0c0e93b",
+            "signal": {
+              "expression": "enb",
+              "members": [
+                {
+                  "id": "signal-member-e1f87c5bb8697f2e",
+                  "name": "enb",
+                  "netId": "net-cell-pin-0cde39ade0c0e93b"
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-0aa80349b63649bf",
+            "interfaceInstanceIds": ["instance-82041017-8eca-49ac-8967-09a217414eb6"],
+            "name": "vdd",
+            "netId": "net-cell-pin-0aa80349b63649bf",
+            "signal": {
+              "expression": "vdd",
+              "members": [
+                {
+                  "id": "signal-member-9ee10cd284d85082",
+                  "name": "vdd",
+                  "netId": "net-cell-pin-0aa80349b63649bf"
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-f5b957b7b96c0d82",
+            "interfaceInstanceIds": ["instance-4f489874-3b61-4955-bc82-70b6009d8d5c"],
+            "name": "vss",
+            "netId": "net-cell-pin-f5b957b7b96c0d82",
+            "signal": {
+              "expression": "vss",
+              "members": [
+                {
+                  "id": "signal-member-4d5d4322ab44c393",
+                  "name": "vss",
+                  "netId": "net-cell-pin-f5b957b7b96c0d82"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "presentation": {
+        "cellSymbol": {
+          "minimumBodySize": { "height": 120, "width": 80 },
+          "pinPlacements": [
+            {
+              "offset": 0,
+              "side": "north",
+              "terminalId": "terminal-0aa80349b63649bf"
+            },
+            {
+              "offset": 0,
+              "side": "south",
+              "terminalId": "terminal-f5b957b7b96c0d82"
+            },
+            {
+              "offset": -20,
+              "side": "west",
+              "terminalId": "terminal-6762aa3bab2f398c"
+            },
+            {
+              "offset": 0,
+              "side": "west",
+              "terminalId": "terminal-22b579e2261023d9"
+            },
+            {
+              "offset": 20,
+              "side": "west",
+              "terminalId": "terminal-5185657c5ced54d2"
+            },
+            {
+              "offset": 0,
+              "side": "east",
+              "terminalId": "terminal-0cde39ade0c0e93b"
+            }
+          ]
+        },
+        "compactness": "normal",
+        "grid": 10,
+        "labelSubscriptAfterFirst": false,
+        "labelSubscriptItalic": false,
+        "styleProfileId": "razavi-textbook-v1"
+      },
+      "instances": [
+        {
+          "type": "port",
+          "id": "instance-7a246519-a1af-47a9-b8e5-2eaf8a76c453",
+          "coordinate": [40, 60],
+          "labels": [
+            {
+              "alignment": "end",
+              "anchor": { "fallback": [20, 65], "offset": [-20, 5] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-6762aa3bab2f398c" },
+              "id": "instance-label-instance-7a246519-a1af-47a9-b8e5-2eaf8a76c453",
+              "kind": "instance-label",
+              "order": 0
+            }
+          ]
+        },
+        {
+          "type": "port",
+          "id": "instance-9096c2a4-734f-41b2-8b2f-964bc8788cca",
+          "coordinate": [40, 100],
+          "labels": [
+            {
+              "alignment": "end",
+              "anchor": { "fallback": [20, 105], "offset": [-20, 5] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-22b579e2261023d9" },
+              "id": "instance-label-instance-9096c2a4-734f-41b2-8b2f-964bc8788cca",
+              "kind": "instance-label",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "type": "port",
+          "id": "instance-52839d0f-cf60-4fc9-8386-ab5c75186dd9",
+          "coordinate": [40, 140],
+          "labels": [
+            {
+              "alignment": "end",
+              "anchor": { "fallback": [20, 145], "offset": [-20, 5] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-5185657c5ced54d2" },
+              "id": "instance-label-instance-52839d0f-cf60-4fc9-8386-ab5c75186dd9",
+              "kind": "instance-label",
+              "order": 2
+            }
+          ]
+        },
+        {
+          "type": "port",
+          "id": "instance-5b84684f-dd03-4c40-b6b3-cd98669e11c4",
+          "coordinate": [200, 60],
+          "rotation": 180,
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [220, 65], "offset": [20, 5] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-0cde39ade0c0e93b" },
+              "id": "instance-label-instance-5b84684f-dd03-4c40-b6b3-cd98669e11c4",
+              "kind": "instance-label",
+              "order": 3
+            }
+          ]
+        },
+        {
+          "type": "port",
+          "id": "instance-82041017-8eca-49ac-8967-09a217414eb6",
+          "coordinate": [200, 100],
+          "rotation": 180,
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [220, 105], "offset": [20, 5] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-0aa80349b63649bf" },
+              "format": {
+                "runs": [
+                  {
+                    "children": ["v"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["dd"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "id": "instance-label-instance-82041017-8eca-49ac-8967-09a217414eb6",
+              "kind": "instance-label",
+              "order": 4
+            }
+          ]
+        },
+        {
+          "type": "port",
+          "id": "instance-4f489874-3b61-4955-bc82-70b6009d8d5c",
+          "coordinate": [200, 140],
+          "rotation": 180,
+          "labels": [
+            {
+              "alignment": "start",
+              "anchor": { "fallback": [220, 145], "offset": [20, 5] },
+              "bind": { "kind": "cell-terminal-name", "terminalId": "terminal-f5b957b7b96c0d82" },
+              "format": {
+                "runs": [
+                  {
+                    "children": ["v"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["ss"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "id": "instance-label-instance-4f489874-3b61-4955-bc82-70b6009d8d5c",
+              "kind": "instance-label",
+              "order": 5
+            }
+          ]
+        }
+      ],
+      "routes": [],
+      "connections": { "contacts": [], "unrouted": [] },
+      "nets": [
+        {
+          "at": { "terminal": ["instance-7a246519-a1af-47a9-b8e5-2eaf8a76c453", "P"] },
+          "id": "net-cell-pin-6762aa3bab2f398c"
+        },
+        {
+          "at": { "terminal": ["instance-9096c2a4-734f-41b2-8b2f-964bc8788cca", "P"] },
+          "id": "net-cell-pin-22b579e2261023d9"
+        },
+        {
+          "at": { "terminal": ["instance-52839d0f-cf60-4fc9-8386-ab5c75186dd9", "P"] },
+          "id": "net-cell-pin-5185657c5ced54d2"
+        },
+        {
+          "at": { "terminal": ["instance-5b84684f-dd03-4c40-b6b3-cd98669e11c4", "P"] },
+          "id": "net-cell-pin-0cde39ade0c0e93b"
+        },
+        {
+          "at": { "terminal": ["instance-82041017-8eca-49ac-8967-09a217414eb6", "P"] },
+          "id": "net-cell-pin-0aa80349b63649bf"
+        },
+        {
+          "at": { "terminal": ["instance-4f489874-3b61-4955-bc82-70b6009d8d5c", "P"] },
+          "id": "net-cell-pin-f5b957b7b96c0d82"
+        }
+      ],
+      "junctions": [],
+      "annotations": [],
+      "drafting": { "objects": [] },
+      "connectivityEvidence": [],
+      "sourceStatus": "connectivity-modified",
+      "revision": 2
+    }
+  ],
+  "componentDefinitions": [
+    {
+      "electrical": {
+        "capabilities": {
+          "supportsBulkBinding": false,
+          "supportsModel": false,
+          "supportsValueAnnotation": false
+        },
+        "deviceClass": "net-marker",
+        "dialects": ["spice", "spectre"],
+        "id": "ground",
+        "parameters": [],
+        "pinOrder": ["0"],
+        "referencePrefix": null,
+        "symbolId": "ground",
+        "targetPolicy": "none"
+      },
+      "symbol": {
+        "id": "ground",
+        "labelVisibility": "hidden",
+        "name": "Ground",
+        "pins": [
+          {
+            "at": [0, -10],
+            "direction": "north",
+            "name": "0",
+            "presentation": { "leadLength": 10, "visibility": "visible" },
+            "role": "ground"
+          }
+        ],
+        "primitives": [
+          {
+            "from": [0, -10],
+            "kind": "line",
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" },
+            "to": [0, 0]
+          },
+          {
+            "from": [-6.395349, 0],
+            "kind": "line",
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "ground" },
+            "to": [6.395349, 0]
+          },
+          {
+            "from": [-4.069767, 5.813953],
+            "kind": "line",
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "ground" },
+            "to": [4.069767, 5.813953]
+          },
+          {
+            "from": [-2.325581, 11.046512],
+            "kind": "line",
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "ground" },
+            "to": [2.325581, 11.046512]
+          }
+        ],
+        "schemaVersion": 1,
+        "variants": [],
+        "viewBox": { "height": 31, "width": 24, "x": -12, "y": -14 }
+      }
+    },
+    {
+      "generatedFrom": {
+        "name": "pi4_tgate_lvt",
+        "presentation": {
+          "minimumBodySize": { "height": 120, "width": 80 },
+          "pinPlacements": [
+            {
+              "offset": 0,
+              "side": "north",
+              "terminalId": "terminal-0aa80349b63649bf"
+            },
+            {
+              "offset": 0,
+              "side": "south",
+              "terminalId": "terminal-f5b957b7b96c0d82"
+            },
+            {
+              "offset": -20,
+              "side": "west",
+              "terminalId": "terminal-6762aa3bab2f398c"
+            },
+            {
+              "offset": 0,
+              "side": "west",
+              "terminalId": "terminal-22b579e2261023d9"
+            },
+            {
+              "offset": 20,
+              "side": "west",
+              "terminalId": "terminal-5185657c5ced54d2"
+            },
+            {
+              "offset": 0,
+              "side": "east",
+              "terminalId": "terminal-0cde39ade0c0e93b"
+            }
+          ]
+        },
+        "terminals": [
+          {
+            "direction": "passive",
+            "id": "terminal-6762aa3bab2f398c",
+            "name": "a",
+            "nameContent": {
+              "runs": [
+                {
+                  "children": ["a"],
+                  "styles": ["italic", "bold"]
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-22b579e2261023d9",
+            "name": "b",
+            "nameContent": {
+              "runs": [
+                {
+                  "children": ["b"],
+                  "styles": ["italic", "bold"]
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-5185657c5ced54d2",
+            "name": "en",
+            "nameContent": {
+              "runs": [
+                {
+                  "children": ["en"],
+                  "styles": ["italic", "bold"]
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-0cde39ade0c0e93b",
+            "name": "enb",
+            "nameContent": {
+              "runs": [
+                {
+                  "children": ["enb"],
+                  "styles": ["italic", "bold"]
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-0aa80349b63649bf",
+            "name": "vdd",
+            "nameContent": {
+              "runs": [
+                {
+                  "children": ["v"],
+                  "styles": ["italic", "bold"]
+                },
+                {
+                  "children": ["dd"],
+                  "styles": ["subscript", "bold"]
+                }
+              ]
+            }
+          },
+          {
+            "direction": "passive",
+            "id": "terminal-f5b957b7b96c0d82",
+            "name": "vss",
+            "nameContent": {
+              "runs": [
+                {
+                  "children": ["v"],
+                  "styles": ["italic", "bold"]
+                },
+                {
+                  "children": ["ss"],
+                  "styles": ["subscript", "bold"]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "symbol": {
+        "hierarchicalBlock": true,
+        "id": "hierarchical-symbol-bd24febb6a337daf",
+        "name": "pi4_tgate_lvt",
+        "pins": [
+          {
+            "at": [-50, -20],
+            "direction": "west",
+            "name": "a",
+            "presentation": {
+              "leadLength": 10,
+              "nameContent": {
+                "runs": [
+                  {
+                    "children": ["a"],
+                    "styles": ["italic", "bold"]
+                  }
+                ]
+              },
+              "showName": true,
+              "visibility": "visible"
+            },
+            "role": "hierarchical-port"
+          },
+          {
+            "at": [-50, 0],
+            "direction": "west",
+            "name": "b",
+            "presentation": {
+              "leadLength": 10,
+              "nameContent": {
+                "runs": [
+                  {
+                    "children": ["b"],
+                    "styles": ["italic", "bold"]
+                  }
+                ]
+              },
+              "showName": true,
+              "visibility": "visible"
+            },
+            "role": "hierarchical-port"
+          },
+          {
+            "at": [-50, 20],
+            "direction": "west",
+            "name": "en",
+            "presentation": {
+              "leadLength": 10,
+              "nameContent": {
+                "runs": [
+                  {
+                    "children": ["en"],
+                    "styles": ["italic", "bold"]
+                  }
+                ]
+              },
+              "showName": true,
+              "visibility": "visible"
+            },
+            "role": "hierarchical-port"
+          },
+          {
+            "at": [50, 0],
+            "direction": "east",
+            "name": "enb",
+            "presentation": {
+              "leadLength": 10,
+              "nameContent": {
+                "runs": [
+                  {
+                    "children": ["enb"],
+                    "styles": ["italic", "bold"]
+                  }
+                ]
+              },
+              "showName": true,
+              "visibility": "visible"
+            },
+            "role": "hierarchical-port"
+          },
+          {
+            "at": [0, -70],
+            "direction": "north",
+            "name": "vdd",
+            "presentation": {
+              "leadLength": 10,
+              "nameContent": {
+                "runs": [
+                  {
+                    "children": ["v"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["dd"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "showName": true,
+              "visibility": "visible"
+            },
+            "role": "hierarchical-port"
+          },
+          {
+            "at": [0, 70],
+            "direction": "south",
+            "name": "vss",
+            "presentation": {
+              "leadLength": 10,
+              "nameContent": {
+                "runs": [
+                  {
+                    "children": ["v"],
+                    "styles": ["italic", "bold"]
+                  },
+                  {
+                    "children": ["ss"],
+                    "styles": ["subscript", "bold"]
+                  }
+                ]
+              },
+              "showName": true,
+              "visibility": "visible"
+            },
+            "role": "hierarchical-port"
+          }
+        ],
+        "primitives": [
+          {
+            "fill": "none",
+            "fillableBody": true,
+            "kind": "polygon",
+            "points": [
+              [-40, -60],
+              [40, -60],
+              [40, 60],
+              [-40, 60]
+            ],
+            "stroke": "foreground"
+          },
+          {
+            "from": [-50, -20],
+            "kind": "line",
+            "to": [-40, -20]
+          },
+          {
+            "from": [-50, 0],
+            "kind": "line",
+            "to": [-40, 0]
+          },
+          {
+            "from": [-50, 20],
+            "kind": "line",
+            "to": [-40, 20]
+          },
+          {
+            "from": [50, 0],
+            "kind": "line",
+            "to": [40, 0]
+          },
+          {
+            "from": [0, -70],
+            "kind": "line",
+            "to": [0, -60]
+          },
+          {
+            "from": [0, 70],
+            "kind": "line",
+            "to": [0, 60]
+          }
+        ],
+        "schemaVersion": 1,
+        "variants": [],
+        "viewBox": { "height": 140, "width": 100, "x": -50, "y": -70 }
+      }
+    },
+    {
+      "electrical": {
+        "capabilities": {
+          "supportsBulkBinding": true,
+          "supportsModel": true,
+          "supportsValueAnnotation": true
+        },
+        "deviceClass": "mos",
+        "dialects": ["spice", "spectre"],
+        "id": "nmos",
+        "mosBulkClass": "nmos",
+        "parameters": [
+          {
+            "defaultValue": "1u",
+            "displayRole": "width",
+            "editor": "text",
+            "help": "Total channel width",
+            "label": "W",
+            "name": "w",
+            "placeholder": "1u",
+            "required": true,
+            "unitHint": "m"
+          },
+          {
+            "defaultValue": "150n",
+            "displayRole": "length",
+            "editor": "text",
+            "help": "Channel length",
+            "label": "L",
+            "name": "l",
+            "placeholder": "150n",
+            "required": true,
+            "unitHint": "m"
+          },
+          {
+            "defaultValue": "1",
+            "displayRole": "finger-count",
+            "editor": "decimal",
+            "help": "Finger count, so finger width is W / NF",
+            "label": "NF",
+            "name": "nf",
+            "placeholder": "1",
+            "required": false
+          },
+          {
+            "defaultValue": "1",
+            "displayRole": "multiplier",
+            "editor": "decimal",
+            "help": "Parallel multiplier",
+            "label": "M",
+            "name": "m",
+            "placeholder": "1",
+            "required": false
+          }
+        ],
+        "pinOrder": ["D", "G", "S", "B"],
+        "referencePrefix": "M",
+        "seriesInsertionPinPair": ["D", "S"],
+        "symbolId": "nmos",
+        "targetPolicy": "required-model"
+      },
+      "symbol": {
+        "defaultVariantId": "textbook-3terminal",
+        "id": "nmos",
+        "name": "NMOS",
+        "pins": [
+          {
+            "at": [10, -20],
+            "direction": "north",
+            "name": "D",
+            "presentation": { "leadLength": 10, "visibility": "visible" },
+            "role": "drain"
+          },
+          {
+            "at": [-20, 0],
+            "direction": "west",
+            "name": "G",
+            "presentation": { "leadLength": 10, "visibility": "visible" },
+            "role": "gate"
+          },
+          {
+            "at": [10, 20],
+            "direction": "south",
+            "name": "S",
+            "presentation": { "leadLength": 10, "visibility": "visible" },
+            "role": "source"
+          },
+          {
+            "at": [20, 0],
+            "direction": "east",
+            "name": "B",
+            "presentation": { "leadLength": 10, "visibility": "visible" },
+            "role": "bulk"
+          }
+        ],
+        "primitives": [
+          {
+            "kind": "polyline",
+            "points": [
+              [-4.244186, -6.976744],
+              [10, -6.976744],
+              [10, -20]
+            ],
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" }
+          },
+          {
+            "kind": "polyline",
+            "part": "source-arrow-host",
+            "points": [
+              [-4.244186, 6.976744],
+              [10, 6.976744],
+              [10, 20]
+            ],
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" }
+          },
+          {
+            "fill": "foreground",
+            "kind": "polygon",
+            "part": "gate-bar",
+            "points": [
+              [-11.802326, -9.593023],
+              [-11.802326, 9.593023],
+              [-8.895349, 9.593023],
+              [-8.895349, -9.593023]
+            ],
+            "stroke": "none"
+          },
+          {
+            "fill": "foreground",
+            "kind": "polygon",
+            "part": "gate-bar",
+            "points": [
+              [-6.569767, -12.5],
+              [-6.569767, 12.5],
+              [-3.662791, 12.5],
+              [-3.662791, -12.5]
+            ],
+            "stroke": "none"
+          },
+          {
+            "from": [-8.895349, 0],
+            "kind": "line",
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" },
+            "to": [-20, 0]
+          },
+          {
+            "from": [-3.662791, 0],
+            "kind": "line",
+            "part": "bulk-lead",
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" },
+            "to": [10, 0]
+          },
+          {
+            "from": [16.395349, 0],
+            "kind": "line",
+            "part": "bulk-lead",
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" },
+            "to": [20, 0]
+          },
+          {
+            "fill": "foreground",
+            "kind": "polygon",
+            "part": "bulk-lead",
+            "points": [
+              [10, 0],
+              [16.395349, -3.488372],
+              [16.395349, 3.488372]
+            ],
+            "stroke": "none"
+          }
+        ],
+        "schemaVersion": 1,
+        "variants": [
+          {
+            "additionalPrimitives": [
+              {
+                "kind": "polyline",
+                "part": "source-arrow",
+                "points": [
+                  [-3.662791, 6.976744],
+                  [10, 6.976744],
+                  [10, 20]
+                ],
+                "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" }
+              },
+              {
+                "fill": "foreground",
+                "kind": "polygon",
+                "part": "source-arrow",
+                "points": [
+                  [10.581395, 6.976744],
+                  [1.27907, 2.906977],
+                  [1.27907, 11.046512]
+                ],
+                "stroke": "none"
+              }
+            ],
+            "auxiliaryPins": [
+              {
+                "at": [-4, 0],
+                "direction": "east",
+                "name": "B",
+                "routing": { "escape": "outward", "preferredLanding": [0, 0] }
+              }
+            ],
+            "hiddenPinNames": ["B"],
+            "hiddenPrimitiveParts": ["bulk-lead", "source-arrow-host"],
+            "id": "textbook-3terminal"
+          }
+        ],
+        "viewBox": { "height": 48, "width": 48, "x": -24, "y": -24 }
+      }
+    },
+    {
+      "electrical": {
+        "capabilities": {
+          "supportsBulkBinding": true,
+          "supportsModel": true,
+          "supportsValueAnnotation": true
+        },
+        "deviceClass": "mos",
+        "dialects": ["spice", "spectre"],
+        "id": "pmos",
+        "mosBulkClass": "pmos",
+        "parameters": [
+          {
+            "defaultValue": "1u",
+            "displayRole": "width",
+            "editor": "text",
+            "help": "Total channel width",
+            "label": "W",
+            "name": "w",
+            "placeholder": "1u",
+            "required": true,
+            "unitHint": "m"
+          },
+          {
+            "defaultValue": "150n",
+            "displayRole": "length",
+            "editor": "text",
+            "help": "Channel length",
+            "label": "L",
+            "name": "l",
+            "placeholder": "150n",
+            "required": true,
+            "unitHint": "m"
+          },
+          {
+            "defaultValue": "1",
+            "displayRole": "finger-count",
+            "editor": "decimal",
+            "help": "Finger count, so finger width is W / NF",
+            "label": "NF",
+            "name": "nf",
+            "placeholder": "1",
+            "required": false
+          },
+          {
+            "defaultValue": "1",
+            "displayRole": "multiplier",
+            "editor": "decimal",
+            "help": "Parallel multiplier",
+            "label": "M",
+            "name": "m",
+            "placeholder": "1",
+            "required": false
+          }
+        ],
+        "pinOrder": ["D", "G", "S", "B"],
+        "referencePrefix": "M",
+        "seriesInsertionPinPair": ["D", "S"],
+        "symbolId": "pmos",
+        "targetPolicy": "required-model"
+      },
+      "symbol": {
+        "defaultVariantId": "textbook-3terminal",
+        "id": "pmos",
+        "name": "PMOS",
+        "pins": [
+          {
+            "at": [10, 20],
+            "direction": "south",
+            "name": "D",
+            "presentation": { "leadLength": 10, "visibility": "visible" },
+            "role": "drain"
+          },
+          {
+            "at": [-20, 0],
+            "direction": "west",
+            "name": "G",
+            "presentation": { "leadLength": 10, "visibility": "visible" },
+            "role": "gate"
+          },
+          {
+            "at": [10, -20],
+            "direction": "north",
+            "name": "S",
+            "presentation": { "leadLength": 10, "visibility": "visible" },
+            "role": "source"
+          },
+          {
+            "at": [20, 0],
+            "direction": "east",
+            "name": "B",
+            "presentation": { "leadLength": 10, "visibility": "visible" },
+            "role": "bulk"
+          }
+        ],
+        "primitives": [
+          {
+            "kind": "polyline",
+            "points": [
+              [-4.244186, 6.976744],
+              [10, 6.976744],
+              [10, 20]
+            ],
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" }
+          },
+          {
+            "kind": "polyline",
+            "part": "source-arrow-host",
+            "points": [
+              [-4.244186, -6.976744],
+              [10, -6.976744],
+              [10, -20]
+            ],
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" }
+          },
+          {
+            "fill": "foreground",
+            "kind": "polygon",
+            "part": "gate-bar",
+            "points": [
+              [-11.802326, -9.593023],
+              [-11.802326, 9.593023],
+              [-8.895349, 9.593023],
+              [-8.895349, -9.593023]
+            ],
+            "stroke": "none"
+          },
+          {
+            "fill": "foreground",
+            "kind": "polygon",
+            "part": "gate-bar",
+            "points": [
+              [-6.569767, -12.5],
+              [-6.569767, 12.5],
+              [-3.662791, 12.5],
+              [-3.662791, -12.5]
+            ],
+            "stroke": "none"
+          },
+          {
+            "from": [-8.895349, 0],
+            "kind": "line",
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" },
+            "to": [-20, 0]
+          },
+          {
+            "from": [-3.662791, 0],
+            "kind": "line",
+            "part": "bulk-lead",
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" },
+            "to": [13.604651, 0]
+          },
+          {
+            "fill": "foreground",
+            "kind": "polygon",
+            "part": "bulk-lead",
+            "points": [
+              [20, 0],
+              [13.604651, -3.77907],
+              [13.604651, 3.77907]
+            ],
+            "stroke": "none"
+          }
+        ],
+        "schemaVersion": 1,
+        "variants": [
+          {
+            "additionalPrimitives": [
+              {
+                "kind": "polyline",
+                "part": "source-arrow",
+                "points": [
+                  [5.639535, -7.122093],
+                  [10, -7.122093],
+                  [10, -20]
+                ],
+                "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" }
+              },
+              {
+                "fill": "foreground",
+                "kind": "polygon",
+                "part": "source-arrow",
+                "points": [
+                  [-3.662791, -7.122093],
+                  [5.639535, -11.19186],
+                  [5.639535, -3.052326]
+                ],
+                "stroke": "none"
+              }
+            ],
+            "auxiliaryPins": [
+              {
+                "at": [-4, 0],
+                "direction": "east",
+                "name": "B",
+                "routing": { "escape": "outward", "preferredLanding": [0, 0] }
+              }
+            ],
+            "hiddenPinNames": ["B"],
+            "hiddenPrimitiveParts": ["bulk-lead", "source-arrow-host"],
+            "id": "textbook-3terminal"
+          }
+        ],
+        "viewBox": { "height": 48, "width": 48, "x": -24, "y": -24 }
+      }
+    },
+    {
+      "symbol": {
+        "id": "port",
+        "name": "Port",
+        "pins": [
+          {
+            "at": [0, 0],
+            "direction": "east",
+            "name": "P",
+            "presentation": { "leadLength": 10, "visibility": "visible" },
+            "role": "port"
+          }
+        ],
+        "primitives": [
+          {
+            "center": [-7.086614, 0],
+            "fill": "none",
+            "kind": "circle",
+            "radius": 2.47907,
+            "stroke": "foreground",
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" }
+          },
+          {
+            "from": [0, 0],
+            "kind": "line",
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" },
+            "to": [-4.607544, 0]
+          }
+        ],
+        "schemaVersion": 1,
+        "variants": [],
+        "viewBox": { "height": 14, "width": 18, "x": -14, "y": -7 }
+      }
+    },
+    {
+      "electrical": {
+        "capabilities": {
+          "supportsBulkBinding": false,
+          "supportsModel": false,
+          "supportsValueAnnotation": true
+        },
+        "deviceClass": "resistor",
+        "dialects": ["spice", "spectre"],
+        "id": "resistor",
+        "parameters": [
+          {
+            "defaultValue": "1k",
+            "displayRole": "value",
+            "editor": "text",
+            "help": "Resistance",
+            "label": "Value",
+            "name": "value",
+            "placeholder": "1k",
+            "required": true,
+            "unitHint": "Ohm"
+          }
+        ],
+        "pinOrder": ["1", "2"],
+        "referencePrefix": "R",
+        "symbolId": "resistor",
+        "targetPolicy": "builtin"
+      },
+      "symbol": {
+        "id": "resistor",
+        "name": "Resistor",
+        "pins": [
+          {
+            "at": [0, -20],
+            "direction": "north",
+            "name": "1",
+            "presentation": { "leadLength": 10, "visibility": "visible" },
+            "role": "passive"
+          },
+          {
+            "at": [0, 20],
+            "direction": "south",
+            "name": "2",
+            "presentation": { "leadLength": 10, "visibility": "visible" },
+            "role": "passive"
+          }
+        ],
+        "primitives": [
+          {
+            "bounds": { "height": 40, "width": 10.360465, "x": -4.988372, "y": -20 },
+            "data": "M 0 -20 L 0 -8.72093 L 5.372093 -6.395349 L -4.604651 -4.069767 L 5.372093 -1.162791 L -4.988372 1.744186 L 5.372093 4.651163 L -4.604651 7.55814 L 0 8.72093 L 0 20",
+            "kind": "path",
+            "style": {
+              "lineCap": "butt",
+              "lineJoin": "miter",
+              "miterLimit": 12,
+              "strokeRole": "normal"
+            }
+          }
+        ],
+        "schemaVersion": 1,
+        "variants": [],
+        "viewBox": { "height": 48, "width": 20, "x": -10, "y": -24 }
+      }
+    },
+    {
+      "electrical": {
+        "capabilities": {
+          "supportsBulkBinding": false,
+          "supportsModel": false,
+          "supportsValueAnnotation": false
+        },
+        "deviceClass": "net-marker",
+        "dialects": ["spice", "spectre"],
+        "id": "vdd-port",
+        "parameters": [],
+        "pinOrder": ["P"],
+        "referencePrefix": null,
+        "symbolId": "vdd-port",
+        "targetPolicy": "none"
+      },
+      "symbol": {
+        "id": "vdd-port",
+        "labelVisibility": "hidden",
+        "name": "VDD Power Port",
+        "pins": [
+          {
+            "at": [0, 20],
+            "direction": "south",
+            "name": "P",
+            "presentation": { "leadLength": 10, "visibility": "visible" },
+            "role": "power"
+          }
+        ],
+        "primitives": [
+          {
+            "from": [0, 20],
+            "kind": "line",
+            "style": { "lineCap": "butt", "lineJoin": "miter", "strokeRole": "normal" },
+            "to": [0, 1.5]
+          },
+          {
+            "fill": "foreground",
+            "kind": "polygon",
+            "points": [
+              [-10, -0.88],
+              [10, -0.88],
+              [10, 2.36],
+              [-10, 2.36]
+            ],
+            "stroke": "none"
+          }
+        ],
+        "schemaVersion": 1,
+        "variants": [],
+        "viewBox": { "height": 26, "width": 24, "x": -12, "y": -2 }
+      }
+    }
+  ],
+  "externalSubcircuitDefinitions": [
+    {
+      "formalParameters": [
+        {
+          "defaultValue": "1",
+          "name": "w"
+        },
+        {
+          "defaultValue": "1",
+          "name": "l"
+        },
+        {
+          "defaultValue": "1",
+          "name": "nf"
+        },
+        {
+          "defaultValue": "1",
+          "name": "m"
+        },
+        {
+          "defaultValue": "0",
+          "name": "ad"
+        },
+        {
+          "defaultValue": "0",
+          "name": "as"
+        },
+        {
+          "defaultValue": "0",
+          "name": "pd"
+        },
+        {
+          "defaultValue": "0",
+          "name": "ps"
+        },
+        {
+          "defaultValue": "{0.14/w}",
+          "name": "nrd"
+        },
+        {
+          "defaultValue": "{0.14/w}",
+          "name": "nrs"
+        }
+      ],
+      "id": "external-subcircuit-27f716b14d59fc10",
+      "interfaceStatus": "declared",
+      "name": "sky130_fd_pr__pfet_01v8",
+      "terminals": [
+        {
+          "direction": "passive",
+          "id": "external-subcircuit-terminal-7921a0096089118d",
+          "name": "D"
+        },
+        {
+          "direction": "passive",
+          "id": "external-subcircuit-terminal-79219f0960890fda",
+          "name": "G"
+        },
+        {
+          "direction": "passive",
+          "id": "external-subcircuit-terminal-79219e0960890e27",
+          "name": "S"
+        },
+        {
+          "direction": "passive",
+          "id": "external-subcircuit-terminal-79219d0960890c74",
+          "name": "B"
+        }
+      ]
+    },
+    {
+      "formalParameters": [
+        {
+          "defaultValue": "1",
+          "name": "w"
+        },
+        {
+          "defaultValue": "1",
+          "name": "l"
+        },
+        {
+          "defaultValue": "1",
+          "name": "nf"
+        },
+        {
+          "defaultValue": "1",
+          "name": "m"
+        },
+        {
+          "defaultValue": "0",
+          "name": "ad"
+        },
+        {
+          "defaultValue": "0",
+          "name": "as"
+        },
+        {
+          "defaultValue": "0",
+          "name": "pd"
+        },
+        {
+          "defaultValue": "0",
+          "name": "ps"
+        },
+        {
+          "defaultValue": "{0.14/w}",
+          "name": "nrd"
+        },
+        {
+          "defaultValue": "{0.14/w}",
+          "name": "nrs"
+        }
+      ],
+      "id": "external-subcircuit-e5ee3d17d0c7c89a",
+      "interfaceStatus": "declared",
+      "name": "sky130_fd_pr__nfet_01v8",
+      "terminals": [
+        {
+          "direction": "passive",
+          "id": "external-subcircuit-terminal-353df4da271bcc2b",
+          "name": "D"
+        },
+        {
+          "direction": "passive",
+          "id": "external-subcircuit-terminal-353df3da271bca78",
+          "name": "G"
+        },
+        {
+          "direction": "passive",
+          "id": "external-subcircuit-terminal-353df6da271bcf91",
+          "name": "S"
+        },
+        {
+          "direction": "passive",
+          "id": "external-subcircuit-terminal-353df5da271bcdde",
+          "name": "B"
+        }
+      ]
+    }
+  ],
+  "simulationFolders": [],
+  "source": { "dialect": "none", "entry": null, "files": [], "sourcePolicy": "copy" },
+  "symbolLibrary": { "hash": "razavi-reference-v1", "id": "razavi-symbols", "version": "1" },
+  "structureRevision": 5
+}
