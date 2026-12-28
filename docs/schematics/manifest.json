@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "milestone": "milestone-1-dual-engine-readable-schematics",
+  "engines": {
+    "cktir_flow": {
+      "license": "Apache-2.0",
+      "style": "textbook-v1"
+    },
+    "analog_canvas": {
+      "license": "AGPL-3.0-only (design exception for exported drawings)",
+      "mcp_version": "0.17.186"
+    }
+  },
+  "sheets": [
+    {
+      "track": "A",
+      "block": "ctle_5g",
+      "module": "serdes_rx_ctle_shunt_5g_pdk",
+      "spice_source": "analog/rx/cmos_rx/spice/rx_ctle_shunt_5g_pdk.spice",
+      "device_count": 12,
+      "instance_count": 5,
+      "port_count": 9,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/ctle_5g/serdes_rx_ctle_shunt_5g_pdk.sketch.json",
+        "geom": "docs/schematics/cktir_flow/ctle_5g/serdes_rx_ctle_shunt_5g_pdk.geom.json",
+        "svg": "docs/schematics/cktir_flow/ctle_5g/serdes_rx_ctle_shunt_5g_pdk.svg",
+        "png": "docs/schematics/cktir_flow/ctle_5g/serdes_rx_ctle_shunt_5g_pdk.png",
+        "audit_violations": 0,
+        "status": "approved"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/ctle_5g/serdes_rx_ctle_shunt_5g_pdk.sp",
+        "icproj": "docs/schematics/analog_canvas/ctle_5g/serdes_rx_ctle_shunt_5g_pdk.icproj.json",
+        "svg": "docs/schematics/analog_canvas/ctle_5g/serdes_rx_ctle_shunt_5g_pdk.svg",
+        "png": "docs/schematics/analog_canvas/ctle_5g/serdes_rx_ctle_shunt_5g_pdk.png",
+        "status": "rendered"
+      }
+    },
+    {
+      "track": "A",
+      "block": "ctle_5g",
+      "module": "rx_ctle_ind_6n5_pdk",
+      "spice_source": "analog/rx/cmos_rx/spice/rx_ctle_shunt_5g_pdk.spice",
+      "device_count": 15,
+      "instance_count": 0,
+      "port_count": 4,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/ctle_5g/rx_ctle_ind_6n5_pdk.sketch.json",
+        "geom": "docs/schematics/cktir_flow/ctle_5g/rx_ctle_ind_6n5_pdk.geom.json",
+        "svg": "docs/schematics/cktir_flow/ctle_5g/rx_ctle_ind_6n5_pdk.svg",
+        "png": "docs/schematics/cktir_flow/ctle_5g/rx_ctle_ind_6n5_pdk.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/ctle_5g/rx_ctle_ind_6n5_pdk.sp",
+        "icproj": "docs/schematics/analog_canvas/ctle_5g/rx_ctle_ind_6n5_pdk.icproj.json",
+        "svg": "docs/schematics/analog_canvas/ctle_5g/rx_ctle_ind_6n5_pdk.svg",
+        "png": "docs/schematics/analog_canvas/ctle_5g/rx_ctle_ind_6n5_pdk.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "A",
+      "block": "slicer_5g",
+      "module": "serdes_rx_sa_comp_5g",
+      "spice_source": "analog/rx/cmos_rx/spice/rx_dt_sampler_5g.spice",
+      "device_count": 15,
+      "instance_count": 1,
+      "port_count": 13,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sa_comp_5g.sketch.json",
+        "geom": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sa_comp_5g.geom.json",
+        "svg": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sa_comp_5g.svg",
+        "png": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sa_comp_5g.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sa_comp_5g.sp",
+        "icproj": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sa_comp_5g.icproj.json",
+        "svg": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sa_comp_5g.svg",
+        "png": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sa_comp_5g.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "A",
+      "block": "slicer_5g",
+      "module": "serdes_rx_sr_latch_5g",
+      "spice_source": "analog/rx/cmos_rx/spice/rx_dt_sampler_5g.spice",
+      "device_count": 16,
+      "instance_count": 0,
+      "port_count": 6,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sr_latch_5g.sketch.json",
+        "geom": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sr_latch_5g.geom.json",
+        "svg": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sr_latch_5g.svg",
+        "png": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sr_latch_5g.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sr_latch_5g.sp",
+        "icproj": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sr_latch_5g.icproj.json",
+        "svg": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sr_latch_5g.svg",
+        "png": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sr_latch_5g.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "A",
+      "block": "tcoil_5g",
+      "module": "hs_tcoil_m5m4_em",
+      "spice_source": "analog/io/hs_5g/spice/hs_tcoil_m5m4_em.spice",
+      "device_count": 13,
+      "instance_count": 0,
+      "port_count": 4,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/tcoil_5g/hs_tcoil_m5m4_em.sketch.json",
+        "geom": "docs/schematics/cktir_flow/tcoil_5g/hs_tcoil_m5m4_em.geom.json",
+        "svg": "docs/schematics/cktir_flow/tcoil_5g/hs_tcoil_m5m4_em.svg",
+        "png": "docs/schematics/cktir_flow/tcoil_5g/hs_tcoil_m5m4_em.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/tcoil_5g/hs_tcoil_m5m4_em.sp",
+        "icproj": "docs/schematics/analog_canvas/tcoil_5g/hs_tcoil_m5m4_em.icproj.json",
+        "svg": "docs/schematics/analog_canvas/tcoil_5g/hs_tcoil_m5m4_em.svg",
+        "png": "docs/schematics/analog_canvas/tcoil_5g/hs_tcoil_m5m4_em.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "A",
+      "block": "hs_esd_5g",
+      "module": "hbm_source_2kv",
+      "spice_source": "analog/io/hs_5g/spice/hs_io_esd_5g.spice",
+      "device_count": 6,
+      "instance_count": 0,
+      "port_count": 2,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/hs_esd_5g/hbm_source_2kv.sketch.json",
+        "geom": "docs/schematics/cktir_flow/hs_esd_5g/hbm_source_2kv.geom.json",
+        "svg": "docs/schematics/cktir_flow/hs_esd_5g/hbm_source_2kv.svg",
+        "png": "docs/schematics/cktir_flow/hs_esd_5g/hbm_source_2kv.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/hs_esd_5g/hbm_source_2kv.sp",
+        "icproj": "docs/schematics/analog_canvas/hs_esd_5g/hbm_source_2kv.icproj.json",
+        "svg": "docs/schematics/analog_canvas/hs_esd_5g/hbm_source_2kv.svg",
+        "png": "docs/schematics/analog_canvas/hs_esd_5g/hbm_source_2kv.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "B",
+      "block": "lc_vco_5g",
+      "module": "vco5g_lc_core_oct_pdk",
+      "spice_source": "analog/pll/vco_5g/spice/lc_5g_div2_oct_pdk.spice",
+      "device_count": 12,
+      "instance_count": 2,
+      "port_count": 9,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_lc_core_oct_pdk.sketch.json",
+        "geom": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_lc_core_oct_pdk.geom.json",
+        "svg": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_lc_core_oct_pdk.svg",
+        "png": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_lc_core_oct_pdk.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_lc_core_oct_pdk.sp",
+        "icproj": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_lc_core_oct_pdk.icproj.json",
+        "svg": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_lc_core_oct_pdk.svg",
+        "png": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_lc_core_oct_pdk.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "B",
+      "block": "lc_vco_5g",
+      "module": "vco5g_oct_div2_quad",
+      "spice_source": "analog/pll/vco_5g/spice/lc_5g_div2_oct_pdk.spice",
+      "device_count": 8,
+      "instance_count": 2,
+      "port_count": 8,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_div2_quad.sketch.json",
+        "geom": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_div2_quad.geom.json",
+        "svg": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_div2_quad.svg",
+        "png": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_div2_quad.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_div2_quad.sp",
+        "icproj": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_div2_quad.icproj.json",
+        "svg": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_div2_quad.svg",
+        "png": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_div2_quad.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "B",
+      "block": "lc_vco_5g",
+      "module": "vco5g_oct_cml_latch_5g",
+      "spice_source": "analog/pll/vco_5g/spice/lc_5g_div2_oct_pdk.spice",
+      "device_count": 11,
+      "instance_count": 0,
+      "port_count": 9,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_cml_latch_5g.sketch.json",
+        "geom": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_cml_latch_5g.geom.json",
+        "svg": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_cml_latch_5g.svg",
+        "png": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_cml_latch_5g.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_cml_latch_5g.sp",
+        "icproj": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_cml_latch_5g.icproj.json",
+        "svg": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_cml_latch_5g.svg",
+        "png": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_cml_latch_5g.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "B",
+      "block": "lc_vco_5g",
+      "module": "vco5g_oct_bank_unit",
+      "spice_source": "analog/pll/vco_5g/spice/lc_5g_div2_oct_pdk.spice",
+      "device_count": 9,
+      "instance_count": 0,
+      "port_count": 5,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_bank_unit.sketch.json",
+        "geom": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_bank_unit.geom.json",
+        "svg": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_bank_unit.svg",
+        "png": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_bank_unit.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_bank_unit.sp",
+        "icproj": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_bank_unit.icproj.json",
+        "svg": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_bank_unit.svg",
+        "png": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_bank_unit.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "B",
+      "block": "div_ab_5g",
+      "module": "divab2_diff_latch",
+      "spice_source": "analog/pll/divider/spice/pll_div_ab_5g_v2.spice",
+      "device_count": 10,
+      "instance_count": 3,
+      "port_count": 10,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/div_ab_5g/divab2_diff_latch.sketch.json",
+        "geom": "docs/schematics/cktir_flow/div_ab_5g/divab2_diff_latch.geom.json",
+        "svg": "docs/schematics/cktir_flow/div_ab_5g/divab2_diff_latch.svg",
+        "png": "docs/schematics/cktir_flow/div_ab_5g/divab2_diff_latch.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/div_ab_5g/divab2_diff_latch.sp",
+        "icproj": "docs/schematics/analog_canvas/div_ab_5g/divab2_diff_latch.icproj.json",
+        "svg": "docs/schematics/analog_canvas/div_ab_5g/divab2_diff_latch.svg",
+        "png": "docs/schematics/analog_canvas/div_ab_5g/divab2_diff_latch.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "B",
+      "block": "div_ab_5g",
+      "module": "divab2_saff_dff",
+      "spice_source": "analog/pll/divider/spice/pll_div_ab_5g_v2.spice",
+      "device_count": 22,
+      "instance_count": 2,
+      "port_count": 9,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/div_ab_5g/divab2_saff_dff.sketch.json",
+        "geom": "docs/schematics/cktir_flow/div_ab_5g/divab2_saff_dff.geom.json",
+        "svg": "docs/schematics/cktir_flow/div_ab_5g/divab2_saff_dff.svg",
+        "png": "docs/schematics/cktir_flow/div_ab_5g/divab2_saff_dff.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/div_ab_5g/divab2_saff_dff.sp",
+        "icproj": "docs/schematics/analog_canvas/div_ab_5g/divab2_saff_dff.icproj.json",
+        "svg": "docs/schematics/analog_canvas/div_ab_5g/divab2_saff_dff.svg",
+        "png": "docs/schematics/analog_canvas/div_ab_5g/divab2_saff_dff.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "C",
+      "block": "lf_5g",
+      "module": "lf_5g_prog_pdk",
+      "spice_source": "analog/pll/loop_filter/spice/passive_rc_5g_prog.spice",
+      "device_count": 43,
+      "instance_count": 0,
+      "port_count": 6,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/lf_5g/lf_5g_prog_pdk.sketch.json",
+        "geom": "docs/schematics/cktir_flow/lf_5g/lf_5g_prog_pdk.geom.json",
+        "svg": "docs/schematics/cktir_flow/lf_5g/lf_5g_prog_pdk.svg",
+        "png": "docs/schematics/cktir_flow/lf_5g/lf_5g_prog_pdk.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/lf_5g/lf_5g_prog_pdk.sp",
+        "icproj": "docs/schematics/analog_canvas/lf_5g/lf_5g_prog_pdk.icproj.json",
+        "svg": "docs/schematics/analog_canvas/lf_5g/lf_5g_prog_pdk.svg",
+        "png": "docs/schematics/analog_canvas/lf_5g/lf_5g_prog_pdk.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "C",
+      "block": "cp_v5",
+      "module": "cp_5g_prog_pdk",
+      "spice_source": "analog/pll/cp/spice/charge_pump_steer_v5_prog.spice",
+      "device_count": 73,
+      "instance_count": 0,
+      "port_count": 11,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/cp_v5/cp_5g_prog_pdk.sketch.json",
+        "geom": "docs/schematics/cktir_flow/cp_v5/cp_5g_prog_pdk.geom.json",
+        "svg": "docs/schematics/cktir_flow/cp_v5/cp_5g_prog_pdk.svg",
+        "png": "docs/schematics/cktir_flow/cp_v5/cp_5g_prog_pdk.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/cp_v5/cp_5g_prog_pdk.sp",
+        "icproj": "docs/schematics/analog_canvas/cp_v5/cp_5g_prog_pdk.icproj.json",
+        "svg": "docs/schematics/analog_canvas/cp_v5/cp_5g_prog_pdk.svg",
+        "png": "docs/schematics/analog_canvas/cp_v5/cp_5g_prog_pdk.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "C",
+      "block": "pfd_5g",
+      "module": "pfd_5g_prog_pdk",
+      "spice_source": "analog/pll/pfd/spice/pfd_sc_prog.spice",
+      "device_count": 112,
+      "instance_count": 0,
+      "port_count": 11,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/pfd_5g/pfd_5g_prog_pdk.sketch.json",
+        "geom": "docs/schematics/cktir_flow/pfd_5g/pfd_5g_prog_pdk.geom.json",
+        "svg": "docs/schematics/cktir_flow/pfd_5g/pfd_5g_prog_pdk.svg",
+        "png": "docs/schematics/cktir_flow/pfd_5g/pfd_5g_prog_pdk.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/pfd_5g/pfd_5g_prog_pdk.sp",
+        "icproj": "docs/schematics/analog_canvas/pfd_5g/pfd_5g_prog_pdk.icproj.json",
+        "svg": "docs/schematics/analog_canvas/pfd_5g/pfd_5g_prog_pdk.svg",
+        "png": "docs/schematics/analog_canvas/pfd_5g/pfd_5g_prog_pdk.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "C",
+      "block": "sspd_5g",
+      "module": "sspd_5g_pdk",
+      "spice_source": "analog/pll/sspd/spice/sspd_5g_pdk.spice",
+      "device_count": 66,
+      "instance_count": 24,
+      "port_count": 13,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/sspd_5g/sspd_5g_pdk.sketch.json",
+        "geom": "docs/schematics/cktir_flow/sspd_5g/sspd_5g_pdk.geom.json",
+        "svg": "docs/schematics/cktir_flow/sspd_5g/sspd_5g_pdk.svg",
+        "png": "docs/schematics/cktir_flow/sspd_5g/sspd_5g_pdk.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/sspd_5g/sspd_5g_pdk.sp",
+        "icproj": "docs/schematics/analog_canvas/sspd_5g/sspd_5g_pdk.icproj.json",
+        "svg": "docs/schematics/analog_canvas/sspd_5g/sspd_5g_pdk.svg",
+        "png": "docs/schematics/analog_canvas/sspd_5g/sspd_5g_pdk.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "D",
+      "block": "pi_v4_5g",
+      "module": "pi4_diff_rec",
+      "spice_source": "analog/rx/cmos_rx/spice/rx_pi_4ph_iq_5g_v4.spice",
+      "device_count": 18,
+      "instance_count": 3,
+      "port_count": 6,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/pi_v4_5g/pi4_diff_rec.sketch.json",
+        "geom": "docs/schematics/cktir_flow/pi_v4_5g/pi4_diff_rec.geom.json",
+        "svg": "docs/schematics/cktir_flow/pi_v4_5g/pi4_diff_rec.svg",
+        "png": "docs/schematics/cktir_flow/pi_v4_5g/pi4_diff_rec.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/pi_v4_5g/pi4_diff_rec.sp",
+        "icproj": "docs/schematics/analog_canvas/pi_v4_5g/pi4_diff_rec.icproj.json",
+        "svg": "docs/schematics/analog_canvas/pi_v4_5g/pi4_diff_rec.svg",
+        "png": "docs/schematics/analog_canvas/pi_v4_5g/pi4_diff_rec.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "D",
+      "block": "pi_v4_5g",
+      "module": "pi4_slice_r",
+      "spice_source": "analog/rx/cmos_rx/spice/rx_pi_4ph_iq_5g_v4.spice",
+      "device_count": 5,
+      "instance_count": 4,
+      "port_count": 7,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/pi_v4_5g/pi4_slice_r.sketch.json",
+        "geom": "docs/schematics/cktir_flow/pi_v4_5g/pi4_slice_r.geom.json",
+        "svg": "docs/schematics/cktir_flow/pi_v4_5g/pi4_slice_r.svg",
+        "png": "docs/schematics/cktir_flow/pi_v4_5g/pi4_slice_r.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/pi_v4_5g/pi4_slice_r.sp",
+        "icproj": "docs/schematics/analog_canvas/pi_v4_5g/pi4_slice_r.icproj.json",
+        "svg": "docs/schematics/analog_canvas/pi_v4_5g/pi4_slice_r.svg",
+        "png": "docs/schematics/analog_canvas/pi_v4_5g/pi4_slice_r.png",
+        "status": "pending"
+      }
+    },
+    {
+      "track": "D",
+      "block": "ldo_hv18",
+      "module": "serdes_ldo_hv18_core_v2",
+      "spice_source": "analog/ldo/spice/ldo_hv18_core_v2.spice",
+      "device_count": 20,
+      "instance_count": 9,
+      "port_count": 7,
+      "cktir_flow": {
+        "sketch": "docs/schematics/cktir_flow/ldo_hv18/serdes_ldo_hv18_core_v2.sketch.json",
+        "geom": "docs/schematics/cktir_flow/ldo_hv18/serdes_ldo_hv18_core_v2.geom.json",
+        "svg": "docs/schematics/cktir_flow/ldo_hv18/serdes_ldo_hv18_core_v2.svg",
+        "png": "docs/schematics/cktir_flow/ldo_hv18/serdes_ldo_hv18_core_v2.png",
+        "audit_violations": null,
+        "status": "pending"
+      },
+      "analog_canvas": {
+        "spice_in": "docs/schematics/analog_canvas/ldo_hv18/serdes_ldo_hv18_core_v2.sp",
+        "icproj": "docs/schematics/analog_canvas/ldo_hv18/serdes_ldo_hv18_core_v2.icproj.json",
+        "svg": "docs/schematics/analog_canvas/ldo_hv18/serdes_ldo_hv18_core_v2.svg",
+        "png": "docs/schematics/analog_canvas/ldo_hv18/serdes_ldo_hv18_core_v2.png",
+        "status": "pending"
+      }
+    }
+  ]
+}
