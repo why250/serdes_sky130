@@ -7,7 +7,7 @@ from pathlib import Path
 from cktir_flow.sketch import MarkerSpec, PlaceSpec, RailSpec, RouteSpec, SketchSpec, StubSpec
 
 import sys
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pathlib import Path as _Path; sys.path.insert(0, str(_Path(__file__).resolve().parent))
 from dual_engine_lib import (
     INTERMEDIATE,
     REPO,
