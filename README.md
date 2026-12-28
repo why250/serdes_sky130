@@ -80,6 +80,7 @@ python cktir/examples/cross_eda_migration_showcase/materialize_serdes_xschem.py 
 
 - **Zero-Install Interactive Schematic Preview:** [SKY130 SerDes 5G (`12/12`) → Xschem Live Demo](https://why250.github.io/cktir-flow/serdes_xschem_12x12.html)
 - **Prebuilt Xschem Bundle (1-Click Download):** [`serdes_sky130_xschem.zip` (Latest `cktir` Release)](https://github.com/why250/cktir/releases/latest/download/serdes_sky130_xschem.zip)
+- **Dual-Engine Textbook-Readable Schematics (19/19 Core Sheets):** [`docs/schematics/README.md`](docs/schematics/README.md) · [Side-by-Side Comparison Gallery (`cktir-flow` vs `analog-canvas`)](docs/schematics/comparison/index.html) · [`manifest.json`](docs/schematics/manifest.json)
 
 ## Documentation Map
 
@@ -93,5 +94,6 @@ python cktir/examples/cross_eda_migration_showcase/materialize_serdes_xschem.py 
 | Migration, After-Work Audit & Template Playbook | [docs/overview/template_playbook.md](docs/overview/template_playbook.md) |
 | Verification Methods, Jitter/Stats & $g_m/I_D$ Optimizer | [docs/verification/methods.md](docs/verification/methods.md), [docs/verification/optimization_toolkit.md](docs/verification/optimization_toolkit.md) |
 | Interactive Design Workbench | [web/design/index.html](web/design/index.html) ([guide](web/design/README.md)) |
+| Dual-Engine Readable Schematics (`19/19` Core Sheets) | [docs/schematics/README.md](docs/schematics/README.md), [comparison/index.html](docs/schematics/comparison/index.html) |
 | Next-Version Roadmap (Power/PPA, Clocking, PCIe/USB, I/O) | [docs/status/next_iteration.md](docs/status/next_iteration.md) |
 | Evidence Catalog & Retired Artifact Receipts | [results/catalog/README.md](results/catalog/README.md), [serdes_5g_signoff_20261128.json](results/catalog/serdes_5g_signoff_20261128.json) |

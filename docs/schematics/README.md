@@ -34,8 +34,8 @@ python3 scripts/build_schematic_gallery.py --check
 python3 scripts/build_schematic_gallery.py --build
 ```
 
-## Wave 0 Baseline (`ctle_5g / serdes_rx_ctle_shunt_5g_pdk`)
+## Milestone 1 Completion (`19/19` Core Sheets)
 
-- **`cktir-flow`**: `audit_violations = 0` (`serdes_rx_ctle_shunt_5g_pdk.sketch.json`, `.geom.json`, `.svg`, `.png`).
-- **`analog-canvas`**: Rendered headlessly with Node 24 + `canvas-local.mjs` (`MCP 0.17.186`), producing `.sp`, `.icproj.json`, `.svg`, and native PNG.
-- Remaining 18 core sheets are scheduled across disjoint parallel Waves 1A–1D and joined in Wave 2A (`comparison/index.html`) + Wave 2B (`why250/cktir-flow` Apache-2.0 sync).
+- **`cktir-flow` (Apache-2.0, `textbook-v1`)**: All **19/19** core sheets authored with hand-crafted $10\mathbb{Z}^2$ `SketchSpec` placements and **0 `audit_sketch_lock` violations** (`.sketch.json`, `.geom.json`, `.svg`, `.png`).
+- **`analog-canvas` (`MCP 0.17.186`, Razavi reference)**: All **19/19** core sheets rendered headlessly with Node 24 + `canvas-local.mjs` (`.sp`, `.icproj.json`, `.svg`, and HarfBuzz native `.png`).
+- **Side-by-Side Comparison Gallery**: Open [`comparison/index.html`](comparison/index.html) to inspect all 19 sheets side-by-side filtered by track (Track A: RX & I/O, Track B: LC-VCO & Divider, Track C: PLL Loop, Track D: PI & HV18 LDO).

@@ -49,15 +49,15 @@
         "geom": "docs/schematics/cktir_flow/ctle_5g/rx_ctle_ind_6n5_pdk.geom.json",
         "svg": "docs/schematics/cktir_flow/ctle_5g/rx_ctle_ind_6n5_pdk.svg",
         "png": "docs/schematics/cktir_flow/ctle_5g/rx_ctle_ind_6n5_pdk.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/ctle_5g/rx_ctle_ind_6n5_pdk.sp",
         "icproj": "docs/schematics/analog_canvas/ctle_5g/rx_ctle_ind_6n5_pdk.icproj.json",
         "svg": "docs/schematics/analog_canvas/ctle_5g/rx_ctle_ind_6n5_pdk.svg",
         "png": "docs/schematics/analog_canvas/ctle_5g/rx_ctle_ind_6n5_pdk.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -73,15 +73,15 @@
         "geom": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sa_comp_5g.geom.json",
         "svg": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sa_comp_5g.svg",
         "png": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sa_comp_5g.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sa_comp_5g.sp",
         "icproj": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sa_comp_5g.icproj.json",
         "svg": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sa_comp_5g.svg",
         "png": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sa_comp_5g.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -97,15 +97,15 @@
         "geom": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sr_latch_5g.geom.json",
         "svg": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sr_latch_5g.svg",
         "png": "docs/schematics/cktir_flow/slicer_5g/serdes_rx_sr_latch_5g.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sr_latch_5g.sp",
         "icproj": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sr_latch_5g.icproj.json",
         "svg": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sr_latch_5g.svg",
         "png": "docs/schematics/analog_canvas/slicer_5g/serdes_rx_sr_latch_5g.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -121,15 +121,15 @@
         "geom": "docs/schematics/cktir_flow/tcoil_5g/hs_tcoil_m5m4_em.geom.json",
         "svg": "docs/schematics/cktir_flow/tcoil_5g/hs_tcoil_m5m4_em.svg",
         "png": "docs/schematics/cktir_flow/tcoil_5g/hs_tcoil_m5m4_em.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/tcoil_5g/hs_tcoil_m5m4_em.sp",
         "icproj": "docs/schematics/analog_canvas/tcoil_5g/hs_tcoil_m5m4_em.icproj.json",
         "svg": "docs/schematics/analog_canvas/tcoil_5g/hs_tcoil_m5m4_em.svg",
         "png": "docs/schematics/analog_canvas/tcoil_5g/hs_tcoil_m5m4_em.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -145,15 +145,15 @@
         "geom": "docs/schematics/cktir_flow/hs_esd_5g/hbm_source_2kv.geom.json",
         "svg": "docs/schematics/cktir_flow/hs_esd_5g/hbm_source_2kv.svg",
         "png": "docs/schematics/cktir_flow/hs_esd_5g/hbm_source_2kv.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/hs_esd_5g/hbm_source_2kv.sp",
         "icproj": "docs/schematics/analog_canvas/hs_esd_5g/hbm_source_2kv.icproj.json",
         "svg": "docs/schematics/analog_canvas/hs_esd_5g/hbm_source_2kv.svg",
         "png": "docs/schematics/analog_canvas/hs_esd_5g/hbm_source_2kv.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -169,15 +169,15 @@
         "geom": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_lc_core_oct_pdk.geom.json",
         "svg": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_lc_core_oct_pdk.svg",
         "png": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_lc_core_oct_pdk.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_lc_core_oct_pdk.sp",
         "icproj": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_lc_core_oct_pdk.icproj.json",
         "svg": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_lc_core_oct_pdk.svg",
         "png": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_lc_core_oct_pdk.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -193,15 +193,15 @@
         "geom": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_div2_quad.geom.json",
         "svg": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_div2_quad.svg",
         "png": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_div2_quad.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_div2_quad.sp",
         "icproj": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_div2_quad.icproj.json",
         "svg": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_div2_quad.svg",
         "png": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_div2_quad.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -217,15 +217,15 @@
         "geom": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_cml_latch_5g.geom.json",
         "svg": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_cml_latch_5g.svg",
         "png": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_cml_latch_5g.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_cml_latch_5g.sp",
         "icproj": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_cml_latch_5g.icproj.json",
         "svg": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_cml_latch_5g.svg",
         "png": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_cml_latch_5g.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -241,15 +241,15 @@
         "geom": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_bank_unit.geom.json",
         "svg": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_bank_unit.svg",
         "png": "docs/schematics/cktir_flow/lc_vco_5g/vco5g_oct_bank_unit.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_bank_unit.sp",
         "icproj": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_bank_unit.icproj.json",
         "svg": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_bank_unit.svg",
         "png": "docs/schematics/analog_canvas/lc_vco_5g/vco5g_oct_bank_unit.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -265,15 +265,15 @@
         "geom": "docs/schematics/cktir_flow/div_ab_5g/divab2_diff_latch.geom.json",
         "svg": "docs/schematics/cktir_flow/div_ab_5g/divab2_diff_latch.svg",
         "png": "docs/schematics/cktir_flow/div_ab_5g/divab2_diff_latch.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/div_ab_5g/divab2_diff_latch.sp",
         "icproj": "docs/schematics/analog_canvas/div_ab_5g/divab2_diff_latch.icproj.json",
         "svg": "docs/schematics/analog_canvas/div_ab_5g/divab2_diff_latch.svg",
         "png": "docs/schematics/analog_canvas/div_ab_5g/divab2_diff_latch.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -289,15 +289,15 @@
         "geom": "docs/schematics/cktir_flow/div_ab_5g/divab2_saff_dff.geom.json",
         "svg": "docs/schematics/cktir_flow/div_ab_5g/divab2_saff_dff.svg",
         "png": "docs/schematics/cktir_flow/div_ab_5g/divab2_saff_dff.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/div_ab_5g/divab2_saff_dff.sp",
         "icproj": "docs/schematics/analog_canvas/div_ab_5g/divab2_saff_dff.icproj.json",
         "svg": "docs/schematics/analog_canvas/div_ab_5g/divab2_saff_dff.svg",
         "png": "docs/schematics/analog_canvas/div_ab_5g/divab2_saff_dff.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -313,15 +313,15 @@
         "geom": "docs/schematics/cktir_flow/lf_5g/lf_5g_prog_pdk.geom.json",
         "svg": "docs/schematics/cktir_flow/lf_5g/lf_5g_prog_pdk.svg",
         "png": "docs/schematics/cktir_flow/lf_5g/lf_5g_prog_pdk.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/lf_5g/lf_5g_prog_pdk.sp",
         "icproj": "docs/schematics/analog_canvas/lf_5g/lf_5g_prog_pdk.icproj.json",
         "svg": "docs/schematics/analog_canvas/lf_5g/lf_5g_prog_pdk.svg",
         "png": "docs/schematics/analog_canvas/lf_5g/lf_5g_prog_pdk.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -337,15 +337,15 @@
         "geom": "docs/schematics/cktir_flow/cp_v5/cp_5g_prog_pdk.geom.json",
         "svg": "docs/schematics/cktir_flow/cp_v5/cp_5g_prog_pdk.svg",
         "png": "docs/schematics/cktir_flow/cp_v5/cp_5g_prog_pdk.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/cp_v5/cp_5g_prog_pdk.sp",
         "icproj": "docs/schematics/analog_canvas/cp_v5/cp_5g_prog_pdk.icproj.json",
         "svg": "docs/schematics/analog_canvas/cp_v5/cp_5g_prog_pdk.svg",
         "png": "docs/schematics/analog_canvas/cp_v5/cp_5g_prog_pdk.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -361,15 +361,15 @@
         "geom": "docs/schematics/cktir_flow/pfd_5g/pfd_5g_prog_pdk.geom.json",
         "svg": "docs/schematics/cktir_flow/pfd_5g/pfd_5g_prog_pdk.svg",
         "png": "docs/schematics/cktir_flow/pfd_5g/pfd_5g_prog_pdk.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/pfd_5g/pfd_5g_prog_pdk.sp",
         "icproj": "docs/schematics/analog_canvas/pfd_5g/pfd_5g_prog_pdk.icproj.json",
         "svg": "docs/schematics/analog_canvas/pfd_5g/pfd_5g_prog_pdk.svg",
         "png": "docs/schematics/analog_canvas/pfd_5g/pfd_5g_prog_pdk.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -385,15 +385,15 @@
         "geom": "docs/schematics/cktir_flow/sspd_5g/sspd_5g_pdk.geom.json",
         "svg": "docs/schematics/cktir_flow/sspd_5g/sspd_5g_pdk.svg",
         "png": "docs/schematics/cktir_flow/sspd_5g/sspd_5g_pdk.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/sspd_5g/sspd_5g_pdk.sp",
         "icproj": "docs/schematics/analog_canvas/sspd_5g/sspd_5g_pdk.icproj.json",
         "svg": "docs/schematics/analog_canvas/sspd_5g/sspd_5g_pdk.svg",
         "png": "docs/schematics/analog_canvas/sspd_5g/sspd_5g_pdk.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -409,15 +409,15 @@
         "geom": "docs/schematics/cktir_flow/pi_v4_5g/pi4_diff_rec.geom.json",
         "svg": "docs/schematics/cktir_flow/pi_v4_5g/pi4_diff_rec.svg",
         "png": "docs/schematics/cktir_flow/pi_v4_5g/pi4_diff_rec.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/pi_v4_5g/pi4_diff_rec.sp",
         "icproj": "docs/schematics/analog_canvas/pi_v4_5g/pi4_diff_rec.icproj.json",
         "svg": "docs/schematics/analog_canvas/pi_v4_5g/pi4_diff_rec.svg",
         "png": "docs/schematics/analog_canvas/pi_v4_5g/pi4_diff_rec.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -433,15 +433,15 @@
         "geom": "docs/schematics/cktir_flow/pi_v4_5g/pi4_slice_r.geom.json",
         "svg": "docs/schematics/cktir_flow/pi_v4_5g/pi4_slice_r.svg",
         "png": "docs/schematics/cktir_flow/pi_v4_5g/pi4_slice_r.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/pi_v4_5g/pi4_slice_r.sp",
         "icproj": "docs/schematics/analog_canvas/pi_v4_5g/pi4_slice_r.icproj.json",
         "svg": "docs/schematics/analog_canvas/pi_v4_5g/pi4_slice_r.svg",
         "png": "docs/schematics/analog_canvas/pi_v4_5g/pi4_slice_r.png",
-        "status": "pending"
+        "status": "rendered"
       }
     },
     {
@@ -457,15 +457,15 @@
         "geom": "docs/schematics/cktir_flow/ldo_hv18/serdes_ldo_hv18_core_v2.geom.json",
         "svg": "docs/schematics/cktir_flow/ldo_hv18/serdes_ldo_hv18_core_v2.svg",
         "png": "docs/schematics/cktir_flow/ldo_hv18/serdes_ldo_hv18_core_v2.png",
-        "audit_violations": null,
-        "status": "pending"
+        "audit_violations": 0,
+        "status": "approved"
       },
       "analog_canvas": {
         "spice_in": "docs/schematics/analog_canvas/ldo_hv18/serdes_ldo_hv18_core_v2.sp",
         "icproj": "docs/schematics/analog_canvas/ldo_hv18/serdes_ldo_hv18_core_v2.icproj.json",
         "svg": "docs/schematics/analog_canvas/ldo_hv18/serdes_ldo_hv18_core_v2.svg",
         "png": "docs/schematics/analog_canvas/ldo_hv18/serdes_ldo_hv18_core_v2.png",
-        "status": "pending"
+        "status": "rendered"
       }
     }
   ]
