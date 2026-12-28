@@ -1,0 +1,708 @@
+{
+  "module_name": "hs_tcoil_m5m4_em",
+  "grid_step": 10,
+  "geometry_plan_version": 2,
+  "elements": [
+    {
+      "ref": "Cab_par",
+      "kind": "cap",
+      "x": 360,
+      "y": 70,
+      "orient": "R90",
+      "pins": [
+        [
+          "P",
+          [
+            340,
+            70
+          ]
+        ],
+        [
+          "N",
+          [
+            380,
+            70
+          ]
+        ]
+      ],
+      "keepout": [
+        340,
+        62,
+        380,
+        78
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Cb_ext",
+      "kind": "cap",
+      "x": 360,
+      "y": 130,
+      "orient": "R90",
+      "pins": [
+        [
+          "P",
+          [
+            340,
+            130
+          ]
+        ],
+        [
+          "N",
+          [
+            380,
+            130
+          ]
+        ]
+      ],
+      "keepout": [
+        340,
+        122,
+        380,
+        138
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Ra",
+      "kind": "res",
+      "x": 160,
+      "y": 210,
+      "orient": "R90",
+      "pins": [
+        [
+          "P",
+          [
+            140,
+            210
+          ]
+        ],
+        [
+          "N",
+          [
+            180,
+            210
+          ]
+        ]
+      ],
+      "keepout": [
+        140,
+        202,
+        180,
+        218
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "La",
+      "kind": "ind",
+      "x": 270,
+      "y": 210,
+      "orient": "R90",
+      "pins": [
+        [
+          "P",
+          [
+            250,
+            210
+          ]
+        ],
+        [
+          "N",
+          [
+            290,
+            210
+          ]
+        ]
+      ],
+      "keepout": [
+        250,
+        202,
+        290,
+        218
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Rb",
+      "kind": "res",
+      "x": 450,
+      "y": 210,
+      "orient": "R90",
+      "pins": [
+        [
+          "P",
+          [
+            430,
+            210
+          ]
+        ],
+        [
+          "N",
+          [
+            470,
+            210
+          ]
+        ]
+      ],
+      "keepout": [
+        430,
+        202,
+        470,
+        218
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Lb",
+      "kind": "ind",
+      "x": 560,
+      "y": 210,
+      "orient": "R90",
+      "pins": [
+        [
+          "P",
+          [
+            540,
+            210
+          ]
+        ],
+        [
+          "N",
+          [
+            580,
+            210
+          ]
+        ]
+      ],
+      "keepout": [
+        540,
+        202,
+        580,
+        218
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Csub_p",
+      "kind": "cap",
+      "x": 90,
+      "y": 300,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            90,
+            280
+          ]
+        ],
+        [
+          "N",
+          [
+            90,
+            320
+          ]
+        ]
+      ],
+      "keepout": [
+        82,
+        280,
+        98,
+        320
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Rsub_p",
+      "kind": "res",
+      "x": 90,
+      "y": 380,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            90,
+            360
+          ]
+        ],
+        [
+          "N",
+          [
+            90,
+            400
+          ]
+        ]
+      ],
+      "keepout": [
+        82,
+        360,
+        98,
+        400
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Csub_t",
+      "kind": "cap",
+      "x": 360,
+      "y": 300,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            360,
+            280
+          ]
+        ],
+        [
+          "N",
+          [
+            360,
+            320
+          ]
+        ]
+      ],
+      "keepout": [
+        352,
+        280,
+        368,
+        320
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Rsub_t",
+      "kind": "res",
+      "x": 360,
+      "y": 380,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            360,
+            360
+          ]
+        ],
+        [
+          "N",
+          [
+            360,
+            400
+          ]
+        ]
+      ],
+      "keepout": [
+        352,
+        360,
+        368,
+        400
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Csub_c",
+      "kind": "cap",
+      "x": 630,
+      "y": 300,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            630,
+            280
+          ]
+        ],
+        [
+          "N",
+          [
+            630,
+            320
+          ]
+        ]
+      ],
+      "keepout": [
+        622,
+        280,
+        638,
+        320
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Rsub_c",
+      "kind": "res",
+      "x": 630,
+      "y": 380,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            630,
+            360
+          ]
+        ],
+        [
+          "N",
+          [
+            630,
+            400
+          ]
+        ]
+      ],
+      "keepout": [
+        622,
+        360,
+        638,
+        400
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    }
+  ],
+  "wires": [
+    [
+      "core",
+      [
+        [
+          380,
+          130,
+          630,
+          130
+        ],
+        [
+          380,
+          70,
+          380,
+          130
+        ],
+        [
+          580,
+          210,
+          580,
+          130
+        ],
+        [
+          630,
+          280,
+          630,
+          130
+        ]
+      ]
+    ],
+    [
+      "n_la",
+      [
+        [
+          180,
+          210,
+          250,
+          210
+        ]
+      ]
+    ],
+    [
+      "n_lb",
+      [
+        [
+          470,
+          210,
+          540,
+          210
+        ]
+      ]
+    ],
+    [
+      "n_sc",
+      [
+        [
+          630,
+          320,
+          630,
+          360
+        ]
+      ]
+    ],
+    [
+      "n_sp",
+      [
+        [
+          90,
+          320,
+          90,
+          360
+        ]
+      ]
+    ],
+    [
+      "n_st",
+      [
+        [
+          360,
+          320,
+          360,
+          360
+        ]
+      ]
+    ],
+    [
+      "pad",
+      [
+        [
+          90,
+          130,
+          340,
+          130
+        ],
+        [
+          90,
+          280,
+          90,
+          130
+        ],
+        [
+          140,
+          210,
+          140,
+          130
+        ],
+        [
+          340,
+          70,
+          340,
+          130
+        ]
+      ]
+    ],
+    [
+      "sub",
+      [
+        [
+          50,
+          450,
+          670,
+          450
+        ],
+        [
+          90,
+          400,
+          90,
+          450
+        ],
+        [
+          360,
+          400,
+          360,
+          450
+        ],
+        [
+          630,
+          400,
+          630,
+          450
+        ]
+      ]
+    ],
+    [
+      "tap",
+      [
+        [
+          290,
+          210,
+          430,
+          210
+        ],
+        [
+          360,
+          280,
+          360,
+          210
+        ]
+      ]
+    ]
+  ],
+  "junctions": [
+    [
+      "core",
+      [
+        580,
+        130
+      ]
+    ],
+    [
+      "pad",
+      [
+        140,
+        130
+      ]
+    ],
+    [
+      "sub",
+      [
+        90,
+        450
+      ]
+    ],
+    [
+      "sub",
+      [
+        360,
+        450
+      ]
+    ],
+    [
+      "sub",
+      [
+        630,
+        450
+      ]
+    ],
+    [
+      "tap",
+      [
+        360,
+        210
+      ]
+    ]
+  ],
+  "stubs": [
+    [
+      "pad",
+      [
+        140,
+        210
+      ],
+      [
+        100,
+        210
+      ]
+    ],
+    [
+      "core",
+      [
+        580,
+        210
+      ],
+      [
+        620,
+        210
+      ]
+    ],
+    [
+      "tap",
+      [
+        360,
+        280
+      ],
+      [
+        360,
+        250
+      ]
+    ]
+  ],
+  "rails": [
+    {
+      "net": "sub",
+      "role": "ground",
+      "y": 450,
+      "x_span": [
+        50,
+        670
+      ],
+      "marker_x": 360,
+      "taps": [
+        [
+          "Rsub_p",
+          "N"
+        ],
+        [
+          "Rsub_t",
+          "N"
+        ],
+        [
+          "Rsub_c",
+          "N"
+        ]
+      ]
+    }
+  ],
+  "labels": [],
+  "implicit_ties": [],
+  "viewbox": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "markers": [],
+  "route_labels": [],
+  "stub_port_circles": [
+    true,
+    true,
+    true
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "module_name": "hs_tcoil_m5m4_em",
+  "branches": [],
+  "mirrors": [],
+  "places": [
+    {
+      "ref": "Cab_par",
+      "orient": "R90",
+      "at": [
+        360,
+        70
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Cb_ext",
+      "orient": "R90",
+      "at": [
+        360,
+        130
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Ra",
+      "orient": "R90",
+      "at": [
+        160,
+        210
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "La",
+      "orient": "R90",
+      "at": [
+        270,
+        210
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Rb",
+      "orient": "R90",
+      "at": [
+        450,
+        210
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Lb",
+      "orient": "R90",
+      "at": [
+        560,
+        210
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Csub_p",
+      "orient": "R0",
+      "at": [
+        90,
+        300
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Rsub_p",
+      "orient": "R0",
+      "at": [
+        90,
+        380
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Csub_t",
+      "orient": "R0",
+      "at": [
+        360,
+        300
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Rsub_t",
+      "orient": "R0",
+      "at": [
+        360,
+        380
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Csub_c",
+      "orient": "R0",
+      "at": [
+        630,
+        300
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Rsub_c",
+      "orient": "R0",
+      "at": [
+        630,
+        380
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    }
+  ],
+  "rails": [
+    {
+      "net": "sub",
+      "role": "ground",
+      "y": 450,
+      "x_span": [
+        50,
+        670
+      ],
+      "marker_x": 360,
+      "taps": [
+        [
+          "Rsub_p",
+          "N"
+        ],
+        [
+          "Rsub_t",
+          "N"
+        ],
+        [
+          "Rsub_c",
+          "N"
+        ]
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "net": "core",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Lb",
+          "N"
+        ],
+        [
+          "Cab_par",
+          "N"
+        ],
+        [
+          "Cb_ext",
+          "N"
+        ],
+        [
+          "Csub_c",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 4,
+      "max_bends": 4,
+      "label": false
+    },
+    {
+      "net": "n_la",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Ra",
+          "N"
+        ],
+        [
+          "La",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 4,
+      "max_bends": 4,
+      "label": false
+    },
+    {
+      "net": "n_lb",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Rb",
+          "N"
+        ],
+        [
+          "Lb",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 4,
+      "max_bends": 4,
+      "label": false
+    },
+    {
+      "net": "n_sc",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Csub_c",
+          "N"
+        ],
+        [
+          "Rsub_c",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 4,
+      "max_bends": 4,
+      "label": false
+    },
+    {
+      "net": "n_sp",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Csub_p",
+          "N"
+        ],
+        [
+          "Rsub_p",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 4,
+      "max_bends": 4,
+      "label": false
+    },
+    {
+      "net": "n_st",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Csub_t",
+          "N"
+        ],
+        [
+          "Rsub_t",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 4,
+      "max_bends": 4,
+      "label": false
+    },
+    {
+      "net": "pad",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Ra",
+          "P"
+        ],
+        [
+          "Cab_par",
+          "P"
+        ],
+        [
+          "Cb_ext",
+          "P"
+        ],
+        [
+          "Csub_p",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 4,
+      "max_bends": 4,
+      "label": false
+    },
+    {
+      "net": "tap",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "La",
+          "N"
+        ],
+        [
+          "Rb",
+          "P"
+        ],
+        [
+          "Csub_t",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 4,
+      "max_bends": 4,
+      "label": false
+    }
+  ],
+  "stubs": [
+    {
+      "ref": "Ra",
+      "pin": "P",
+      "net": "pad",
+      "direction": "left",
+      "length": 40,
+      "show_port_circle": true
+    },
+    {
+      "ref": "Lb",
+      "pin": "N",
+      "net": "core",
+      "direction": "right",
+      "length": 40,
+      "show_port_circle": true
+    },
+    {
+      "ref": "Csub_t",
+      "pin": "P",
+      "net": "tap",
+      "direction": "up",
+      "length": 30,
+      "show_port_circle": true
+    }
+  ],
+  "markers": [],
+  "repeats": []
+}

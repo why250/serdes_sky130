@@ -1,0 +1,250 @@
+{
+  "module_name": "hbm_source_2kv",
+  "branches": [],
+  "mirrors": [],
+  "places": [
+    {
+      "ref": "Chbm",
+      "orient": "R0",
+      "at": [
+        100,
+        180
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Vctrl",
+      "orient": "R0",
+      "at": [
+        180,
+        220
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Ssw",
+      "orient": "R0",
+      "at": [
+        250,
+        120
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Rhbm",
+      "orient": "R90",
+      "at": [
+        370,
+        110
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Lhbm",
+      "orient": "R90",
+      "at": [
+        480,
+        110
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Cpar",
+      "orient": "R0",
+      "at": [
+        570,
+        180
+      ],
+      "align_pin": null,
+      "explicit_bulk": false,
+      "symbol_hint": "box"
+    }
+  ],
+  "rails": [
+    {
+      "net": "ref",
+      "role": "ground",
+      "y": 280,
+      "x_span": [
+        60,
+        620
+      ],
+      "marker_x": 340,
+      "taps": [
+        [
+          "Chbm",
+          "N"
+        ],
+        [
+          "Vctrl",
+          "N"
+        ],
+        [
+          "Ssw",
+          "CN"
+        ],
+        [
+          "Cpar",
+          "N"
+        ]
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "net": "n_cap",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Chbm",
+          "P"
+        ],
+        [
+          "Ssw",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 4,
+      "max_bends": 4,
+      "label": false
+    },
+    {
+      "net": "n_ctrl",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Ssw",
+          "CP"
+        ],
+        [
+          "Vctrl",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 4,
+      "max_bends": 4,
+      "label": false
+    },
+    {
+      "net": "n_l",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Rhbm",
+          "N"
+        ],
+        [
+          "Lhbm",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 4,
+      "max_bends": 4,
+      "label": false
+    },
+    {
+      "net": "n_sw",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Ssw",
+          "N"
+        ],
+        [
+          "Rhbm",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 4,
+      "max_bends": 4,
+      "label": false
+    },
+    {
+      "net": "out",
+      "kind": "auto_net",
+      "a": null,
+      "b": null,
+      "via": [],
+      "axis": "h",
+      "coord": 0,
+      "taps": [
+        [
+          "Lhbm",
+          "N"
+        ],
+        [
+          "Cpar",
+          "P"
+        ]
+      ],
+      "diode_ref": "",
+      "diode_side": "inner",
+      "side": "auto",
+      "pad_grids": 4,
+      "max_bends": 4,
+      "label": false
+    }
+  ],
+  "stubs": [
+    {
+      "ref": "Lhbm",
+      "pin": "N",
+      "net": "out",
+      "direction": "right",
+      "length": 50,
+      "show_port_circle": true
+    },
+    {
+      "ref": "Chbm",
+      "pin": "N",
+      "net": "ref",
+      "direction": "left",
+      "length": 40,
+      "show_port_circle": true
+    }
+  ],
+  "markers": [],
+  "repeats": []
+}
