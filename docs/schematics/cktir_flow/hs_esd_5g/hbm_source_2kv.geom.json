@@ -1,0 +1,445 @@
+{
+  "module_name": "hbm_source_2kv",
+  "grid_step": 10,
+  "geometry_plan_version": 2,
+  "elements": [
+    {
+      "ref": "Chbm",
+      "kind": "cap",
+      "x": 100,
+      "y": 180,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            160
+          ]
+        ],
+        [
+          "N",
+          [
+            100,
+            200
+          ]
+        ]
+      ],
+      "keepout": [
+        92,
+        160,
+        108,
+        200
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Vctrl",
+      "kind": "vsrc",
+      "x": 180,
+      "y": 220,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            180,
+            200
+          ]
+        ],
+        [
+          "N",
+          [
+            180,
+            240
+          ]
+        ]
+      ],
+      "keepout": [
+        172,
+        200,
+        188,
+        240
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Ssw",
+      "kind": "vswitch",
+      "x": 250,
+      "y": 120,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            250,
+            100
+          ]
+        ],
+        [
+          "N",
+          [
+            250,
+            140
+          ]
+        ],
+        [
+          "CP",
+          [
+            230,
+            110
+          ]
+        ],
+        [
+          "CN",
+          [
+            230,
+            130
+          ]
+        ]
+      ],
+      "keepout": [
+        230,
+        100,
+        260,
+        140
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Rhbm",
+      "kind": "res",
+      "x": 370,
+      "y": 110,
+      "orient": "R90",
+      "pins": [
+        [
+          "P",
+          [
+            350,
+            110
+          ]
+        ],
+        [
+          "N",
+          [
+            390,
+            110
+          ]
+        ]
+      ],
+      "keepout": [
+        350,
+        102,
+        390,
+        118
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Lhbm",
+      "kind": "ind",
+      "x": 480,
+      "y": 110,
+      "orient": "R90",
+      "pins": [
+        [
+          "P",
+          [
+            460,
+            110
+          ]
+        ],
+        [
+          "N",
+          [
+            500,
+            110
+          ]
+        ]
+      ],
+      "keepout": [
+        460,
+        102,
+        500,
+        118
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Cpar",
+      "kind": "cap",
+      "x": 570,
+      "y": 180,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            570,
+            160
+          ]
+        ],
+        [
+          "N",
+          [
+            570,
+            200
+          ]
+        ]
+      ],
+      "keepout": [
+        562,
+        160,
+        578,
+        200
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    }
+  ],
+  "wires": [
+    [
+      "n_cap",
+      [
+        [
+          100,
+          160,
+          100,
+          100
+        ],
+        [
+          100,
+          100,
+          250,
+          100
+        ]
+      ]
+    ],
+    [
+      "n_ctrl",
+      [
+        [
+          180,
+          200,
+          180,
+          110
+        ],
+        [
+          180,
+          110,
+          230,
+          110
+        ]
+      ]
+    ],
+    [
+      "n_l",
+      [
+        [
+          390,
+          110,
+          460,
+          110
+        ]
+      ]
+    ],
+    [
+      "n_sw",
+      [
+        [
+          250,
+          140,
+          350,
+          140
+        ],
+        [
+          350,
+          140,
+          350,
+          110
+        ]
+      ]
+    ],
+    [
+      "out",
+      [
+        [
+          500,
+          110,
+          570,
+          110
+        ],
+        [
+          570,
+          110,
+          570,
+          160
+        ]
+      ]
+    ],
+    [
+      "ref",
+      [
+        [
+          60,
+          280,
+          620,
+          280
+        ],
+        [
+          100,
+          200,
+          100,
+          280
+        ],
+        [
+          180,
+          240,
+          180,
+          280
+        ],
+        [
+          230,
+          130,
+          230,
+          280
+        ],
+        [
+          570,
+          200,
+          570,
+          280
+        ]
+      ]
+    ]
+  ],
+  "junctions": [
+    [
+      "ref",
+      [
+        100,
+        280
+      ]
+    ],
+    [
+      "ref",
+      [
+        180,
+        280
+      ]
+    ],
+    [
+      "ref",
+      [
+        230,
+        280
+      ]
+    ],
+    [
+      "ref",
+      [
+        570,
+        280
+      ]
+    ]
+  ],
+  "stubs": [
+    [
+      "out",
+      [
+        500,
+        110
+      ],
+      [
+        550,
+        110
+      ]
+    ],
+    [
+      "ref",
+      [
+        100,
+        200
+      ],
+      [
+        60,
+        200
+      ]
+    ]
+  ],
+  "rails": [
+    {
+      "net": "ref",
+      "role": "ground",
+      "y": 280,
+      "x_span": [
+        60,
+        620
+      ],
+      "marker_x": 340,
+      "taps": [
+        [
+          "Chbm",
+          "N"
+        ],
+        [
+          "Vctrl",
+          "N"
+        ],
+        [
+          "Ssw",
+          "CN"
+        ],
+        [
+          "Cpar",
+          "N"
+        ]
+      ]
+    }
+  ],
+  "labels": [],
+  "implicit_ties": [],
+  "viewbox": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "markers": [],
+  "route_labels": [],
+  "stub_port_circles": [
+    true,
+    true
+  ]
+}
