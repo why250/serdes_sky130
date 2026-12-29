@@ -1,0 +1,369 @@
+{
+  "module_name": "pi4_gated_inj",
+  "grid_step": 10,
+  "geometry_plan_version": 2,
+  "elements": [
+    {
+      "ref": "Xne",
+      "kind": "subckt",
+      "x": 220,
+      "y": 150,
+      "orient": "R0",
+      "pins": [
+        [
+          "d",
+          [
+            180,
+            130
+          ]
+        ],
+        [
+          "g",
+          [
+            180,
+            150
+          ]
+        ],
+        [
+          "s",
+          [
+            180,
+            170
+          ]
+        ],
+        [
+          "b",
+          [
+            220,
+            190
+          ]
+        ]
+      ],
+      "keepout": [
+        180,
+        110,
+        260,
+        190
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "serdes_nfet_lvt",
+      "pin_sides": [
+        [
+          "d",
+          "left"
+        ],
+        [
+          "g",
+          "left"
+        ],
+        [
+          "s",
+          "left"
+        ],
+        [
+          "b",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xni",
+      "kind": "subckt",
+      "x": 460,
+      "y": 140,
+      "orient": "R0",
+      "pins": [
+        [
+          "d",
+          [
+            420,
+            130
+          ]
+        ],
+        [
+          "g",
+          [
+            420,
+            150
+          ]
+        ],
+        [
+          "s",
+          [
+            450,
+            170
+          ]
+        ],
+        [
+          "b",
+          [
+            470,
+            170
+          ]
+        ]
+      ],
+      "keepout": [
+        420,
+        110,
+        500,
+        170
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "serdes_nfet_lvt",
+      "pin_sides": [
+        [
+          "d",
+          "left"
+        ],
+        [
+          "g",
+          "left"
+        ],
+        [
+          "s",
+          "bottom"
+        ],
+        [
+          "b",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    }
+  ],
+  "wires": [
+    [
+      "sn",
+      [
+        [
+          180,
+          170,
+          170,
+          170
+        ],
+        [
+          170,
+          170,
+          170,
+          110
+        ],
+        [
+          170,
+          110,
+          420,
+          110
+        ],
+        [
+          420,
+          110,
+          420,
+          130
+        ]
+      ]
+    ],
+    [
+      "vss",
+      [
+        [
+          160,
+          230,
+          520,
+          230
+        ],
+        [
+          220,
+          190,
+          220,
+          230
+        ],
+        [
+          450,
+          170,
+          450,
+          230
+        ],
+        [
+          470,
+          170,
+          470,
+          230
+        ]
+      ]
+    ]
+  ],
+  "junctions": [
+    [
+      "vss",
+      [
+        220,
+        230
+      ]
+    ],
+    [
+      "vss",
+      [
+        450,
+        230
+      ]
+    ],
+    [
+      "vss",
+      [
+        470,
+        230
+      ]
+    ]
+  ],
+  "stubs": [
+    [
+      "a",
+      [
+        420,
+        150
+      ],
+      [
+        400,
+        150
+      ]
+    ],
+    [
+      "inj_en",
+      [
+        180,
+        150
+      ],
+      [
+        160,
+        150
+      ]
+    ],
+    [
+      "y",
+      [
+        180,
+        130
+      ],
+      [
+        160,
+        130
+      ]
+    ]
+  ],
+  "rails": [
+    {
+      "net": "vss",
+      "role": "ground",
+      "y": 230,
+      "x_span": [
+        160,
+        520
+      ],
+      "marker_x": 340,
+      "taps": [
+        [
+          "Xne",
+          "b"
+        ],
+        [
+          "Xni",
+          "s"
+        ],
+        [
+          "Xni",
+          "b"
+        ]
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "owner": "Xne",
+      "text": "Xne",
+      "role": "device",
+      "x": 265,
+      "y": 154,
+      "anchor": "start",
+      "bbox": [
+        265,
+        142,
+        287,
+        159
+      ]
+    },
+    {
+      "owner": "Xni",
+      "text": "Xni",
+      "role": "device",
+      "x": 505,
+      "y": 144,
+      "anchor": "start",
+      "bbox": [
+        505,
+        132,
+        525,
+        149
+      ]
+    },
+    {
+      "owner": "stub:0",
+      "text": "a",
+      "role": "net",
+      "x": 392,
+      "y": 154,
+      "anchor": "end",
+      "bbox": [
+        384,
+        142,
+        392,
+        159
+      ]
+    },
+    {
+      "owner": "stub:1",
+      "text": "inj_en",
+      "role": "net",
+      "x": 152,
+      "y": 154,
+      "anchor": "end",
+      "bbox": [
+        122,
+        142,
+        152,
+        159
+      ]
+    },
+    {
+      "owner": "stub:2",
+      "text": "y",
+      "role": "net",
+      "x": 152,
+      "y": 134,
+      "anchor": "end",
+      "bbox": [
+        144,
+        122,
+        152,
+        139
+      ]
+    }
+  ],
+  "implicit_ties": [],
+  "viewbox": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "markers": [],
+  "route_labels": [],
+  "stub_port_circles": [
+    true,
+    true,
+    true
+  ]
+}

@@ -1,0 +1,735 @@
+{
+  "module_name": "serdes_ldo_v2_rdiv1k",
+  "grid_step": 10,
+  "geometry_plan_version": 2,
+  "elements": [
+    {
+      "ref": "X0",
+      "kind": "subckt",
+      "x": 320,
+      "y": 270,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            280,
+            270
+          ]
+        ],
+        [
+          "b",
+          [
+            360,
+            270
+          ]
+        ],
+        [
+          "sub",
+          [
+            320,
+            240
+          ]
+        ]
+      ],
+      "keepout": [
+        280,
+        240,
+        360,
+        300
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "serdes_ldo_v2_ru4k",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "b",
+          "right"
+        ],
+        [
+          "sub",
+          "top"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "X1",
+      "kind": "subckt",
+      "x": 610,
+      "y": 270,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            570,
+            270
+          ]
+        ],
+        [
+          "b",
+          [
+            650,
+            270
+          ]
+        ],
+        [
+          "sub",
+          [
+            610,
+            240
+          ]
+        ]
+      ],
+      "keepout": [
+        570,
+        240,
+        650,
+        300
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "serdes_ldo_v2_ru4k",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "b",
+          "right"
+        ],
+        [
+          "sub",
+          "top"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "X2",
+      "kind": "subckt",
+      "x": 880,
+      "y": 270,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            840,
+            270
+          ]
+        ],
+        [
+          "b",
+          [
+            920,
+            270
+          ]
+        ],
+        [
+          "sub",
+          [
+            880,
+            240
+          ]
+        ]
+      ],
+      "keepout": [
+        840,
+        240,
+        920,
+        300
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "serdes_ldo_v2_ru4k",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "b",
+          "right"
+        ],
+        [
+          "sub",
+          "top"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "X3",
+      "kind": "subckt",
+      "x": 320,
+      "y": 550,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            280,
+            550
+          ]
+        ],
+        [
+          "b",
+          [
+            360,
+            550
+          ]
+        ],
+        [
+          "sub",
+          [
+            320,
+            520
+          ]
+        ]
+      ],
+      "keepout": [
+        280,
+        520,
+        360,
+        580
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "serdes_ldo_v2_ru4k",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "b",
+          "right"
+        ],
+        [
+          "sub",
+          "top"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "a",
+      "kind": "port",
+      "x": 100,
+      "y": 390,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            390
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        384,
+        106,
+        396
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "b",
+      "kind": "port",
+      "x": 100,
+      "y": 410,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            410
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        404,
+        106,
+        416
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    }
+  ],
+  "wires": [
+    [
+      "a",
+      [
+        [
+          280,
+          270,
+          220,
+          270
+        ],
+        [
+          220,
+          270,
+          220,
+          390
+        ],
+        [
+          570,
+          270,
+          510,
+          270
+        ],
+        [
+          510,
+          270,
+          510,
+          390
+        ],
+        [
+          840,
+          270,
+          780,
+          270
+        ],
+        [
+          780,
+          270,
+          780,
+          390
+        ],
+        [
+          280,
+          550,
+          200,
+          550
+        ],
+        [
+          200,
+          550,
+          200,
+          390
+        ],
+        [
+          100,
+          390,
+          780,
+          390
+        ]
+      ]
+    ],
+    [
+      "b",
+      [
+        [
+          360,
+          270,
+          420,
+          270
+        ],
+        [
+          420,
+          270,
+          420,
+          410
+        ],
+        [
+          650,
+          270,
+          710,
+          270
+        ],
+        [
+          710,
+          270,
+          710,
+          410
+        ],
+        [
+          920,
+          270,
+          980,
+          270
+        ],
+        [
+          980,
+          270,
+          980,
+          410
+        ],
+        [
+          360,
+          550,
+          440,
+          550
+        ],
+        [
+          440,
+          550,
+          440,
+          410
+        ],
+        [
+          100,
+          410,
+          980,
+          410
+        ]
+      ]
+    ],
+    [
+      "sub",
+      [
+        [
+          140,
+          100,
+          1150,
+          100
+        ]
+      ]
+    ]
+  ],
+  "junctions": [
+    [
+      "a",
+      [
+        200,
+        390
+      ]
+    ],
+    [
+      "a",
+      [
+        220,
+        390
+      ]
+    ],
+    [
+      "a",
+      [
+        510,
+        390
+      ]
+    ],
+    [
+      "b",
+      [
+        420,
+        410
+      ]
+    ],
+    [
+      "b",
+      [
+        440,
+        410
+      ]
+    ],
+    [
+      "b",
+      [
+        710,
+        410
+      ]
+    ]
+  ],
+  "stubs": [],
+  "rails": [
+    {
+      "net": "sub",
+      "role": "power",
+      "y": 100,
+      "x_span": [
+        140,
+        1150
+      ],
+      "marker_x": 180,
+      "taps": [
+        [
+          "__bus__",
+          "__bus__"
+        ]
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "owner": "X0",
+      "text": "X0",
+      "role": "device",
+      "x": 320,
+      "y": 314,
+      "anchor": "middle",
+      "bbox": [
+        312,
+        302,
+        328,
+        319
+      ]
+    },
+    {
+      "owner": "X1",
+      "text": "X1",
+      "role": "device",
+      "x": 610,
+      "y": 314,
+      "anchor": "middle",
+      "bbox": [
+        603,
+        302,
+        617,
+        319
+      ]
+    },
+    {
+      "owner": "X2",
+      "text": "X2",
+      "role": "device",
+      "x": 880,
+      "y": 314,
+      "anchor": "middle",
+      "bbox": [
+        872,
+        302,
+        888,
+        319
+      ]
+    },
+    {
+      "owner": "X3",
+      "text": "X3",
+      "role": "device",
+      "x": 320,
+      "y": 594,
+      "anchor": "middle",
+      "bbox": [
+        312,
+        582,
+        328,
+        599
+      ]
+    },
+    {
+      "owner": "port:a",
+      "text": "a",
+      "role": "port",
+      "x": 93,
+      "y": 394,
+      "anchor": "end",
+      "bbox": [
+        85,
+        382,
+        93,
+        399
+      ]
+    },
+    {
+      "owner": "port:b",
+      "text": "b",
+      "role": "port",
+      "x": 93,
+      "y": 414,
+      "anchor": "end",
+      "bbox": [
+        85,
+        402,
+        93,
+        419
+      ]
+    },
+    {
+      "owner": "route:0",
+      "text": "a",
+      "role": "net",
+      "x": 440,
+      "y": 376,
+      "anchor": "middle",
+      "bbox": [
+        436,
+        364,
+        444,
+        381
+      ]
+    },
+    {
+      "owner": "route:1",
+      "text": "b",
+      "role": "net",
+      "x": 540,
+      "y": 434,
+      "anchor": "middle",
+      "bbox": [
+        536,
+        422,
+        544,
+        439
+      ]
+    },
+    {
+      "owner": "rail:0",
+      "text": "sub",
+      "role": "power",
+      "x": 1158,
+      "y": 104,
+      "anchor": "start",
+      "bbox": [
+        1158,
+        92,
+        1182,
+        109
+      ]
+    },
+    {
+      "owner": "marker:0",
+      "text": "sub",
+      "role": "power",
+      "x": 330,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        330,
+        222,
+        354,
+        239
+      ]
+    },
+    {
+      "owner": "marker:1",
+      "text": "sub",
+      "role": "power",
+      "x": 620,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        620,
+        222,
+        644,
+        239
+      ]
+    },
+    {
+      "owner": "marker:2",
+      "text": "sub",
+      "role": "power",
+      "x": 890,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        890,
+        222,
+        914,
+        239
+      ]
+    },
+    {
+      "owner": "marker:3",
+      "text": "sub",
+      "role": "power",
+      "x": 330,
+      "y": 514,
+      "anchor": "start",
+      "bbox": [
+        330,
+        502,
+        354,
+        519
+      ]
+    }
+  ],
+  "implicit_ties": [],
+  "viewbox": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "markers": [
+    {
+      "net": "sub",
+      "role": "power",
+      "anchor": [
+        320,
+        240
+      ],
+      "tip": [
+        320,
+        230
+      ]
+    },
+    {
+      "net": "sub",
+      "role": "power",
+      "anchor": [
+        610,
+        240
+      ],
+      "tip": [
+        610,
+        230
+      ]
+    },
+    {
+      "net": "sub",
+      "role": "power",
+      "anchor": [
+        880,
+        240
+      ],
+      "tip": [
+        880,
+        230
+      ]
+    },
+    {
+      "net": "sub",
+      "role": "power",
+      "anchor": [
+        320,
+        520
+      ],
+      "tip": [
+        320,
+        510
+      ]
+    }
+  ],
+  "route_labels": [
+    [
+      "a",
+      [
+        440,
+        390
+      ]
+    ],
+    [
+      "b",
+      [
+        540,
+        410
+      ]
+    ]
+  ],
+  "stub_port_circles": []
+}

@@ -1,0 +1,388 @@
+{
+  "module_name": "serdes_cmos_tgate",
+  "grid_step": 10,
+  "geometry_plan_version": 2,
+  "elements": [
+    {
+      "ref": "Xn",
+      "kind": "subckt",
+      "x": 220,
+      "y": 150,
+      "orient": "R0",
+      "pins": [
+        [
+          "d",
+          [
+            180,
+            130
+          ]
+        ],
+        [
+          "g",
+          [
+            180,
+            150
+          ]
+        ],
+        [
+          "s",
+          [
+            180,
+            170
+          ]
+        ],
+        [
+          "b",
+          [
+            220,
+            190
+          ]
+        ]
+      ],
+      "keepout": [
+        180,
+        110,
+        260,
+        190
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "serdes_nfet",
+      "pin_sides": [
+        [
+          "d",
+          "left"
+        ],
+        [
+          "g",
+          "left"
+        ],
+        [
+          "s",
+          "left"
+        ],
+        [
+          "b",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xp",
+      "kind": "subckt",
+      "x": 460,
+      "y": 150,
+      "orient": "R0",
+      "pins": [
+        [
+          "d",
+          [
+            420,
+            130
+          ]
+        ],
+        [
+          "g",
+          [
+            420,
+            150
+          ]
+        ],
+        [
+          "s",
+          [
+            420,
+            170
+          ]
+        ],
+        [
+          "b",
+          [
+            460,
+            110
+          ]
+        ]
+      ],
+      "keepout": [
+        420,
+        110,
+        500,
+        190
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "serdes_pfet",
+      "pin_sides": [
+        [
+          "d",
+          "left"
+        ],
+        [
+          "g",
+          "left"
+        ],
+        [
+          "s",
+          "left"
+        ],
+        [
+          "b",
+          "top"
+        ]
+      ],
+      "symbol_hint": "box"
+    }
+  ],
+  "wires": [
+    [
+      "a",
+      [
+        [
+          180,
+          130,
+          180,
+          110
+        ],
+        [
+          180,
+          110,
+          420,
+          110
+        ],
+        [
+          420,
+          110,
+          420,
+          130
+        ]
+      ]
+    ],
+    [
+      "b",
+      [
+        [
+          180,
+          170,
+          180,
+          200
+        ],
+        [
+          180,
+          200,
+          420,
+          200
+        ],
+        [
+          420,
+          200,
+          420,
+          170
+        ]
+      ]
+    ]
+  ],
+  "junctions": [],
+  "stubs": [
+    [
+      "a",
+      [
+        180,
+        130
+      ],
+      [
+        160,
+        130
+      ]
+    ],
+    [
+      "b",
+      [
+        180,
+        170
+      ],
+      [
+        160,
+        170
+      ]
+    ],
+    [
+      "en",
+      [
+        180,
+        150
+      ],
+      [
+        160,
+        150
+      ]
+    ],
+    [
+      "en_b",
+      [
+        420,
+        150
+      ],
+      [
+        400,
+        150
+      ]
+    ],
+    [
+      "vdd",
+      [
+        460,
+        110
+      ],
+      [
+        460,
+        90
+      ]
+    ],
+    [
+      "vss",
+      [
+        220,
+        190
+      ],
+      [
+        220,
+        210
+      ]
+    ]
+  ],
+  "rails": [],
+  "labels": [
+    {
+      "owner": "Xn",
+      "text": "Xn",
+      "role": "device",
+      "x": 265,
+      "y": 154,
+      "anchor": "start",
+      "bbox": [
+        265,
+        142,
+        281,
+        159
+      ]
+    },
+    {
+      "owner": "Xp",
+      "text": "Xp",
+      "role": "device",
+      "x": 505,
+      "y": 154,
+      "anchor": "start",
+      "bbox": [
+        505,
+        142,
+        521,
+        159
+      ]
+    },
+    {
+      "owner": "stub:0",
+      "text": "a",
+      "role": "net",
+      "x": 152,
+      "y": 134,
+      "anchor": "end",
+      "bbox": [
+        144,
+        122,
+        152,
+        139
+      ]
+    },
+    {
+      "owner": "stub:1",
+      "text": "b",
+      "role": "net",
+      "x": 152,
+      "y": 174,
+      "anchor": "end",
+      "bbox": [
+        144,
+        162,
+        152,
+        179
+      ]
+    },
+    {
+      "owner": "stub:2",
+      "text": "en",
+      "role": "net",
+      "x": 152,
+      "y": 154,
+      "anchor": "end",
+      "bbox": [
+        136,
+        142,
+        152,
+        159
+      ]
+    },
+    {
+      "owner": "stub:3",
+      "text": "en_b",
+      "role": "net",
+      "x": 392,
+      "y": 154,
+      "anchor": "end",
+      "bbox": [
+        370,
+        142,
+        392,
+        159
+      ]
+    },
+    {
+      "owner": "stub:4",
+      "text": "vdd",
+      "role": "net",
+      "x": 468,
+      "y": 94,
+      "anchor": "start",
+      "bbox": [
+        468,
+        82,
+        488,
+        99
+      ]
+    },
+    {
+      "owner": "stub:5",
+      "text": "vss",
+      "role": "net",
+      "x": 220,
+      "y": 227,
+      "anchor": "middle",
+      "bbox": [
+        210,
+        215,
+        230,
+        232
+      ]
+    }
+  ],
+  "implicit_ties": [],
+  "viewbox": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "markers": [],
+  "route_labels": [],
+  "stub_port_circles": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

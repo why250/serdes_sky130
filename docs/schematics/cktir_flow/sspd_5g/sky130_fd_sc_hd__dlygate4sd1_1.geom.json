@@ -1,0 +1,21 @@
+{
+  "module_name": "sky130_fd_sc_hd__dlygate4sd1_1",
+  "grid_step": 10,
+  "geometry_plan_version": 2,
+  "elements": [],
+  "wires": [],
+  "junctions": [],
+  "stubs": [],
+  "rails": [],
+  "labels": [],
+  "implicit_ties": [],
+  "viewbox": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "markers": [],
+  "route_labels": [],
+  "stub_port_circles": []
+}

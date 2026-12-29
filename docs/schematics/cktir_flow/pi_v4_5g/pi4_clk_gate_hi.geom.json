@@ -1,0 +1,784 @@
+{
+  "module_name": "pi4_clk_gate_hi",
+  "grid_step": 10,
+  "geometry_plan_version": 2,
+  "elements": [
+    {
+      "ref": "Xclmp",
+      "kind": "subckt",
+      "x": 320,
+      "y": 290,
+      "orient": "R0",
+      "pins": [
+        [
+          "d",
+          [
+            280,
+            280
+          ]
+        ],
+        [
+          "g",
+          [
+            280,
+            300
+          ]
+        ],
+        [
+          "s",
+          [
+            310,
+            260
+          ]
+        ],
+        [
+          "b",
+          [
+            330,
+            260
+          ]
+        ]
+      ],
+      "keepout": [
+        280,
+        260,
+        360,
+        320
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "serdes_pfet",
+      "pin_sides": [
+        [
+          "d",
+          "left"
+        ],
+        [
+          "g",
+          "left"
+        ],
+        [
+          "s",
+          "top"
+        ],
+        [
+          "b",
+          "top"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xinv",
+      "kind": "subckt",
+      "x": 570,
+      "y": 290,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            530,
+            290
+          ]
+        ],
+        [
+          "y",
+          [
+            610,
+            290
+          ]
+        ],
+        [
+          "vdd",
+          [
+            570,
+            260
+          ]
+        ],
+        [
+          "vss",
+          [
+            570,
+            320
+          ]
+        ]
+      ],
+      "keepout": [
+        530,
+        260,
+        610,
+        320
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_hyb",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xtg",
+      "kind": "subckt",
+      "x": 860,
+      "y": 290,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            820,
+            260
+          ]
+        ],
+        [
+          "b",
+          [
+            820,
+            280
+          ]
+        ],
+        [
+          "en",
+          [
+            820,
+            300
+          ]
+        ],
+        [
+          "enb",
+          [
+            820,
+            320
+          ]
+        ],
+        [
+          "vdd",
+          [
+            860,
+            240
+          ]
+        ],
+        [
+          "vss",
+          [
+            860,
+            340
+          ]
+        ]
+      ],
+      "keepout": [
+        820,
+        240,
+        900,
+        340
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_tgate_lvt",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "b",
+          "left"
+        ],
+        [
+          "en",
+          "left"
+        ],
+        [
+          "enb",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "rst_n",
+      "kind": "port",
+      "x": 100,
+      "y": 490,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            490
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        484,
+        106,
+        496
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    }
+  ],
+  "wires": [
+    [
+      "ck_g",
+      [
+        [
+          280,
+          280,
+          220,
+          280
+        ],
+        [
+          220,
+          280,
+          220,
+          470
+        ],
+        [
+          530,
+          290,
+          470,
+          290
+        ],
+        [
+          470,
+          290,
+          470,
+          470
+        ],
+        [
+          820,
+          280,
+          760,
+          280
+        ],
+        [
+          760,
+          280,
+          760,
+          470
+        ],
+        [
+          220,
+          470,
+          760,
+          470
+        ]
+      ]
+    ],
+    [
+      "rst_n",
+      [
+        [
+          280,
+          300,
+          200,
+          300
+        ],
+        [
+          200,
+          300,
+          200,
+          490
+        ],
+        [
+          820,
+          300,
+          740,
+          300
+        ],
+        [
+          740,
+          300,
+          740,
+          490
+        ],
+        [
+          100,
+          490,
+          740,
+          490
+        ]
+      ]
+    ],
+    [
+      "vdd",
+      [
+        [
+          140,
+          100,
+          1130,
+          100
+        ]
+      ]
+    ],
+    [
+      "vss",
+      [
+        [
+          140,
+          660,
+          1130,
+          660
+        ],
+        [
+          570,
+          320,
+          570,
+          420
+        ],
+        [
+          570,
+          420,
+          670,
+          420
+        ],
+        [
+          670,
+          420,
+          670,
+          510
+        ],
+        [
+          860,
+          340,
+          860,
+          400
+        ],
+        [
+          860,
+          400,
+          960,
+          400
+        ],
+        [
+          960,
+          400,
+          960,
+          510
+        ],
+        [
+          670,
+          510,
+          1090,
+          510
+        ],
+        [
+          1090,
+          510,
+          1090,
+          660
+        ]
+      ]
+    ]
+  ],
+  "junctions": [
+    [
+      "ck_g",
+      [
+        470,
+        470
+      ]
+    ],
+    [
+      "rst_n",
+      [
+        200,
+        490
+      ]
+    ],
+    [
+      "vss",
+      [
+        960,
+        510
+      ]
+    ],
+    [
+      "vss",
+      [
+        1090,
+        660
+      ]
+    ]
+  ],
+  "stubs": [
+    [
+      "ck_in",
+      [
+        820,
+        260
+      ],
+      [
+        800,
+        260
+      ]
+    ],
+    [
+      "ckb",
+      [
+        610,
+        290
+      ],
+      [
+        630,
+        290
+      ]
+    ],
+    [
+      "rst",
+      [
+        820,
+        320
+      ],
+      [
+        800,
+        320
+      ]
+    ]
+  ],
+  "rails": [
+    {
+      "net": "vdd",
+      "role": "power",
+      "y": 100,
+      "x_span": [
+        140,
+        1130
+      ],
+      "marker_x": 180,
+      "taps": [
+        [
+          "__bus__",
+          "__bus__"
+        ]
+      ]
+    },
+    {
+      "net": "vss",
+      "role": "ground",
+      "y": 660,
+      "x_span": [
+        140,
+        1130
+      ],
+      "marker_x": 180,
+      "taps": [
+        [
+          "__riser__",
+          "__riser__"
+        ]
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "owner": "Xclmp",
+      "text": "Xclmp",
+      "role": "device",
+      "x": 365,
+      "y": 294,
+      "anchor": "start",
+      "bbox": [
+        365,
+        282,
+        399,
+        299
+      ]
+    },
+    {
+      "owner": "Xinv",
+      "text": "Xinv",
+      "role": "device",
+      "x": 615,
+      "y": 276,
+      "anchor": "start",
+      "bbox": [
+        615,
+        264,
+        640,
+        281
+      ]
+    },
+    {
+      "owner": "Xtg",
+      "text": "Xtg",
+      "role": "device",
+      "x": 905,
+      "y": 294,
+      "anchor": "start",
+      "bbox": [
+        905,
+        282,
+        925,
+        299
+      ]
+    },
+    {
+      "owner": "port:rst_n",
+      "text": "rst_n",
+      "role": "port",
+      "x": 93,
+      "y": 494,
+      "anchor": "end",
+      "bbox": [
+        69,
+        482,
+        93,
+        499
+      ]
+    },
+    {
+      "owner": "stub:0",
+      "text": "ck_in",
+      "role": "net",
+      "x": 792,
+      "y": 264,
+      "anchor": "end",
+      "bbox": [
+        766,
+        252,
+        792,
+        269
+      ]
+    },
+    {
+      "owner": "stub:1",
+      "text": "ckb",
+      "role": "net",
+      "x": 630,
+      "y": 307,
+      "anchor": "middle",
+      "bbox": [
+        618,
+        295,
+        642,
+        312
+      ]
+    },
+    {
+      "owner": "stub:2",
+      "text": "rst",
+      "role": "net",
+      "x": 792,
+      "y": 324,
+      "anchor": "end",
+      "bbox": [
+        774,
+        312,
+        792,
+        329
+      ]
+    },
+    {
+      "owner": "route:0",
+      "text": "ck_g",
+      "role": "net",
+      "x": 490,
+      "y": 456,
+      "anchor": "middle",
+      "bbox": [
+        479,
+        444,
+        501,
+        461
+      ]
+    },
+    {
+      "owner": "route:1",
+      "text": "rst_n",
+      "role": "net",
+      "x": 420,
+      "y": 514,
+      "anchor": "middle",
+      "bbox": [
+        408,
+        502,
+        432,
+        519
+      ]
+    },
+    {
+      "owner": "rail:0",
+      "text": "vdd",
+      "role": "power",
+      "x": 1138,
+      "y": 104,
+      "anchor": "start",
+      "bbox": [
+        1138,
+        92,
+        1158,
+        109
+      ]
+    },
+    {
+      "owner": "marker:0",
+      "text": "vdd",
+      "role": "power",
+      "x": 300,
+      "y": 254,
+      "anchor": "end",
+      "bbox": [
+        280,
+        242,
+        300,
+        259
+      ]
+    },
+    {
+      "owner": "marker:1",
+      "text": "vdd",
+      "role": "power",
+      "x": 340,
+      "y": 254,
+      "anchor": "start",
+      "bbox": [
+        340,
+        242,
+        360,
+        259
+      ]
+    },
+    {
+      "owner": "marker:2",
+      "text": "vdd",
+      "role": "power",
+      "x": 580,
+      "y": 254,
+      "anchor": "start",
+      "bbox": [
+        580,
+        242,
+        600,
+        259
+      ]
+    },
+    {
+      "owner": "marker:3",
+      "text": "vdd",
+      "role": "power",
+      "x": 870,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        870,
+        222,
+        890,
+        239
+      ]
+    }
+  ],
+  "implicit_ties": [],
+  "viewbox": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "markers": [
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        310,
+        260
+      ],
+      "tip": [
+        310,
+        250
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        330,
+        260
+      ],
+      "tip": [
+        330,
+        250
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        570,
+        260
+      ],
+      "tip": [
+        570,
+        250
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        860,
+        240
+      ],
+      "tip": [
+        860,
+        230
+      ]
+    }
+  ],
+  "route_labels": [
+    [
+      "ck_g",
+      [
+        490,
+        470
+      ]
+    ],
+    [
+      "rst_n",
+      [
+        420,
+        490
+      ]
+    ]
+  ],
+  "stub_port_circles": [
+    true,
+    true,
+    true
+  ]
+}
