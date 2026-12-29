@@ -1,0 +1,300 @@
+{
+  "module_name": "serdes_ldo_v2_rf100k",
+  "grid_step": 10,
+  "geometry_plan_version": 2,
+  "elements": [
+    {
+      "ref": "X0",
+      "kind": "subckt",
+      "x": 220,
+      "y": 140,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            180,
+            140
+          ]
+        ],
+        [
+          "b",
+          [
+            260,
+            140
+          ]
+        ],
+        [
+          "sub",
+          [
+            220,
+            110
+          ]
+        ]
+      ],
+      "keepout": [
+        180,
+        110,
+        260,
+        170
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "serdes_ldo_v2_rf50k",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "b",
+          "right"
+        ],
+        [
+          "sub",
+          "top"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "X1",
+      "kind": "subckt",
+      "x": 460,
+      "y": 140,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            420,
+            140
+          ]
+        ],
+        [
+          "b",
+          [
+            500,
+            140
+          ]
+        ],
+        [
+          "sub",
+          [
+            460,
+            110
+          ]
+        ]
+      ],
+      "keepout": [
+        420,
+        110,
+        500,
+        170
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "serdes_ldo_v2_rf50k",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "b",
+          "right"
+        ],
+        [
+          "sub",
+          "top"
+        ]
+      ],
+      "symbol_hint": "box"
+    }
+  ],
+  "wires": [
+    [
+      "m0",
+      [
+        [
+          260,
+          140,
+          420,
+          140
+        ]
+      ]
+    ],
+    [
+      "sub",
+      [
+        [
+          160,
+          70,
+          520,
+          70
+        ],
+        [
+          220,
+          110,
+          220,
+          70
+        ],
+        [
+          460,
+          110,
+          460,
+          70
+        ]
+      ]
+    ]
+  ],
+  "junctions": [
+    [
+      "sub",
+      [
+        220,
+        70
+      ]
+    ],
+    [
+      "sub",
+      [
+        460,
+        70
+      ]
+    ]
+  ],
+  "stubs": [
+    [
+      "a",
+      [
+        180,
+        140
+      ],
+      [
+        160,
+        140
+      ]
+    ],
+    [
+      "b",
+      [
+        500,
+        140
+      ],
+      [
+        520,
+        140
+      ]
+    ]
+  ],
+  "rails": [
+    {
+      "net": "sub",
+      "role": "power",
+      "y": 70,
+      "x_span": [
+        160,
+        520
+      ],
+      "marker_x": 160,
+      "taps": [
+        [
+          "X0",
+          "sub"
+        ],
+        [
+          "X1",
+          "sub"
+        ]
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "owner": "X0",
+      "text": "X0",
+      "role": "device",
+      "x": 220,
+      "y": 184,
+      "anchor": "middle",
+      "bbox": [
+        212,
+        172,
+        228,
+        189
+      ]
+    },
+    {
+      "owner": "X1",
+      "text": "X1",
+      "role": "device",
+      "x": 460,
+      "y": 184,
+      "anchor": "middle",
+      "bbox": [
+        453,
+        172,
+        467,
+        189
+      ]
+    },
+    {
+      "owner": "stub:0",
+      "text": "a",
+      "role": "net",
+      "x": 152,
+      "y": 144,
+      "anchor": "end",
+      "bbox": [
+        144,
+        132,
+        152,
+        149
+      ]
+    },
+    {
+      "owner": "stub:1",
+      "text": "b",
+      "role": "net",
+      "x": 528,
+      "y": 144,
+      "anchor": "start",
+      "bbox": [
+        528,
+        132,
+        536,
+        149
+      ]
+    },
+    {
+      "owner": "rail:0",
+      "text": "sub",
+      "role": "power",
+      "x": 528,
+      "y": 74,
+      "anchor": "start",
+      "bbox": [
+        528,
+        62,
+        552,
+        79
+      ]
+    }
+  ],
+  "implicit_ties": [],
+  "viewbox": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "markers": [],
+  "route_labels": [],
+  "stub_port_circles": [
+    true,
+    true
+  ]
+}

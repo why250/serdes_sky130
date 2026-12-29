@@ -1,0 +1,165 @@
+{
+  "module_name": "serdes_pfet_lvt",
+  "grid_step": 10,
+  "geometry_plan_version": 2,
+  "elements": [
+    {
+      "ref": "Xmos",
+      "kind": "pmos",
+      "x": 220,
+      "y": 130,
+      "orient": "R0",
+      "pins": [
+        [
+          "S",
+          [
+            230,
+            110
+          ]
+        ],
+        [
+          "G",
+          [
+            200,
+            130
+          ]
+        ],
+        [
+          "D",
+          [
+            230,
+            150
+          ]
+        ]
+      ],
+      "keepout": [
+        200,
+        110,
+        236,
+        150
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    }
+  ],
+  "wires": [],
+  "junctions": [],
+  "stubs": [
+    [
+      "d",
+      [
+        230,
+        150
+      ],
+      [
+        230,
+        170
+      ]
+    ],
+    [
+      "g",
+      [
+        200,
+        130
+      ],
+      [
+        180,
+        130
+      ]
+    ],
+    [
+      "s",
+      [
+        230,
+        110
+      ],
+      [
+        230,
+        90
+      ]
+    ]
+  ],
+  "rails": [],
+  "labels": [
+    {
+      "owner": "Xmos",
+      "text": "Xmos",
+      "role": "device",
+      "x": 241,
+      "y": 134,
+      "anchor": "start",
+      "bbox": [
+        241,
+        122,
+        271,
+        139
+      ]
+    },
+    {
+      "owner": "stub:0",
+      "text": "d",
+      "role": "net",
+      "x": 230,
+      "y": 187,
+      "anchor": "middle",
+      "bbox": [
+        226,
+        175,
+        234,
+        192
+      ]
+    },
+    {
+      "owner": "stub:1",
+      "text": "g",
+      "role": "net",
+      "x": 172,
+      "y": 134,
+      "anchor": "end",
+      "bbox": [
+        164,
+        122,
+        172,
+        139
+      ]
+    },
+    {
+      "owner": "stub:2",
+      "text": "s",
+      "role": "net",
+      "x": 238,
+      "y": 94,
+      "anchor": "start",
+      "bbox": [
+        238,
+        82,
+        246,
+        99
+      ]
+    }
+  ],
+  "implicit_ties": [
+    [
+      "Xmos",
+      "B",
+      "b"
+    ]
+  ],
+  "viewbox": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "markers": [],
+  "route_labels": [],
+  "stub_port_circles": [
+    true,
+    true,
+    true
+  ]
+}

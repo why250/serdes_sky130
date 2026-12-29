@@ -1,0 +1,8949 @@
+{
+  "module_name": "serdes_rx_qdiv2_8ph_4iq",
+  "grid_step": 10,
+  "geometry_plan_version": 2,
+  "elements": [
+    {
+      "ref": "Xbd0",
+      "kind": "subckt",
+      "x": 400,
+      "y": 270,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            360,
+            270
+          ]
+        ],
+        [
+          "y",
+          [
+            440,
+            270
+          ]
+        ],
+        [
+          "vdd",
+          [
+            400,
+            240
+          ]
+        ],
+        [
+          "vss",
+          [
+            400,
+            300
+          ]
+        ]
+      ],
+      "keepout": [
+        360,
+        240,
+        440,
+        300
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_hyb",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xbd1",
+      "kind": "subckt",
+      "x": 950,
+      "y": 270,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            910,
+            270
+          ]
+        ],
+        [
+          "y",
+          [
+            990,
+            270
+          ]
+        ],
+        [
+          "vdd",
+          [
+            950,
+            240
+          ]
+        ],
+        [
+          "vss",
+          [
+            950,
+            300
+          ]
+        ]
+      ],
+      "keepout": [
+        910,
+        240,
+        990,
+        300
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_hyb",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xbd2",
+      "kind": "subckt",
+      "x": 1460,
+      "y": 270,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            1420,
+            270
+          ]
+        ],
+        [
+          "y",
+          [
+            1500,
+            270
+          ]
+        ],
+        [
+          "vdd",
+          [
+            1460,
+            240
+          ]
+        ],
+        [
+          "vss",
+          [
+            1460,
+            300
+          ]
+        ]
+      ],
+      "keepout": [
+        1420,
+        240,
+        1500,
+        300
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_hyb",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xbd3",
+      "kind": "subckt",
+      "x": 2050,
+      "y": 270,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            2010,
+            270
+          ]
+        ],
+        [
+          "y",
+          [
+            2090,
+            270
+          ]
+        ],
+        [
+          "vdd",
+          [
+            2050,
+            240
+          ]
+        ],
+        [
+          "vss",
+          [
+            2050,
+            300
+          ]
+        ]
+      ],
+      "keepout": [
+        2010,
+        240,
+        2090,
+        300
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_hyb",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xbe0",
+      "kind": "subckt",
+      "x": 2720,
+      "y": 270,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            2680,
+            270
+          ]
+        ],
+        [
+          "y",
+          [
+            2760,
+            270
+          ]
+        ],
+        [
+          "vdd",
+          [
+            2720,
+            240
+          ]
+        ],
+        [
+          "vss",
+          [
+            2720,
+            300
+          ]
+        ]
+      ],
+      "keepout": [
+        2680,
+        240,
+        2760,
+        300
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_hyb",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xbe1",
+      "kind": "subckt",
+      "x": 3410,
+      "y": 270,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            3370,
+            270
+          ]
+        ],
+        [
+          "y",
+          [
+            3450,
+            270
+          ]
+        ],
+        [
+          "vdd",
+          [
+            3410,
+            240
+          ]
+        ],
+        [
+          "vss",
+          [
+            3410,
+            300
+          ]
+        ]
+      ],
+      "keepout": [
+        3370,
+        240,
+        3450,
+        300
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_hyb",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xbe2",
+      "kind": "subckt",
+      "x": 4120,
+      "y": 270,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            4080,
+            270
+          ]
+        ],
+        [
+          "y",
+          [
+            4160,
+            270
+          ]
+        ],
+        [
+          "vdd",
+          [
+            4120,
+            240
+          ]
+        ],
+        [
+          "vss",
+          [
+            4120,
+            300
+          ]
+        ]
+      ],
+      "keepout": [
+        4080,
+        240,
+        4160,
+        300
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_hyb",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xbe3",
+      "kind": "subckt",
+      "x": 4810,
+      "y": 270,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            4770,
+            270
+          ]
+        ],
+        [
+          "y",
+          [
+            4850,
+            270
+          ]
+        ],
+        [
+          "vdd",
+          [
+            4810,
+            240
+          ]
+        ],
+        [
+          "vss",
+          [
+            4810,
+            300
+          ]
+        ]
+      ],
+      "keepout": [
+        4770,
+        240,
+        4850,
+        300
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_hyb",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xccd0",
+      "kind": "subckt",
+      "x": 400,
+      "y": 710,
+      "orient": "R0",
+      "pins": [
+        [
+          "ap",
+          [
+            360,
+            710
+          ]
+        ],
+        [
+          "an",
+          [
+            440,
+            710
+          ]
+        ],
+        [
+          "vdd",
+          [
+            400,
+            680
+          ]
+        ],
+        [
+          "vss",
+          [
+            400,
+            740
+          ]
+        ]
+      ],
+      "keepout": [
+        360,
+        680,
+        440,
+        740
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_cc_align",
+      "pin_sides": [
+        [
+          "ap",
+          "left"
+        ],
+        [
+          "an",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xccd1",
+      "kind": "subckt",
+      "x": 950,
+      "y": 710,
+      "orient": "R0",
+      "pins": [
+        [
+          "ap",
+          [
+            910,
+            710
+          ]
+        ],
+        [
+          "an",
+          [
+            990,
+            710
+          ]
+        ],
+        [
+          "vdd",
+          [
+            950,
+            680
+          ]
+        ],
+        [
+          "vss",
+          [
+            950,
+            740
+          ]
+        ]
+      ],
+      "keepout": [
+        910,
+        680,
+        990,
+        740
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_cc_align",
+      "pin_sides": [
+        [
+          "ap",
+          "left"
+        ],
+        [
+          "an",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xcce0",
+      "kind": "subckt",
+      "x": 1460,
+      "y": 710,
+      "orient": "R0",
+      "pins": [
+        [
+          "ap",
+          [
+            1420,
+            710
+          ]
+        ],
+        [
+          "an",
+          [
+            1500,
+            710
+          ]
+        ],
+        [
+          "vdd",
+          [
+            1460,
+            680
+          ]
+        ],
+        [
+          "vss",
+          [
+            1460,
+            740
+          ]
+        ]
+      ],
+      "keepout": [
+        1420,
+        680,
+        1500,
+        740
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_cc_align",
+      "pin_sides": [
+        [
+          "ap",
+          "left"
+        ],
+        [
+          "an",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xcce1",
+      "kind": "subckt",
+      "x": 2050,
+      "y": 710,
+      "orient": "R0",
+      "pins": [
+        [
+          "ap",
+          [
+            2010,
+            710
+          ]
+        ],
+        [
+          "an",
+          [
+            2090,
+            710
+          ]
+        ],
+        [
+          "vdd",
+          [
+            2050,
+            680
+          ]
+        ],
+        [
+          "vss",
+          [
+            2050,
+            740
+          ]
+        ]
+      ],
+      "keepout": [
+        2010,
+        680,
+        2090,
+        740
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_cc_align",
+      "pin_sides": [
+        [
+          "ap",
+          "left"
+        ],
+        [
+          "an",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xg_dnb",
+      "kind": "subckt",
+      "x": 2720,
+      "y": 710,
+      "orient": "R0",
+      "pins": [
+        [
+          "ck_in",
+          [
+            2680,
+            680
+          ]
+        ],
+        [
+          "ckb",
+          [
+            2680,
+            700
+          ]
+        ],
+        [
+          "rst_n",
+          [
+            2680,
+            720
+          ]
+        ],
+        [
+          "rst",
+          [
+            2680,
+            740
+          ]
+        ],
+        [
+          "vdd",
+          [
+            2720,
+            660
+          ]
+        ],
+        [
+          "vss",
+          [
+            2720,
+            760
+          ]
+        ]
+      ],
+      "keepout": [
+        2680,
+        660,
+        2760,
+        760
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_clk_gate_hi",
+      "pin_sides": [
+        [
+          "ck_in",
+          "left"
+        ],
+        [
+          "ckb",
+          "left"
+        ],
+        [
+          "rst_n",
+          "left"
+        ],
+        [
+          "rst",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xg_dpb",
+      "kind": "subckt",
+      "x": 3410,
+      "y": 710,
+      "orient": "R0",
+      "pins": [
+        [
+          "ck_in",
+          [
+            3370,
+            680
+          ]
+        ],
+        [
+          "ckb",
+          [
+            3370,
+            700
+          ]
+        ],
+        [
+          "rst_n",
+          [
+            3370,
+            720
+          ]
+        ],
+        [
+          "rst",
+          [
+            3370,
+            740
+          ]
+        ],
+        [
+          "vdd",
+          [
+            3410,
+            660
+          ]
+        ],
+        [
+          "vss",
+          [
+            3410,
+            760
+          ]
+        ]
+      ],
+      "keepout": [
+        3370,
+        660,
+        3450,
+        760
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_clk_gate_lo",
+      "pin_sides": [
+        [
+          "ck_in",
+          "left"
+        ],
+        [
+          "ckb",
+          "left"
+        ],
+        [
+          "rst_n",
+          "left"
+        ],
+        [
+          "rst",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xg_enb",
+      "kind": "subckt",
+      "x": 4120,
+      "y": 710,
+      "orient": "R0",
+      "pins": [
+        [
+          "ck_in",
+          [
+            4080,
+            680
+          ]
+        ],
+        [
+          "ckb",
+          [
+            4080,
+            700
+          ]
+        ],
+        [
+          "rst_n",
+          [
+            4080,
+            720
+          ]
+        ],
+        [
+          "rst",
+          [
+            4080,
+            740
+          ]
+        ],
+        [
+          "vdd",
+          [
+            4120,
+            660
+          ]
+        ],
+        [
+          "vss",
+          [
+            4120,
+            760
+          ]
+        ]
+      ],
+      "keepout": [
+        4080,
+        660,
+        4160,
+        760
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_clk_gate_hi",
+      "pin_sides": [
+        [
+          "ck_in",
+          "left"
+        ],
+        [
+          "ckb",
+          "left"
+        ],
+        [
+          "rst_n",
+          "left"
+        ],
+        [
+          "rst",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xg_epb",
+      "kind": "subckt",
+      "x": 4810,
+      "y": 710,
+      "orient": "R0",
+      "pins": [
+        [
+          "ck_in",
+          [
+            4770,
+            680
+          ]
+        ],
+        [
+          "ckb",
+          [
+            4770,
+            700
+          ]
+        ],
+        [
+          "rst_n",
+          [
+            4770,
+            720
+          ]
+        ],
+        [
+          "rst",
+          [
+            4770,
+            740
+          ]
+        ],
+        [
+          "vdd",
+          [
+            4810,
+            660
+          ]
+        ],
+        [
+          "vss",
+          [
+            4810,
+            760
+          ]
+        ]
+      ],
+      "keepout": [
+        4770,
+        660,
+        4850,
+        760
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_clk_gate_lo",
+      "pin_sides": [
+        [
+          "ck_in",
+          "left"
+        ],
+        [
+          "ckb",
+          "left"
+        ],
+        [
+          "rst_n",
+          "left"
+        ],
+        [
+          "rst",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xrst",
+      "kind": "subckt",
+      "x": 400,
+      "y": 1350,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            360,
+            1350
+          ]
+        ],
+        [
+          "y",
+          [
+            440,
+            1350
+          ]
+        ],
+        [
+          "vdd",
+          [
+            400,
+            1320
+          ]
+        ],
+        [
+          "vss",
+          [
+            400,
+            1380
+          ]
+        ]
+      ],
+      "keepout": [
+        360,
+        1320,
+        440,
+        1380
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_lvt",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xdum_e1",
+      "kind": "subckt",
+      "x": 950,
+      "y": 1350,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            910,
+            1350
+          ]
+        ],
+        [
+          "vdd",
+          [
+            950,
+            1320
+          ]
+        ],
+        [
+          "vss",
+          [
+            950,
+            1380
+          ]
+        ]
+      ],
+      "keepout": [
+        910,
+        1320,
+        990,
+        1380
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_e_dum",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xdum_e3",
+      "kind": "subckt",
+      "x": 1460,
+      "y": 1350,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            1420,
+            1350
+          ]
+        ],
+        [
+          "vdd",
+          [
+            1460,
+            1320
+          ]
+        ],
+        [
+          "vss",
+          [
+            1460,
+            1380
+          ]
+        ]
+      ],
+      "keepout": [
+        1420,
+        1320,
+        1500,
+        1380
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_e_dum",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xg_dn",
+      "kind": "subckt",
+      "x": 2050,
+      "y": 1350,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            2010,
+            1350
+          ]
+        ],
+        [
+          "y",
+          [
+            2090,
+            1350
+          ]
+        ],
+        [
+          "vdd",
+          [
+            2050,
+            1320
+          ]
+        ],
+        [
+          "vss",
+          [
+            2050,
+            1380
+          ]
+        ]
+      ],
+      "keepout": [
+        2010,
+        1320,
+        2090,
+        1380
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_hyb",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xg_dp",
+      "kind": "subckt",
+      "x": 2720,
+      "y": 1350,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            2680,
+            1350
+          ]
+        ],
+        [
+          "y",
+          [
+            2760,
+            1350
+          ]
+        ],
+        [
+          "vdd",
+          [
+            2720,
+            1320
+          ]
+        ],
+        [
+          "vss",
+          [
+            2720,
+            1380
+          ]
+        ]
+      ],
+      "keepout": [
+        2680,
+        1320,
+        2760,
+        1380
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_hyb",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xg_en",
+      "kind": "subckt",
+      "x": 3410,
+      "y": 1350,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            3370,
+            1350
+          ]
+        ],
+        [
+          "y",
+          [
+            3450,
+            1350
+          ]
+        ],
+        [
+          "vdd",
+          [
+            3410,
+            1320
+          ]
+        ],
+        [
+          "vss",
+          [
+            3410,
+            1380
+          ]
+        ]
+      ],
+      "keepout": [
+        3370,
+        1320,
+        3450,
+        1380
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_hyb",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xg_ep",
+      "kind": "subckt",
+      "x": 4120,
+      "y": 1350,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            4080,
+            1350
+          ]
+        ],
+        [
+          "y",
+          [
+            4160,
+            1350
+          ]
+        ],
+        [
+          "vdd",
+          [
+            4120,
+            1320
+          ]
+        ],
+        [
+          "vss",
+          [
+            4120,
+            1380
+          ]
+        ]
+      ],
+      "keepout": [
+        4080,
+        1320,
+        4160,
+        1380
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_hyb",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xinj_e0n",
+      "kind": "subckt",
+      "x": 4810,
+      "y": 1350,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            4770,
+            1340
+          ]
+        ],
+        [
+          "inj_en",
+          [
+            4770,
+            1360
+          ]
+        ],
+        [
+          "y",
+          [
+            4850,
+            1350
+          ]
+        ],
+        [
+          "vss",
+          [
+            4810,
+            1380
+          ]
+        ]
+      ],
+      "keepout": [
+        4770,
+        1320,
+        4850,
+        1380
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_gated_inj",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "inj_en",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xinj_e0p",
+      "kind": "subckt",
+      "x": 400,
+      "y": 1910,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            360,
+            1900
+          ]
+        ],
+        [
+          "inj_en",
+          [
+            360,
+            1920
+          ]
+        ],
+        [
+          "y",
+          [
+            440,
+            1910
+          ]
+        ],
+        [
+          "vss",
+          [
+            400,
+            1940
+          ]
+        ]
+      ],
+      "keepout": [
+        360,
+        1880,
+        440,
+        1940
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_gated_inj",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "inj_en",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xinj_e1n",
+      "kind": "subckt",
+      "x": 950,
+      "y": 1910,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            910,
+            1900
+          ]
+        ],
+        [
+          "inj_en",
+          [
+            910,
+            1920
+          ]
+        ],
+        [
+          "y",
+          [
+            990,
+            1910
+          ]
+        ],
+        [
+          "vss",
+          [
+            950,
+            1940
+          ]
+        ]
+      ],
+      "keepout": [
+        910,
+        1880,
+        990,
+        1940
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_gated_inj",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "inj_en",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xinj_e1p",
+      "kind": "subckt",
+      "x": 1460,
+      "y": 1910,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            1420,
+            1900
+          ]
+        ],
+        [
+          "inj_en",
+          [
+            1420,
+            1920
+          ]
+        ],
+        [
+          "y",
+          [
+            1500,
+            1910
+          ]
+        ],
+        [
+          "vss",
+          [
+            1460,
+            1940
+          ]
+        ]
+      ],
+      "keepout": [
+        1420,
+        1880,
+        1500,
+        1940
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_gated_inj",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "inj_en",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xld0",
+      "kind": "subckt",
+      "x": 2050,
+      "y": 1910,
+      "orient": "R0",
+      "pins": [
+        [
+          "dp_in",
+          [
+            2010,
+            1860
+          ]
+        ],
+        [
+          "dn_in",
+          [
+            2010,
+            1880
+          ]
+        ],
+        [
+          "ck",
+          [
+            2010,
+            1900
+          ]
+        ],
+        [
+          "ckb",
+          [
+            2010,
+            1920
+          ]
+        ],
+        [
+          "rst_n",
+          [
+            2010,
+            1940
+          ]
+        ],
+        [
+          "rst",
+          [
+            2010,
+            1960
+          ]
+        ],
+        [
+          "qp",
+          [
+            2090,
+            1900
+          ]
+        ],
+        [
+          "qn",
+          [
+            2090,
+            1920
+          ]
+        ],
+        [
+          "vdd",
+          [
+            2050,
+            1840
+          ]
+        ],
+        [
+          "vss",
+          [
+            2050,
+            1980
+          ]
+        ]
+      ],
+      "keepout": [
+        2010,
+        1840,
+        2090,
+        1980
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_diff_latch",
+      "pin_sides": [
+        [
+          "dp_in",
+          "left"
+        ],
+        [
+          "dn_in",
+          "left"
+        ],
+        [
+          "ck",
+          "left"
+        ],
+        [
+          "ckb",
+          "left"
+        ],
+        [
+          "rst_n",
+          "left"
+        ],
+        [
+          "rst",
+          "left"
+        ],
+        [
+          "qp",
+          "right"
+        ],
+        [
+          "qn",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xld1",
+      "kind": "subckt",
+      "x": 2720,
+      "y": 1910,
+      "orient": "R0",
+      "pins": [
+        [
+          "dp_in",
+          [
+            2680,
+            1860
+          ]
+        ],
+        [
+          "dn_in",
+          [
+            2680,
+            1880
+          ]
+        ],
+        [
+          "ck",
+          [
+            2680,
+            1900
+          ]
+        ],
+        [
+          "ckb",
+          [
+            2680,
+            1920
+          ]
+        ],
+        [
+          "rst_n",
+          [
+            2680,
+            1940
+          ]
+        ],
+        [
+          "rst",
+          [
+            2680,
+            1960
+          ]
+        ],
+        [
+          "qp",
+          [
+            2760,
+            1900
+          ]
+        ],
+        [
+          "qn",
+          [
+            2760,
+            1920
+          ]
+        ],
+        [
+          "vdd",
+          [
+            2720,
+            1840
+          ]
+        ],
+        [
+          "vss",
+          [
+            2720,
+            1980
+          ]
+        ]
+      ],
+      "keepout": [
+        2680,
+        1840,
+        2760,
+        1980
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_diff_latch",
+      "pin_sides": [
+        [
+          "dp_in",
+          "left"
+        ],
+        [
+          "dn_in",
+          "left"
+        ],
+        [
+          "ck",
+          "left"
+        ],
+        [
+          "ckb",
+          "left"
+        ],
+        [
+          "rst_n",
+          "left"
+        ],
+        [
+          "rst",
+          "left"
+        ],
+        [
+          "qp",
+          "right"
+        ],
+        [
+          "qn",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xle0",
+      "kind": "subckt",
+      "x": 3410,
+      "y": 1910,
+      "orient": "R0",
+      "pins": [
+        [
+          "dp_in",
+          [
+            3370,
+            1840
+          ]
+        ],
+        [
+          "dn_in",
+          [
+            3370,
+            1860
+          ]
+        ],
+        [
+          "ck",
+          [
+            3370,
+            1880
+          ]
+        ],
+        [
+          "ckb",
+          [
+            3370,
+            1900
+          ]
+        ],
+        [
+          "int_p",
+          [
+            3370,
+            1920
+          ]
+        ],
+        [
+          "int_n",
+          [
+            3370,
+            1940
+          ]
+        ],
+        [
+          "rst_n",
+          [
+            3370,
+            1960
+          ]
+        ],
+        [
+          "rst",
+          [
+            3370,
+            1980
+          ]
+        ],
+        [
+          "qp",
+          [
+            3450,
+            1900
+          ]
+        ],
+        [
+          "qn",
+          [
+            3450,
+            1920
+          ]
+        ],
+        [
+          "vdd",
+          [
+            3410,
+            1820
+          ]
+        ],
+        [
+          "vss",
+          [
+            3410,
+            2000
+          ]
+        ]
+      ],
+      "keepout": [
+        3370,
+        1820,
+        3450,
+        2000
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_diff_latch_e",
+      "pin_sides": [
+        [
+          "dp_in",
+          "left"
+        ],
+        [
+          "dn_in",
+          "left"
+        ],
+        [
+          "ck",
+          "left"
+        ],
+        [
+          "ckb",
+          "left"
+        ],
+        [
+          "int_p",
+          "left"
+        ],
+        [
+          "int_n",
+          "left"
+        ],
+        [
+          "rst_n",
+          "left"
+        ],
+        [
+          "rst",
+          "left"
+        ],
+        [
+          "qp",
+          "right"
+        ],
+        [
+          "qn",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xle1",
+      "kind": "subckt",
+      "x": 4120,
+      "y": 1910,
+      "orient": "R0",
+      "pins": [
+        [
+          "dp_in",
+          [
+            4080,
+            1840
+          ]
+        ],
+        [
+          "dn_in",
+          [
+            4080,
+            1860
+          ]
+        ],
+        [
+          "ck",
+          [
+            4080,
+            1880
+          ]
+        ],
+        [
+          "ckb",
+          [
+            4080,
+            1900
+          ]
+        ],
+        [
+          "int_p",
+          [
+            4080,
+            1920
+          ]
+        ],
+        [
+          "int_n",
+          [
+            4080,
+            1940
+          ]
+        ],
+        [
+          "rst_n",
+          [
+            4080,
+            1960
+          ]
+        ],
+        [
+          "rst",
+          [
+            4080,
+            1980
+          ]
+        ],
+        [
+          "qp",
+          [
+            4160,
+            1900
+          ]
+        ],
+        [
+          "qn",
+          [
+            4160,
+            1920
+          ]
+        ],
+        [
+          "vdd",
+          [
+            4120,
+            1820
+          ]
+        ],
+        [
+          "vss",
+          [
+            4120,
+            2000
+          ]
+        ]
+      ],
+      "keepout": [
+        4080,
+        1820,
+        4160,
+        2000
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_diff_latch_e",
+      "pin_sides": [
+        [
+          "dp_in",
+          "left"
+        ],
+        [
+          "dn_in",
+          "left"
+        ],
+        [
+          "ck",
+          "left"
+        ],
+        [
+          "ckb",
+          "left"
+        ],
+        [
+          "int_p",
+          "left"
+        ],
+        [
+          "int_n",
+          "left"
+        ],
+        [
+          "rst_n",
+          "left"
+        ],
+        [
+          "rst",
+          "left"
+        ],
+        [
+          "qp",
+          "right"
+        ],
+        [
+          "qn",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xlock",
+      "kind": "subckt",
+      "x": 4810,
+      "y": 1910,
+      "orient": "R0",
+      "pins": [
+        [
+          "d2",
+          [
+            4770,
+            1860
+          ]
+        ],
+        [
+          "d0",
+          [
+            4770,
+            1880
+          ]
+        ],
+        [
+          "e0",
+          [
+            4770,
+            1900
+          ]
+        ],
+        [
+          "e2",
+          [
+            4770,
+            1920
+          ]
+        ],
+        [
+          "rst_lat",
+          [
+            4770,
+            1940
+          ]
+        ],
+        [
+          "inj_en",
+          [
+            4770,
+            1960
+          ]
+        ],
+        [
+          "vdd",
+          [
+            4810,
+            1840
+          ]
+        ],
+        [
+          "vss",
+          [
+            4810,
+            1980
+          ]
+        ]
+      ],
+      "keepout": [
+        4770,
+        1840,
+        4850,
+        1980
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_e_lock_ctrl",
+      "pin_sides": [
+        [
+          "d2",
+          "left"
+        ],
+        [
+          "d0",
+          "left"
+        ],
+        [
+          "e0",
+          "left"
+        ],
+        [
+          "e2",
+          "left"
+        ],
+        [
+          "rst_lat",
+          "left"
+        ],
+        [
+          "inj_en",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xrst_d1",
+      "kind": "subckt",
+      "x": 400,
+      "y": 2770,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            360,
+            2770
+          ]
+        ],
+        [
+          "y",
+          [
+            440,
+            2770
+          ]
+        ],
+        [
+          "vdd",
+          [
+            400,
+            2740
+          ]
+        ],
+        [
+          "vss",
+          [
+            400,
+            2800
+          ]
+        ]
+      ],
+      "keepout": [
+        360,
+        2740,
+        440,
+        2800
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_rstdly",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xxd_d1",
+      "kind": "subckt",
+      "x": 950,
+      "y": 2770,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            910,
+            2770
+          ]
+        ],
+        [
+          "vdd",
+          [
+            950,
+            2740
+          ]
+        ],
+        [
+          "vss",
+          [
+            950,
+            2800
+          ]
+        ]
+      ],
+      "keepout": [
+        910,
+        2740,
+        990,
+        2800
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_xnor_dum",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xxd_d3",
+      "kind": "subckt",
+      "x": 1460,
+      "y": 2770,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            1420,
+            2770
+          ]
+        ],
+        [
+          "vdd",
+          [
+            1460,
+            2740
+          ]
+        ],
+        [
+          "vss",
+          [
+            1460,
+            2800
+          ]
+        ]
+      ],
+      "keepout": [
+        1420,
+        2740,
+        1500,
+        2800
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_xnor_dum",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xxd_e1",
+      "kind": "subckt",
+      "x": 2050,
+      "y": 2770,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            2010,
+            2770
+          ]
+        ],
+        [
+          "vdd",
+          [
+            2050,
+            2740
+          ]
+        ],
+        [
+          "vss",
+          [
+            2050,
+            2800
+          ]
+        ]
+      ],
+      "keepout": [
+        2010,
+        2740,
+        2090,
+        2800
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_xnor_dum",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xxd_e3",
+      "kind": "subckt",
+      "x": 2720,
+      "y": 2770,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            2680,
+            2770
+          ]
+        ],
+        [
+          "vdd",
+          [
+            2720,
+            2740
+          ]
+        ],
+        [
+          "vss",
+          [
+            2720,
+            2800
+          ]
+        ]
+      ],
+      "keepout": [
+        2680,
+        2740,
+        2760,
+        2800
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_xnor_dum",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xcc_dck",
+      "kind": "subckt",
+      "x": 3410,
+      "y": 2770,
+      "orient": "R0",
+      "pins": [
+        [
+          "ap",
+          [
+            3370,
+            2770
+          ]
+        ],
+        [
+          "an",
+          [
+            3450,
+            2770
+          ]
+        ],
+        [
+          "vdd",
+          [
+            3410,
+            2740
+          ]
+        ],
+        [
+          "vss",
+          [
+            3410,
+            2800
+          ]
+        ]
+      ],
+      "keepout": [
+        3370,
+        2740,
+        3450,
+        2800
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_cc_align",
+      "pin_sides": [
+        [
+          "ap",
+          "left"
+        ],
+        [
+          "an",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xcc_eck",
+      "kind": "subckt",
+      "x": 4120,
+      "y": 2770,
+      "orient": "R0",
+      "pins": [
+        [
+          "ap",
+          [
+            4080,
+            2770
+          ]
+        ],
+        [
+          "an",
+          [
+            4160,
+            2770
+          ]
+        ],
+        [
+          "vdd",
+          [
+            4120,
+            2740
+          ]
+        ],
+        [
+          "vss",
+          [
+            4120,
+            2800
+          ]
+        ]
+      ],
+      "keepout": [
+        4080,
+        2740,
+        4160,
+        2800
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_cc_align",
+      "pin_sides": [
+        [
+          "ap",
+          "left"
+        ],
+        [
+          "an",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xrst_d2",
+      "kind": "subckt",
+      "x": 4810,
+      "y": 2770,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            4770,
+            2770
+          ]
+        ],
+        [
+          "y",
+          [
+            4850,
+            2770
+          ]
+        ],
+        [
+          "vdd",
+          [
+            4810,
+            2740
+          ]
+        ],
+        [
+          "vss",
+          [
+            4810,
+            2800
+          ]
+        ]
+      ],
+      "keepout": [
+        4770,
+        2740,
+        4850,
+        2800
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_inv_lvt",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "ckd0",
+      "kind": "port",
+      "x": 100,
+      "y": 1010,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1010
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1004,
+        106,
+        1016
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "ckd1",
+      "kind": "port",
+      "x": 100,
+      "y": 1030,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1030
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1024,
+        106,
+        1036
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "ckd2",
+      "kind": "port",
+      "x": 100,
+      "y": 1050,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1050
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1044,
+        106,
+        1056
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "ckd3",
+      "kind": "port",
+      "x": 100,
+      "y": 1070,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1070
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1064,
+        106,
+        1076
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "cke0",
+      "kind": "port",
+      "x": 100,
+      "y": 1090,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1090
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1084,
+        106,
+        1096
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "cke1",
+      "kind": "port",
+      "x": 100,
+      "y": 1110,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1110
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1104,
+        106,
+        1116
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "cke2",
+      "kind": "port",
+      "x": 100,
+      "y": 1130,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1130
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1124,
+        106,
+        1136
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "cke3",
+      "kind": "port",
+      "x": 100,
+      "y": 1150,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1150
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1144,
+        106,
+        1156
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "rst_n",
+      "kind": "port",
+      "x": 100,
+      "y": 1190,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1190
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1184,
+        106,
+        1196
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    }
+  ],
+  "wires": [
+    [
+      "ckd0",
+      [
+        [
+          440,
+          270,
+          520,
+          270
+        ],
+        [
+          520,
+          270,
+          520,
+          1010
+        ],
+        [
+          360,
+          710,
+          280,
+          710
+        ],
+        [
+          280,
+          710,
+          280,
+          1010
+        ],
+        [
+          100,
+          1010,
+          520,
+          1010
+        ]
+      ]
+    ],
+    [
+      "ckd1",
+      [
+        [
+          990,
+          270,
+          1070,
+          270
+        ],
+        [
+          1070,
+          270,
+          1070,
+          1030
+        ],
+        [
+          910,
+          710,
+          830,
+          710
+        ],
+        [
+          830,
+          710,
+          830,
+          1030
+        ],
+        [
+          100,
+          1030,
+          1070,
+          1030
+        ]
+      ]
+    ],
+    [
+      "ckd2",
+      [
+        [
+          1500,
+          270,
+          1580,
+          270
+        ],
+        [
+          1580,
+          270,
+          1580,
+          1050
+        ],
+        [
+          440,
+          710,
+          540,
+          710
+        ],
+        [
+          540,
+          710,
+          540,
+          1050
+        ],
+        [
+          100,
+          1050,
+          1580,
+          1050
+        ]
+      ]
+    ],
+    [
+      "ckd3",
+      [
+        [
+          2090,
+          270,
+          2170,
+          270
+        ],
+        [
+          2170,
+          270,
+          2170,
+          1070
+        ],
+        [
+          990,
+          710,
+          1090,
+          710
+        ],
+        [
+          1090,
+          710,
+          1090,
+          1070
+        ],
+        [
+          100,
+          1070,
+          2170,
+          1070
+        ]
+      ]
+    ],
+    [
+      "cke0",
+      [
+        [
+          2760,
+          270,
+          2840,
+          270
+        ],
+        [
+          2840,
+          270,
+          2840,
+          1090
+        ],
+        [
+          1420,
+          710,
+          1340,
+          710
+        ],
+        [
+          1340,
+          710,
+          1340,
+          1090
+        ],
+        [
+          100,
+          1090,
+          2840,
+          1090
+        ]
+      ]
+    ],
+    [
+      "cke1",
+      [
+        [
+          3450,
+          270,
+          3530,
+          270
+        ],
+        [
+          3530,
+          270,
+          3530,
+          1110
+        ],
+        [
+          2010,
+          710,
+          1930,
+          710
+        ],
+        [
+          1930,
+          710,
+          1930,
+          1110
+        ],
+        [
+          100,
+          1110,
+          3530,
+          1110
+        ]
+      ]
+    ],
+    [
+      "cke2",
+      [
+        [
+          4160,
+          270,
+          4240,
+          270
+        ],
+        [
+          4240,
+          270,
+          4240,
+          1130
+        ],
+        [
+          1500,
+          710,
+          1600,
+          710
+        ],
+        [
+          1600,
+          710,
+          1600,
+          1130
+        ],
+        [
+          100,
+          1130,
+          4240,
+          1130
+        ]
+      ]
+    ],
+    [
+      "cke3",
+      [
+        [
+          4850,
+          270,
+          4930,
+          270
+        ],
+        [
+          4930,
+          270,
+          4930,
+          1150
+        ],
+        [
+          2090,
+          710,
+          2190,
+          710
+        ],
+        [
+          2190,
+          710,
+          2190,
+          1150
+        ],
+        [
+          100,
+          1150,
+          4930,
+          1150
+        ]
+      ]
+    ],
+    [
+      "d0",
+      [
+        [
+          1420,
+          270,
+          1360,
+          270
+        ],
+        [
+          1360,
+          270,
+          1360,
+          2250
+        ],
+        [
+          360,
+          1900,
+          240,
+          1900
+        ],
+        [
+          240,
+          1900,
+          240,
+          2250
+        ],
+        [
+          2090,
+          1900,
+          2290,
+          1900
+        ],
+        [
+          2290,
+          1900,
+          2290,
+          2250
+        ],
+        [
+          2680,
+          1860,
+          2460,
+          1860
+        ],
+        [
+          2460,
+          1860,
+          2460,
+          2250
+        ],
+        [
+          4770,
+          1880,
+          4590,
+          1880
+        ],
+        [
+          4590,
+          1880,
+          4590,
+          2250
+        ],
+        [
+          240,
+          2250,
+          4590,
+          2250
+        ]
+      ]
+    ],
+    [
+      "d1",
+      [
+        [
+          2010,
+          270,
+          1950,
+          270
+        ],
+        [
+          1950,
+          270,
+          1950,
+          2270
+        ],
+        [
+          1420,
+          1900,
+          1300,
+          1900
+        ],
+        [
+          1300,
+          1900,
+          1300,
+          2270
+        ],
+        [
+          2010,
+          1880,
+          1850,
+          1880
+        ],
+        [
+          1850,
+          1880,
+          1850,
+          2270
+        ],
+        [
+          2760,
+          1900,
+          2940,
+          1900
+        ],
+        [
+          2940,
+          1900,
+          2940,
+          2270
+        ],
+        [
+          910,
+          2770,
+          750,
+          2770
+        ],
+        [
+          750,
+          2770,
+          750,
+          2270
+        ],
+        [
+          750,
+          2270,
+          2940,
+          2270
+        ]
+      ]
+    ],
+    [
+      "d2",
+      [
+        [
+          360,
+          270,
+          300,
+          270
+        ],
+        [
+          300,
+          270,
+          300,
+          2290
+        ],
+        [
+          4770,
+          1340,
+          4630,
+          1340
+        ],
+        [
+          4630,
+          1340,
+          4630,
+          2290
+        ],
+        [
+          2090,
+          1920,
+          2270,
+          1920
+        ],
+        [
+          2270,
+          1920,
+          2270,
+          2290
+        ],
+        [
+          2680,
+          1880,
+          2480,
+          1880
+        ],
+        [
+          2480,
+          1880,
+          2480,
+          2290
+        ],
+        [
+          4770,
+          1860,
+          4570,
+          1860
+        ],
+        [
+          4570,
+          1860,
+          4570,
+          2290
+        ],
+        [
+          300,
+          2290,
+          4630,
+          2290
+        ]
+      ]
+    ],
+    [
+      "d3",
+      [
+        [
+          910,
+          270,
+          850,
+          270
+        ],
+        [
+          850,
+          270,
+          850,
+          2310
+        ],
+        [
+          910,
+          1900,
+          790,
+          1900
+        ],
+        [
+          790,
+          1900,
+          790,
+          2310
+        ],
+        [
+          2010,
+          1860,
+          1830,
+          1860
+        ],
+        [
+          1830,
+          1860,
+          1830,
+          2310
+        ],
+        [
+          2760,
+          1920,
+          2920,
+          1920
+        ],
+        [
+          2920,
+          1920,
+          2920,
+          2310
+        ],
+        [
+          1420,
+          2770,
+          1260,
+          2770
+        ],
+        [
+          1260,
+          2770,
+          1260,
+          2310
+        ],
+        [
+          790,
+          2310,
+          2920,
+          2310
+        ]
+      ]
+    ],
+    [
+      "dn_ck",
+      [
+        [
+          2090,
+          1350,
+          2250,
+          1350
+        ],
+        [
+          2250,
+          1350,
+          2250,
+          2330
+        ],
+        [
+          2010,
+          1920,
+          1870,
+          1920
+        ],
+        [
+          1870,
+          1920,
+          1870,
+          2330
+        ],
+        [
+          2680,
+          1900,
+          2520,
+          1900
+        ],
+        [
+          2520,
+          1900,
+          2520,
+          2330
+        ],
+        [
+          3450,
+          2770,
+          3670,
+          2770
+        ],
+        [
+          3670,
+          2770,
+          3670,
+          2330
+        ],
+        [
+          1870,
+          2330,
+          3670,
+          2330
+        ]
+      ]
+    ],
+    [
+      "dn_ckb",
+      [
+        [
+          2680,
+          700,
+          2600,
+          700
+        ],
+        [
+          2600,
+          700,
+          2600,
+          1630
+        ],
+        [
+          2010,
+          1350,
+          1910,
+          1350
+        ],
+        [
+          1910,
+          1350,
+          1910,
+          1630
+        ],
+        [
+          1910,
+          1630,
+          2600,
+          1630
+        ]
+      ]
+    ],
+    [
+      "dp_ck",
+      [
+        [
+          2760,
+          1350,
+          2900,
+          1350
+        ],
+        [
+          2900,
+          1350,
+          2900,
+          2350
+        ],
+        [
+          2010,
+          1900,
+          1890,
+          1900
+        ],
+        [
+          1890,
+          1900,
+          1890,
+          2350
+        ],
+        [
+          2680,
+          1920,
+          2500,
+          1920
+        ],
+        [
+          2500,
+          1920,
+          2500,
+          2350
+        ],
+        [
+          3370,
+          2770,
+          3050,
+          2770
+        ],
+        [
+          3050,
+          2770,
+          3050,
+          2350
+        ],
+        [
+          1890,
+          2350,
+          3050,
+          2350
+        ]
+      ]
+    ],
+    [
+      "dp_ckb",
+      [
+        [
+          3370,
+          700,
+          3290,
+          700
+        ],
+        [
+          3290,
+          700,
+          3290,
+          1650
+        ],
+        [
+          2680,
+          1350,
+          2540,
+          1350
+        ],
+        [
+          2540,
+          1350,
+          2540,
+          1650
+        ],
+        [
+          2540,
+          1650,
+          3290,
+          1650
+        ]
+      ]
+    ],
+    [
+      "e0",
+      [
+        [
+          2680,
+          270,
+          2620,
+          270
+        ],
+        [
+          2620,
+          270,
+          2620,
+          2370
+        ],
+        [
+          3450,
+          1900,
+          3630,
+          1900
+        ],
+        [
+          3630,
+          1900,
+          3630,
+          2370
+        ],
+        [
+          4080,
+          1840,
+          3860,
+          1840
+        ],
+        [
+          3860,
+          1840,
+          3860,
+          2370
+        ],
+        [
+          4770,
+          1900,
+          4550,
+          1900
+        ],
+        [
+          4550,
+          1900,
+          4550,
+          2370
+        ],
+        [
+          2620,
+          2370,
+          4550,
+          2370
+        ]
+      ]
+    ],
+    [
+      "e0_intn",
+      [
+        [
+          4850,
+          1350,
+          4990,
+          1350
+        ],
+        [
+          4990,
+          1350,
+          4990,
+          2390
+        ],
+        [
+          3370,
+          1940,
+          3130,
+          1940
+        ],
+        [
+          3130,
+          1940,
+          3130,
+          2390
+        ],
+        [
+          3130,
+          2390,
+          4990,
+          2390
+        ]
+      ]
+    ],
+    [
+      "e0_intp",
+      [
+        [
+          440,
+          1910,
+          640,
+          1910
+        ],
+        [
+          640,
+          1910,
+          640,
+          2410
+        ],
+        [
+          3370,
+          1920,
+          3110,
+          1920
+        ],
+        [
+          3110,
+          1920,
+          3110,
+          2410
+        ],
+        [
+          640,
+          2410,
+          3110,
+          2410
+        ]
+      ]
+    ],
+    [
+      "e1",
+      [
+        [
+          3370,
+          270,
+          3310,
+          270
+        ],
+        [
+          3310,
+          270,
+          3310,
+          2430
+        ],
+        [
+          910,
+          1350,
+          810,
+          1350
+        ],
+        [
+          810,
+          1350,
+          810,
+          2430
+        ],
+        [
+          3370,
+          1860,
+          3170,
+          1860
+        ],
+        [
+          3170,
+          1860,
+          3170,
+          2430
+        ],
+        [
+          4160,
+          1900,
+          4340,
+          1900
+        ],
+        [
+          4340,
+          1900,
+          4340,
+          2430
+        ],
+        [
+          2010,
+          2770,
+          1770,
+          2770
+        ],
+        [
+          1770,
+          2770,
+          1770,
+          2430
+        ],
+        [
+          810,
+          2430,
+          4340,
+          2430
+        ]
+      ]
+    ],
+    [
+      "e1_intn",
+      [
+        [
+          990,
+          1910,
+          1170,
+          1910
+        ],
+        [
+          1170,
+          1910,
+          1170,
+          2450
+        ],
+        [
+          4080,
+          1940,
+          3840,
+          1940
+        ],
+        [
+          3840,
+          1940,
+          3840,
+          2450
+        ],
+        [
+          1170,
+          2450,
+          3840,
+          2450
+        ]
+      ]
+    ],
+    [
+      "e1_intp",
+      [
+        [
+          1500,
+          1910,
+          1680,
+          1910
+        ],
+        [
+          1680,
+          1910,
+          1680,
+          2470
+        ],
+        [
+          4080,
+          1920,
+          3820,
+          1920
+        ],
+        [
+          3820,
+          1920,
+          3820,
+          2470
+        ],
+        [
+          1680,
+          2470,
+          3820,
+          2470
+        ]
+      ]
+    ],
+    [
+      "e2",
+      [
+        [
+          4080,
+          270,
+          4020,
+          270
+        ],
+        [
+          4020,
+          270,
+          4020,
+          2490
+        ],
+        [
+          3450,
+          1920,
+          3610,
+          1920
+        ],
+        [
+          3610,
+          1920,
+          3610,
+          2490
+        ],
+        [
+          4080,
+          1860,
+          3880,
+          1860
+        ],
+        [
+          3880,
+          1860,
+          3880,
+          2490
+        ],
+        [
+          4770,
+          1920,
+          4530,
+          1920
+        ],
+        [
+          4530,
+          1920,
+          4530,
+          2490
+        ],
+        [
+          3610,
+          2490,
+          4530,
+          2490
+        ]
+      ]
+    ],
+    [
+      "e3",
+      [
+        [
+          4770,
+          270,
+          4710,
+          270
+        ],
+        [
+          4710,
+          270,
+          4710,
+          2510
+        ],
+        [
+          1420,
+          1350,
+          1320,
+          1350
+        ],
+        [
+          1320,
+          1350,
+          1320,
+          2510
+        ],
+        [
+          3370,
+          1840,
+          3150,
+          1840
+        ],
+        [
+          3150,
+          1840,
+          3150,
+          2510
+        ],
+        [
+          4160,
+          1920,
+          4320,
+          1920
+        ],
+        [
+          4320,
+          1920,
+          4320,
+          2510
+        ],
+        [
+          2680,
+          2770,
+          2400,
+          2770
+        ],
+        [
+          2400,
+          2770,
+          2400,
+          2510
+        ],
+        [
+          1320,
+          2510,
+          4710,
+          2510
+        ]
+      ]
+    ],
+    [
+      "en_ck",
+      [
+        [
+          3450,
+          1350,
+          3590,
+          1350
+        ],
+        [
+          3590,
+          1350,
+          3590,
+          2530
+        ],
+        [
+          3370,
+          1900,
+          3190,
+          1900
+        ],
+        [
+          3190,
+          1900,
+          3190,
+          2530
+        ],
+        [
+          4080,
+          1880,
+          3920,
+          1880
+        ],
+        [
+          3920,
+          1880,
+          3920,
+          2530
+        ],
+        [
+          4160,
+          2770,
+          4380,
+          2770
+        ],
+        [
+          4380,
+          2770,
+          4380,
+          2530
+        ],
+        [
+          3190,
+          2530,
+          4380,
+          2530
+        ]
+      ]
+    ],
+    [
+      "en_ckb",
+      [
+        [
+          4080,
+          700,
+          4000,
+          700
+        ],
+        [
+          4000,
+          700,
+          4000,
+          1670
+        ],
+        [
+          3370,
+          1350,
+          3230,
+          1350
+        ],
+        [
+          3230,
+          1350,
+          3230,
+          1670
+        ],
+        [
+          3230,
+          1670,
+          4000,
+          1670
+        ]
+      ]
+    ],
+    [
+      "ep_ck",
+      [
+        [
+          4160,
+          1350,
+          4300,
+          1350
+        ],
+        [
+          4300,
+          1350,
+          4300,
+          2550
+        ],
+        [
+          3370,
+          1880,
+          3210,
+          1880
+        ],
+        [
+          3210,
+          1880,
+          3210,
+          2550
+        ],
+        [
+          4080,
+          1900,
+          3900,
+          1900
+        ],
+        [
+          3900,
+          1900,
+          3900,
+          2550
+        ],
+        [
+          4080,
+          2770,
+          3760,
+          2770
+        ],
+        [
+          3760,
+          2770,
+          3760,
+          2550
+        ],
+        [
+          3210,
+          2550,
+          4300,
+          2550
+        ]
+      ]
+    ],
+    [
+      "ep_ckb",
+      [
+        [
+          4770,
+          700,
+          4690,
+          700
+        ],
+        [
+          4690,
+          700,
+          4690,
+          1690
+        ],
+        [
+          4080,
+          1350,
+          3940,
+          1350
+        ],
+        [
+          3940,
+          1350,
+          3940,
+          1690
+        ],
+        [
+          3940,
+          1690,
+          4690,
+          1690
+        ]
+      ]
+    ],
+    [
+      "inj_en",
+      [
+        [
+          4770,
+          1360,
+          4610,
+          1360
+        ],
+        [
+          4610,
+          1360,
+          4610,
+          2570
+        ],
+        [
+          360,
+          1920,
+          220,
+          1920
+        ],
+        [
+          220,
+          1920,
+          220,
+          2570
+        ],
+        [
+          910,
+          1920,
+          770,
+          1920
+        ],
+        [
+          770,
+          1920,
+          770,
+          2570
+        ],
+        [
+          1420,
+          1920,
+          1280,
+          1920
+        ],
+        [
+          1280,
+          1920,
+          1280,
+          2570
+        ],
+        [
+          4770,
+          1960,
+          4510,
+          1960
+        ],
+        [
+          4510,
+          1960,
+          4510,
+          2570
+        ],
+        [
+          220,
+          2570,
+          4610,
+          2570
+        ]
+      ]
+    ],
+    [
+      "rst",
+      [
+        [
+          2680,
+          740,
+          2580,
+          740
+        ],
+        [
+          2580,
+          740,
+          2580,
+          1170
+        ],
+        [
+          3370,
+          740,
+          3270,
+          740
+        ],
+        [
+          3270,
+          740,
+          3270,
+          1170
+        ],
+        [
+          4080,
+          740,
+          3980,
+          740
+        ],
+        [
+          3980,
+          740,
+          3980,
+          1170
+        ],
+        [
+          4770,
+          740,
+          4670,
+          740
+        ],
+        [
+          4670,
+          740,
+          4670,
+          1170
+        ],
+        [
+          440,
+          1350,
+          600,
+          1350
+        ],
+        [
+          600,
+          1350,
+          600,
+          1170
+        ],
+        [
+          360,
+          2770,
+          200,
+          2770
+        ],
+        [
+          200,
+          2770,
+          200,
+          1170
+        ],
+        [
+          200,
+          1170,
+          4670,
+          1170
+        ]
+      ]
+    ],
+    [
+      "rst_lat",
+      [
+        [
+          2010,
+          1960,
+          1810,
+          1960
+        ],
+        [
+          1810,
+          1960,
+          1810,
+          2590
+        ],
+        [
+          2680,
+          1960,
+          2440,
+          1960
+        ],
+        [
+          2440,
+          1960,
+          2440,
+          2590
+        ],
+        [
+          3370,
+          1980,
+          3090,
+          1980
+        ],
+        [
+          3090,
+          1980,
+          3090,
+          2590
+        ],
+        [
+          4080,
+          1980,
+          3800,
+          1980
+        ],
+        [
+          3800,
+          1980,
+          3800,
+          2590
+        ],
+        [
+          4770,
+          1940,
+          4490,
+          1940
+        ],
+        [
+          4490,
+          1940,
+          4490,
+          2590
+        ],
+        [
+          4850,
+          2770,
+          5050,
+          2770
+        ],
+        [
+          5050,
+          2770,
+          5050,
+          2590
+        ],
+        [
+          1810,
+          2590,
+          5050,
+          2590
+        ]
+      ]
+    ],
+    [
+      "rst_n",
+      [
+        [
+          2680,
+          720,
+          2560,
+          720
+        ],
+        [
+          2560,
+          720,
+          2560,
+          1190
+        ],
+        [
+          3370,
+          720,
+          3250,
+          720
+        ],
+        [
+          3250,
+          720,
+          3250,
+          1190
+        ],
+        [
+          4080,
+          720,
+          3960,
+          720
+        ],
+        [
+          3960,
+          720,
+          3960,
+          1190
+        ],
+        [
+          4770,
+          720,
+          4650,
+          720
+        ],
+        [
+          4650,
+          720,
+          4650,
+          1190
+        ],
+        [
+          360,
+          1350,
+          260,
+          1350
+        ],
+        [
+          260,
+          1350,
+          260,
+          1190
+        ],
+        [
+          100,
+          1190,
+          4650,
+          1190
+        ]
+      ]
+    ],
+    [
+      "rst_n_lat",
+      [
+        [
+          2010,
+          1940,
+          1790,
+          1940
+        ],
+        [
+          1790,
+          1940,
+          1790,
+          2610
+        ],
+        [
+          2680,
+          1940,
+          2420,
+          1940
+        ],
+        [
+          2420,
+          1940,
+          2420,
+          2610
+        ],
+        [
+          3370,
+          1960,
+          3070,
+          1960
+        ],
+        [
+          3070,
+          1960,
+          3070,
+          2610
+        ],
+        [
+          4080,
+          1960,
+          3780,
+          1960
+        ],
+        [
+          3780,
+          1960,
+          3780,
+          2610
+        ],
+        [
+          440,
+          2770,
+          680,
+          2770
+        ],
+        [
+          680,
+          2770,
+          680,
+          2610
+        ],
+        [
+          4770,
+          2770,
+          4470,
+          2770
+        ],
+        [
+          4470,
+          2770,
+          4470,
+          2610
+        ],
+        [
+          680,
+          2610,
+          4470,
+          2610
+        ]
+      ]
+    ],
+    [
+      "vdd",
+      [
+        [
+          140,
+          100,
+          5220,
+          100
+        ]
+      ]
+    ],
+    [
+      "vss",
+      [
+        [
+          140,
+          3200,
+          5220,
+          3200
+        ],
+        [
+          400,
+          300,
+          400,
+          500
+        ],
+        [
+          400,
+          500,
+          500,
+          500
+        ],
+        [
+          500,
+          500,
+          500,
+          550
+        ],
+        [
+          950,
+          300,
+          950,
+          480
+        ],
+        [
+          950,
+          480,
+          1050,
+          480
+        ],
+        [
+          1050,
+          480,
+          1050,
+          550
+        ],
+        [
+          1460,
+          300,
+          1460,
+          460
+        ],
+        [
+          1460,
+          460,
+          1560,
+          460
+        ],
+        [
+          1560,
+          460,
+          1560,
+          550
+        ],
+        [
+          2050,
+          300,
+          2050,
+          440
+        ],
+        [
+          2050,
+          440,
+          2150,
+          440
+        ],
+        [
+          2150,
+          440,
+          2150,
+          550
+        ],
+        [
+          2720,
+          300,
+          2720,
+          420
+        ],
+        [
+          2720,
+          420,
+          2820,
+          420
+        ],
+        [
+          2820,
+          420,
+          2820,
+          550
+        ],
+        [
+          3410,
+          300,
+          3410,
+          400
+        ],
+        [
+          3410,
+          400,
+          3510,
+          400
+        ],
+        [
+          3510,
+          400,
+          3510,
+          550
+        ],
+        [
+          4120,
+          300,
+          4120,
+          380
+        ],
+        [
+          4120,
+          380,
+          4220,
+          380
+        ],
+        [
+          4220,
+          380,
+          4220,
+          550
+        ],
+        [
+          4810,
+          300,
+          4810,
+          360
+        ],
+        [
+          4810,
+          360,
+          4910,
+          360
+        ],
+        [
+          4910,
+          360,
+          4910,
+          550
+        ],
+        [
+          500,
+          550,
+          5180,
+          550
+        ],
+        [
+          400,
+          740,
+          400,
+          960
+        ],
+        [
+          400,
+          960,
+          560,
+          960
+        ],
+        [
+          560,
+          960,
+          560,
+          1210
+        ],
+        [
+          950,
+          740,
+          950,
+          940
+        ],
+        [
+          950,
+          940,
+          1110,
+          940
+        ],
+        [
+          1110,
+          940,
+          1110,
+          1210
+        ],
+        [
+          1460,
+          740,
+          1460,
+          920
+        ],
+        [
+          1460,
+          920,
+          1620,
+          920
+        ],
+        [
+          1620,
+          920,
+          1620,
+          1210
+        ],
+        [
+          2050,
+          740,
+          2050,
+          900
+        ],
+        [
+          2050,
+          900,
+          2210,
+          900
+        ],
+        [
+          2210,
+          900,
+          2210,
+          1210
+        ],
+        [
+          2720,
+          760,
+          2720,
+          880
+        ],
+        [
+          2720,
+          880,
+          2860,
+          880
+        ],
+        [
+          2860,
+          880,
+          2860,
+          1210
+        ],
+        [
+          3410,
+          760,
+          3410,
+          860
+        ],
+        [
+          3410,
+          860,
+          3550,
+          860
+        ],
+        [
+          3550,
+          860,
+          3550,
+          1210
+        ],
+        [
+          4120,
+          760,
+          4120,
+          840
+        ],
+        [
+          4120,
+          840,
+          4260,
+          840
+        ],
+        [
+          4260,
+          840,
+          4260,
+          1210
+        ],
+        [
+          4810,
+          760,
+          4810,
+          820
+        ],
+        [
+          4810,
+          820,
+          4950,
+          820
+        ],
+        [
+          4950,
+          820,
+          4950,
+          1210
+        ],
+        [
+          560,
+          1210,
+          5180,
+          1210
+        ],
+        [
+          400,
+          1380,
+          400,
+          1580
+        ],
+        [
+          400,
+          1580,
+          580,
+          1580
+        ],
+        [
+          580,
+          1580,
+          580,
+          1710
+        ],
+        [
+          950,
+          1380,
+          950,
+          1560
+        ],
+        [
+          950,
+          1560,
+          1130,
+          1560
+        ],
+        [
+          1130,
+          1560,
+          1130,
+          1710
+        ],
+        [
+          1460,
+          1380,
+          1460,
+          1540
+        ],
+        [
+          1460,
+          1540,
+          1640,
+          1540
+        ],
+        [
+          1640,
+          1540,
+          1640,
+          1710
+        ],
+        [
+          2050,
+          1380,
+          2050,
+          1520
+        ],
+        [
+          2050,
+          1520,
+          2230,
+          1520
+        ],
+        [
+          2230,
+          1520,
+          2230,
+          1710
+        ],
+        [
+          2720,
+          1380,
+          2720,
+          1500
+        ],
+        [
+          2720,
+          1500,
+          2880,
+          1500
+        ],
+        [
+          2880,
+          1500,
+          2880,
+          1710
+        ],
+        [
+          3410,
+          1380,
+          3410,
+          1480
+        ],
+        [
+          3410,
+          1480,
+          3570,
+          1480
+        ],
+        [
+          3570,
+          1480,
+          3570,
+          1710
+        ],
+        [
+          4120,
+          1380,
+          4120,
+          1460
+        ],
+        [
+          4120,
+          1460,
+          4280,
+          1460
+        ],
+        [
+          4280,
+          1460,
+          4280,
+          1710
+        ],
+        [
+          4810,
+          1380,
+          4810,
+          1440
+        ],
+        [
+          4810,
+          1440,
+          4970,
+          1440
+        ],
+        [
+          4970,
+          1440,
+          4970,
+          1710
+        ],
+        [
+          580,
+          1710,
+          5180,
+          1710
+        ],
+        [
+          400,
+          1940,
+          400,
+          2200
+        ],
+        [
+          400,
+          2200,
+          620,
+          2200
+        ],
+        [
+          620,
+          2200,
+          620,
+          2630
+        ],
+        [
+          950,
+          1940,
+          950,
+          2180
+        ],
+        [
+          950,
+          2180,
+          1150,
+          2180
+        ],
+        [
+          1150,
+          2180,
+          1150,
+          2630
+        ],
+        [
+          1460,
+          1940,
+          1460,
+          2160
+        ],
+        [
+          1460,
+          2160,
+          1660,
+          2160
+        ],
+        [
+          1660,
+          2160,
+          1660,
+          2630
+        ],
+        [
+          2050,
+          1980,
+          2050,
+          2140
+        ],
+        [
+          2050,
+          2140,
+          2310,
+          2140
+        ],
+        [
+          2310,
+          2140,
+          2310,
+          2630
+        ],
+        [
+          2720,
+          1980,
+          2720,
+          2120
+        ],
+        [
+          2720,
+          2120,
+          2960,
+          2120
+        ],
+        [
+          2960,
+          2120,
+          2960,
+          2630
+        ],
+        [
+          3410,
+          2000,
+          3410,
+          2100
+        ],
+        [
+          3410,
+          2100,
+          3650,
+          2100
+        ],
+        [
+          3650,
+          2100,
+          3650,
+          2630
+        ],
+        [
+          4120,
+          2000,
+          4120,
+          2080
+        ],
+        [
+          4120,
+          2080,
+          4360,
+          2080
+        ],
+        [
+          4360,
+          2080,
+          4360,
+          2630
+        ],
+        [
+          4810,
+          1980,
+          4810,
+          2060
+        ],
+        [
+          4810,
+          2060,
+          5010,
+          2060
+        ],
+        [
+          5010,
+          2060,
+          5010,
+          2630
+        ],
+        [
+          620,
+          2630,
+          5180,
+          2630
+        ],
+        [
+          400,
+          2800,
+          400,
+          3000
+        ],
+        [
+          400,
+          3000,
+          660,
+          3000
+        ],
+        [
+          660,
+          3000,
+          660,
+          3050
+        ],
+        [
+          950,
+          2800,
+          950,
+          2980
+        ],
+        [
+          950,
+          2980,
+          1190,
+          2980
+        ],
+        [
+          1190,
+          2980,
+          1190,
+          3050
+        ],
+        [
+          1460,
+          2800,
+          1460,
+          2960
+        ],
+        [
+          1460,
+          2960,
+          1700,
+          2960
+        ],
+        [
+          1700,
+          2960,
+          1700,
+          3050
+        ],
+        [
+          2050,
+          2800,
+          2050,
+          2940
+        ],
+        [
+          2050,
+          2940,
+          2330,
+          2940
+        ],
+        [
+          2330,
+          2940,
+          2330,
+          3050
+        ],
+        [
+          2720,
+          2800,
+          2720,
+          2920
+        ],
+        [
+          2720,
+          2920,
+          2980,
+          2920
+        ],
+        [
+          2980,
+          2920,
+          2980,
+          3050
+        ],
+        [
+          3410,
+          2800,
+          3410,
+          2900
+        ],
+        [
+          3410,
+          2900,
+          3690,
+          2900
+        ],
+        [
+          3690,
+          2900,
+          3690,
+          3050
+        ],
+        [
+          4120,
+          2800,
+          4120,
+          2880
+        ],
+        [
+          4120,
+          2880,
+          4400,
+          2880
+        ],
+        [
+          4400,
+          2880,
+          4400,
+          3050
+        ],
+        [
+          4810,
+          2800,
+          4810,
+          2860
+        ],
+        [
+          4810,
+          2860,
+          5030,
+          2860
+        ],
+        [
+          5030,
+          2860,
+          5030,
+          3050
+        ],
+        [
+          660,
+          3050,
+          5180,
+          3050
+        ],
+        [
+          5180,
+          550,
+          5180,
+          3200
+        ]
+      ]
+    ]
+  ],
+  "junctions": [
+    [
+      "ckd0",
+      [
+        280,
+        1010
+      ]
+    ],
+    [
+      "ckd1",
+      [
+        830,
+        1030
+      ]
+    ],
+    [
+      "ckd2",
+      [
+        540,
+        1050
+      ]
+    ],
+    [
+      "ckd3",
+      [
+        1090,
+        1070
+      ]
+    ],
+    [
+      "cke0",
+      [
+        1340,
+        1090
+      ]
+    ],
+    [
+      "cke1",
+      [
+        1930,
+        1110
+      ]
+    ],
+    [
+      "cke2",
+      [
+        1600,
+        1130
+      ]
+    ],
+    [
+      "cke3",
+      [
+        2190,
+        1150
+      ]
+    ],
+    [
+      "d0",
+      [
+        1360,
+        2250
+      ]
+    ],
+    [
+      "d0",
+      [
+        2290,
+        2250
+      ]
+    ],
+    [
+      "d0",
+      [
+        2460,
+        2250
+      ]
+    ],
+    [
+      "d1",
+      [
+        1300,
+        2270
+      ]
+    ],
+    [
+      "d1",
+      [
+        1850,
+        2270
+      ]
+    ],
+    [
+      "d1",
+      [
+        1950,
+        2270
+      ]
+    ],
+    [
+      "d2",
+      [
+        2270,
+        2290
+      ]
+    ],
+    [
+      "d2",
+      [
+        2480,
+        2290
+      ]
+    ],
+    [
+      "d2",
+      [
+        4570,
+        2290
+      ]
+    ],
+    [
+      "d3",
+      [
+        850,
+        2310
+      ]
+    ],
+    [
+      "d3",
+      [
+        1260,
+        2310
+      ]
+    ],
+    [
+      "d3",
+      [
+        1830,
+        2310
+      ]
+    ],
+    [
+      "dn_ck",
+      [
+        2250,
+        2330
+      ]
+    ],
+    [
+      "dn_ck",
+      [
+        2520,
+        2330
+      ]
+    ],
+    [
+      "dp_ck",
+      [
+        2500,
+        2350
+      ]
+    ],
+    [
+      "dp_ck",
+      [
+        2900,
+        2350
+      ]
+    ],
+    [
+      "e0",
+      [
+        3630,
+        2370
+      ]
+    ],
+    [
+      "e0",
+      [
+        3860,
+        2370
+      ]
+    ],
+    [
+      "e1",
+      [
+        1770,
+        2430
+      ]
+    ],
+    [
+      "e1",
+      [
+        3170,
+        2430
+      ]
+    ],
+    [
+      "e1",
+      [
+        3310,
+        2430
+      ]
+    ],
+    [
+      "e2",
+      [
+        3880,
+        2490
+      ]
+    ],
+    [
+      "e2",
+      [
+        4020,
+        2490
+      ]
+    ],
+    [
+      "e3",
+      [
+        2400,
+        2510
+      ]
+    ],
+    [
+      "e3",
+      [
+        3150,
+        2510
+      ]
+    ],
+    [
+      "e3",
+      [
+        4320,
+        2510
+      ]
+    ],
+    [
+      "en_ck",
+      [
+        3590,
+        2530
+      ]
+    ],
+    [
+      "en_ck",
+      [
+        3920,
+        2530
+      ]
+    ],
+    [
+      "ep_ck",
+      [
+        3760,
+        2550
+      ]
+    ],
+    [
+      "ep_ck",
+      [
+        3900,
+        2550
+      ]
+    ],
+    [
+      "inj_en",
+      [
+        770,
+        2570
+      ]
+    ],
+    [
+      "inj_en",
+      [
+        1280,
+        2570
+      ]
+    ],
+    [
+      "inj_en",
+      [
+        4510,
+        2570
+      ]
+    ],
+    [
+      "rst",
+      [
+        600,
+        1170
+      ]
+    ],
+    [
+      "rst",
+      [
+        2580,
+        1170
+      ]
+    ],
+    [
+      "rst",
+      [
+        3270,
+        1170
+      ]
+    ],
+    [
+      "rst",
+      [
+        3980,
+        1170
+      ]
+    ],
+    [
+      "rst_lat",
+      [
+        2440,
+        2590
+      ]
+    ],
+    [
+      "rst_lat",
+      [
+        3090,
+        2590
+      ]
+    ],
+    [
+      "rst_lat",
+      [
+        3800,
+        2590
+      ]
+    ],
+    [
+      "rst_lat",
+      [
+        4490,
+        2590
+      ]
+    ],
+    [
+      "rst_n",
+      [
+        260,
+        1190
+      ]
+    ],
+    [
+      "rst_n",
+      [
+        2560,
+        1190
+      ]
+    ],
+    [
+      "rst_n",
+      [
+        3250,
+        1190
+      ]
+    ],
+    [
+      "rst_n",
+      [
+        3960,
+        1190
+      ]
+    ],
+    [
+      "rst_n_lat",
+      [
+        1790,
+        2610
+      ]
+    ],
+    [
+      "rst_n_lat",
+      [
+        2420,
+        2610
+      ]
+    ],
+    [
+      "rst_n_lat",
+      [
+        3070,
+        2610
+      ]
+    ],
+    [
+      "rst_n_lat",
+      [
+        3780,
+        2610
+      ]
+    ],
+    [
+      "vss",
+      [
+        1050,
+        550
+      ]
+    ],
+    [
+      "vss",
+      [
+        1110,
+        1210
+      ]
+    ],
+    [
+      "vss",
+      [
+        1130,
+        1710
+      ]
+    ],
+    [
+      "vss",
+      [
+        1150,
+        2630
+      ]
+    ],
+    [
+      "vss",
+      [
+        1190,
+        3050
+      ]
+    ],
+    [
+      "vss",
+      [
+        1560,
+        550
+      ]
+    ],
+    [
+      "vss",
+      [
+        1620,
+        1210
+      ]
+    ],
+    [
+      "vss",
+      [
+        1640,
+        1710
+      ]
+    ],
+    [
+      "vss",
+      [
+        1660,
+        2630
+      ]
+    ],
+    [
+      "vss",
+      [
+        1700,
+        3050
+      ]
+    ],
+    [
+      "vss",
+      [
+        2150,
+        550
+      ]
+    ],
+    [
+      "vss",
+      [
+        2210,
+        1210
+      ]
+    ],
+    [
+      "vss",
+      [
+        2230,
+        1710
+      ]
+    ],
+    [
+      "vss",
+      [
+        2310,
+        2630
+      ]
+    ],
+    [
+      "vss",
+      [
+        2330,
+        3050
+      ]
+    ],
+    [
+      "vss",
+      [
+        2820,
+        550
+      ]
+    ],
+    [
+      "vss",
+      [
+        2860,
+        1210
+      ]
+    ],
+    [
+      "vss",
+      [
+        2880,
+        1710
+      ]
+    ],
+    [
+      "vss",
+      [
+        2960,
+        2630
+      ]
+    ],
+    [
+      "vss",
+      [
+        2980,
+        3050
+      ]
+    ],
+    [
+      "vss",
+      [
+        3510,
+        550
+      ]
+    ],
+    [
+      "vss",
+      [
+        3550,
+        1210
+      ]
+    ],
+    [
+      "vss",
+      [
+        3570,
+        1710
+      ]
+    ],
+    [
+      "vss",
+      [
+        3650,
+        2630
+      ]
+    ],
+    [
+      "vss",
+      [
+        3690,
+        3050
+      ]
+    ],
+    [
+      "vss",
+      [
+        4220,
+        550
+      ]
+    ],
+    [
+      "vss",
+      [
+        4260,
+        1210
+      ]
+    ],
+    [
+      "vss",
+      [
+        4280,
+        1710
+      ]
+    ],
+    [
+      "vss",
+      [
+        4360,
+        2630
+      ]
+    ],
+    [
+      "vss",
+      [
+        4400,
+        3050
+      ]
+    ],
+    [
+      "vss",
+      [
+        4910,
+        550
+      ]
+    ],
+    [
+      "vss",
+      [
+        4950,
+        1210
+      ]
+    ],
+    [
+      "vss",
+      [
+        4970,
+        1710
+      ]
+    ],
+    [
+      "vss",
+      [
+        5010,
+        2630
+      ]
+    ],
+    [
+      "vss",
+      [
+        5030,
+        3050
+      ]
+    ],
+    [
+      "vss",
+      [
+        5180,
+        1210
+      ]
+    ],
+    [
+      "vss",
+      [
+        5180,
+        1710
+      ]
+    ],
+    [
+      "vss",
+      [
+        5180,
+        2630
+      ]
+    ],
+    [
+      "vss",
+      [
+        5180,
+        3050
+      ]
+    ],
+    [
+      "vss",
+      [
+        5180,
+        3200
+      ]
+    ]
+  ],
+  "stubs": [
+    [
+      "dn",
+      [
+        2680,
+        680
+      ],
+      [
+        2660,
+        680
+      ]
+    ],
+    [
+      "dp",
+      [
+        3370,
+        680
+      ],
+      [
+        3350,
+        680
+      ]
+    ],
+    [
+      "en",
+      [
+        4080,
+        680
+      ],
+      [
+        4060,
+        680
+      ]
+    ],
+    [
+      "ep",
+      [
+        4770,
+        680
+      ],
+      [
+        4750,
+        680
+      ]
+    ]
+  ],
+  "rails": [
+    {
+      "net": "vdd",
+      "role": "power",
+      "y": 100,
+      "x_span": [
+        140,
+        5220
+      ],
+      "marker_x": 180,
+      "taps": [
+        [
+          "__bus__",
+          "__bus__"
+        ]
+      ]
+    },
+    {
+      "net": "vss",
+      "role": "ground",
+      "y": 3200,
+      "x_span": [
+        140,
+        5220
+      ],
+      "marker_x": 180,
+      "taps": [
+        [
+          "__riser__",
+          "__riser__"
+        ]
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "owner": "Xbd0",
+      "text": "Xbd0",
+      "role": "device",
+      "x": 445,
+      "y": 256,
+      "anchor": "start",
+      "bbox": [
+        445,
+        244,
+        473,
+        261
+      ]
+    },
+    {
+      "owner": "Xbd1",
+      "text": "Xbd1",
+      "role": "device",
+      "x": 995,
+      "y": 256,
+      "anchor": "start",
+      "bbox": [
+        995,
+        244,
+        1020,
+        261
+      ]
+    },
+    {
+      "owner": "Xbd2",
+      "text": "Xbd2",
+      "role": "device",
+      "x": 1505,
+      "y": 256,
+      "anchor": "start",
+      "bbox": [
+        1505,
+        244,
+        1533,
+        261
+      ]
+    },
+    {
+      "owner": "Xbd3",
+      "text": "Xbd3",
+      "role": "device",
+      "x": 2095,
+      "y": 256,
+      "anchor": "start",
+      "bbox": [
+        2095,
+        244,
+        2123,
+        261
+      ]
+    },
+    {
+      "owner": "Xbe0",
+      "text": "Xbe0",
+      "role": "device",
+      "x": 2765,
+      "y": 256,
+      "anchor": "start",
+      "bbox": [
+        2765,
+        244,
+        2793,
+        261
+      ]
+    },
+    {
+      "owner": "Xbe1",
+      "text": "Xbe1",
+      "role": "device",
+      "x": 3455,
+      "y": 256,
+      "anchor": "start",
+      "bbox": [
+        3455,
+        244,
+        3480,
+        261
+      ]
+    },
+    {
+      "owner": "Xbe2",
+      "text": "Xbe2",
+      "role": "device",
+      "x": 4165,
+      "y": 256,
+      "anchor": "start",
+      "bbox": [
+        4165,
+        244,
+        4193,
+        261
+      ]
+    },
+    {
+      "owner": "Xbe3",
+      "text": "Xbe3",
+      "role": "device",
+      "x": 4855,
+      "y": 256,
+      "anchor": "start",
+      "bbox": [
+        4855,
+        244,
+        4883,
+        261
+      ]
+    },
+    {
+      "owner": "Xccd0",
+      "text": "Xccd0",
+      "role": "device",
+      "x": 445,
+      "y": 696,
+      "anchor": "start",
+      "bbox": [
+        445,
+        684,
+        478,
+        701
+      ]
+    },
+    {
+      "owner": "Xccd1",
+      "text": "Xccd1",
+      "role": "device",
+      "x": 995,
+      "y": 696,
+      "anchor": "start",
+      "bbox": [
+        995,
+        684,
+        1026,
+        701
+      ]
+    },
+    {
+      "owner": "Xcce0",
+      "text": "Xcce0",
+      "role": "device",
+      "x": 1505,
+      "y": 696,
+      "anchor": "start",
+      "bbox": [
+        1505,
+        684,
+        1538,
+        701
+      ]
+    },
+    {
+      "owner": "Xcce1",
+      "text": "Xcce1",
+      "role": "device",
+      "x": 2095,
+      "y": 696,
+      "anchor": "start",
+      "bbox": [
+        2095,
+        684,
+        2126,
+        701
+      ]
+    },
+    {
+      "owner": "Xg_dnb",
+      "text": "Xg_dnb",
+      "role": "device",
+      "x": 2765,
+      "y": 714,
+      "anchor": "start",
+      "bbox": [
+        2765,
+        702,
+        2800,
+        719
+      ]
+    },
+    {
+      "owner": "Xg_dpb",
+      "text": "Xg_dpb",
+      "role": "device",
+      "x": 3455,
+      "y": 714,
+      "anchor": "start",
+      "bbox": [
+        3455,
+        702,
+        3490,
+        719
+      ]
+    },
+    {
+      "owner": "Xg_enb",
+      "text": "Xg_enb",
+      "role": "device",
+      "x": 4165,
+      "y": 714,
+      "anchor": "start",
+      "bbox": [
+        4165,
+        702,
+        4200,
+        719
+      ]
+    },
+    {
+      "owner": "Xg_epb",
+      "text": "Xg_epb",
+      "role": "device",
+      "x": 4855,
+      "y": 714,
+      "anchor": "start",
+      "bbox": [
+        4855,
+        702,
+        4890,
+        719
+      ]
+    },
+    {
+      "owner": "Xrst",
+      "text": "Xrst",
+      "role": "device",
+      "x": 445,
+      "y": 1336,
+      "anchor": "start",
+      "bbox": [
+        445,
+        1324,
+        468,
+        1341
+      ]
+    },
+    {
+      "owner": "Xdum_e1",
+      "text": "Xdum_e1",
+      "role": "device",
+      "x": 995,
+      "y": 1354,
+      "anchor": "start",
+      "bbox": [
+        995,
+        1342,
+        1042,
+        1359
+      ]
+    },
+    {
+      "owner": "Xdum_e3",
+      "text": "Xdum_e3",
+      "role": "device",
+      "x": 1505,
+      "y": 1354,
+      "anchor": "start",
+      "bbox": [
+        1505,
+        1342,
+        1554,
+        1359
+      ]
+    },
+    {
+      "owner": "Xg_dn",
+      "text": "Xg_dn",
+      "role": "device",
+      "x": 2095,
+      "y": 1336,
+      "anchor": "start",
+      "bbox": [
+        2095,
+        1324,
+        2125,
+        1341
+      ]
+    },
+    {
+      "owner": "Xg_dp",
+      "text": "Xg_dp",
+      "role": "device",
+      "x": 2765,
+      "y": 1336,
+      "anchor": "start",
+      "bbox": [
+        2765,
+        1324,
+        2795,
+        1341
+      ]
+    },
+    {
+      "owner": "Xg_en",
+      "text": "Xg_en",
+      "role": "device",
+      "x": 3455,
+      "y": 1336,
+      "anchor": "start",
+      "bbox": [
+        3455,
+        1324,
+        3485,
+        1341
+      ]
+    },
+    {
+      "owner": "Xg_ep",
+      "text": "Xg_ep",
+      "role": "device",
+      "x": 4165,
+      "y": 1336,
+      "anchor": "start",
+      "bbox": [
+        4165,
+        1324,
+        4195,
+        1341
+      ]
+    },
+    {
+      "owner": "Xinj_e0n",
+      "text": "Xinj_e0n",
+      "role": "device",
+      "x": 4810,
+      "y": 1314,
+      "anchor": "middle",
+      "bbox": [
+        4788,
+        1302,
+        4833,
+        1319
+      ]
+    },
+    {
+      "owner": "Xinj_e0p",
+      "text": "Xinj_e0p",
+      "role": "device",
+      "x": 400,
+      "y": 1874,
+      "anchor": "middle",
+      "bbox": [
+        378,
+        1862,
+        423,
+        1879
+      ]
+    },
+    {
+      "owner": "Xinj_e1n",
+      "text": "Xinj_e1n",
+      "role": "device",
+      "x": 950,
+      "y": 1874,
+      "anchor": "middle",
+      "bbox": [
+        929,
+        1862,
+        972,
+        1879
+      ]
+    },
+    {
+      "owner": "Xinj_e1p",
+      "text": "Xinj_e1p",
+      "role": "device",
+      "x": 1460,
+      "y": 1874,
+      "anchor": "middle",
+      "bbox": [
+        1439,
+        1862,
+        1482,
+        1879
+      ]
+    },
+    {
+      "owner": "Xld0",
+      "text": "Xld0",
+      "role": "device",
+      "x": 2050,
+      "y": 1816,
+      "anchor": "middle",
+      "bbox": [
+        2038,
+        1804,
+        2063,
+        1821
+      ]
+    },
+    {
+      "owner": "Xld1",
+      "text": "Xld1",
+      "role": "device",
+      "x": 2720,
+      "y": 1816,
+      "anchor": "middle",
+      "bbox": [
+        2709,
+        1804,
+        2732,
+        1821
+      ]
+    },
+    {
+      "owner": "Xle0",
+      "text": "Xle0",
+      "role": "device",
+      "x": 3410,
+      "y": 1796,
+      "anchor": "middle",
+      "bbox": [
+        3398,
+        1784,
+        3423,
+        1801
+      ]
+    },
+    {
+      "owner": "Xle1",
+      "text": "Xle1",
+      "role": "device",
+      "x": 4120,
+      "y": 1796,
+      "anchor": "middle",
+      "bbox": [
+        4109,
+        1784,
+        4132,
+        1801
+      ]
+    },
+    {
+      "owner": "Xlock",
+      "text": "Xlock",
+      "role": "device",
+      "x": 4855,
+      "y": 1914,
+      "anchor": "start",
+      "bbox": [
+        4855,
+        1902,
+        4886,
+        1919
+      ]
+    },
+    {
+      "owner": "Xrst_d1",
+      "text": "Xrst_d1",
+      "role": "device",
+      "x": 445,
+      "y": 2756,
+      "anchor": "start",
+      "bbox": [
+        445,
+        2744,
+        482,
+        2761
+      ]
+    },
+    {
+      "owner": "Xxd_d1",
+      "text": "Xxd_d1",
+      "role": "device",
+      "x": 995,
+      "y": 2774,
+      "anchor": "start",
+      "bbox": [
+        995,
+        2762,
+        1030,
+        2779
+      ]
+    },
+    {
+      "owner": "Xxd_d3",
+      "text": "Xxd_d3",
+      "role": "device",
+      "x": 1505,
+      "y": 2774,
+      "anchor": "start",
+      "bbox": [
+        1505,
+        2762,
+        1542,
+        2779
+      ]
+    },
+    {
+      "owner": "Xxd_e1",
+      "text": "Xxd_e1",
+      "role": "device",
+      "x": 2095,
+      "y": 2774,
+      "anchor": "start",
+      "bbox": [
+        2095,
+        2762,
+        2130,
+        2779
+      ]
+    },
+    {
+      "owner": "Xxd_e3",
+      "text": "Xxd_e3",
+      "role": "device",
+      "x": 2765,
+      "y": 2774,
+      "anchor": "start",
+      "bbox": [
+        2765,
+        2762,
+        2802,
+        2779
+      ]
+    },
+    {
+      "owner": "Xcc_dck",
+      "text": "Xcc_dck",
+      "role": "device",
+      "x": 3455,
+      "y": 2756,
+      "anchor": "start",
+      "bbox": [
+        3455,
+        2744,
+        3498,
+        2761
+      ]
+    },
+    {
+      "owner": "Xcc_eck",
+      "text": "Xcc_eck",
+      "role": "device",
+      "x": 4165,
+      "y": 2756,
+      "anchor": "start",
+      "bbox": [
+        4165,
+        2744,
+        4208,
+        2761
+      ]
+    },
+    {
+      "owner": "Xrst_d2",
+      "text": "Xrst_d2",
+      "role": "device",
+      "x": 4855,
+      "y": 2756,
+      "anchor": "start",
+      "bbox": [
+        4855,
+        2744,
+        4894,
+        2761
+      ]
+    },
+    {
+      "owner": "port:ckd0",
+      "text": "ckd0",
+      "role": "port",
+      "x": 93,
+      "y": 1014,
+      "anchor": "end",
+      "bbox": [
+        63,
+        1002,
+        93,
+        1019
+      ]
+    },
+    {
+      "owner": "port:ckd1",
+      "text": "ckd1",
+      "role": "port",
+      "x": 93,
+      "y": 1034,
+      "anchor": "end",
+      "bbox": [
+        65,
+        1022,
+        93,
+        1039
+      ]
+    },
+    {
+      "owner": "port:ckd2",
+      "text": "ckd2",
+      "role": "port",
+      "x": 93,
+      "y": 1054,
+      "anchor": "end",
+      "bbox": [
+        63,
+        1042,
+        93,
+        1059
+      ]
+    },
+    {
+      "owner": "port:ckd3",
+      "text": "ckd3",
+      "role": "port",
+      "x": 93,
+      "y": 1074,
+      "anchor": "end",
+      "bbox": [
+        63,
+        1062,
+        93,
+        1079
+      ]
+    },
+    {
+      "owner": "port:cke0",
+      "text": "cke0",
+      "role": "port",
+      "x": 93,
+      "y": 1094,
+      "anchor": "end",
+      "bbox": [
+        63,
+        1082,
+        93,
+        1099
+      ]
+    },
+    {
+      "owner": "port:cke1",
+      "text": "cke1",
+      "role": "port",
+      "x": 93,
+      "y": 1114,
+      "anchor": "end",
+      "bbox": [
+        65,
+        1102,
+        93,
+        1119
+      ]
+    },
+    {
+      "owner": "port:cke2",
+      "text": "cke2",
+      "role": "port",
+      "x": 93,
+      "y": 1134,
+      "anchor": "end",
+      "bbox": [
+        63,
+        1122,
+        93,
+        1139
+      ]
+    },
+    {
+      "owner": "port:cke3",
+      "text": "cke3",
+      "role": "port",
+      "x": 93,
+      "y": 1154,
+      "anchor": "end",
+      "bbox": [
+        63,
+        1142,
+        93,
+        1159
+      ]
+    },
+    {
+      "owner": "port:rst_n",
+      "text": "rst_n",
+      "role": "port",
+      "x": 93,
+      "y": 1194,
+      "anchor": "end",
+      "bbox": [
+        69,
+        1182,
+        93,
+        1199
+      ]
+    },
+    {
+      "owner": "stub:0",
+      "text": "dn",
+      "role": "net",
+      "x": 2652,
+      "y": 684,
+      "anchor": "end",
+      "bbox": [
+        2636,
+        672,
+        2652,
+        689
+      ]
+    },
+    {
+      "owner": "stub:1",
+      "text": "dp",
+      "role": "net",
+      "x": 3342,
+      "y": 684,
+      "anchor": "end",
+      "bbox": [
+        3326,
+        672,
+        3342,
+        689
+      ]
+    },
+    {
+      "owner": "stub:2",
+      "text": "en",
+      "role": "net",
+      "x": 4052,
+      "y": 684,
+      "anchor": "end",
+      "bbox": [
+        4036,
+        672,
+        4052,
+        689
+      ]
+    },
+    {
+      "owner": "stub:3",
+      "text": "ep",
+      "role": "net",
+      "x": 4742,
+      "y": 684,
+      "anchor": "end",
+      "bbox": [
+        4726,
+        672,
+        4742,
+        689
+      ]
+    },
+    {
+      "owner": "route:0",
+      "text": "ckd0",
+      "role": "net",
+      "x": 320,
+      "y": 996,
+      "anchor": "middle",
+      "bbox": [
+        305,
+        984,
+        335,
+        1001
+      ]
+    },
+    {
+      "owner": "route:1",
+      "text": "ckd1",
+      "role": "net",
+      "x": 585,
+      "y": 1016,
+      "anchor": "middle",
+      "bbox": [
+        571,
+        1004,
+        599,
+        1021
+      ]
+    },
+    {
+      "owner": "route:2",
+      "text": "ckd2",
+      "role": "net",
+      "x": 835,
+      "y": 1064,
+      "anchor": "end",
+      "bbox": [
+        805,
+        1052,
+        835,
+        1069
+      ]
+    },
+    {
+      "owner": "route:3",
+      "text": "ckd3",
+      "role": "net",
+      "x": 1135,
+      "y": 1038,
+      "anchor": "middle",
+      "bbox": [
+        1120,
+        1026,
+        1150,
+        1043
+      ]
+    },
+    {
+      "owner": "route:4",
+      "text": "cke0",
+      "role": "net",
+      "x": 1470,
+      "y": 1040,
+      "anchor": "middle",
+      "bbox": [
+        1455,
+        1028,
+        1485,
+        1045
+      ]
+    },
+    {
+      "owner": "route:5",
+      "text": "cke1",
+      "role": "net",
+      "x": 1815,
+      "y": 1060,
+      "anchor": "middle",
+      "bbox": [
+        1801,
+        1048,
+        1829,
+        1065
+      ]
+    },
+    {
+      "owner": "route:6",
+      "text": "cke2",
+      "role": "net",
+      "x": 2170,
+      "y": 1124,
+      "anchor": "middle",
+      "bbox": [
+        2155,
+        1112,
+        2185,
+        1129
+      ]
+    },
+    {
+      "owner": "route:7",
+      "text": "cke3",
+      "role": "net",
+      "x": 2515,
+      "y": 1144,
+      "anchor": "middle",
+      "bbox": [
+        2500,
+        1132,
+        2530,
+        1149
+      ]
+    },
+    {
+      "owner": "route:8",
+      "text": "d0",
+      "role": "net",
+      "x": 2405,
+      "y": 2236,
+      "anchor": "middle",
+      "bbox": [
+        2398,
+        2224,
+        2413,
+        2241
+      ]
+    },
+    {
+      "owner": "route:9",
+      "text": "d1",
+      "role": "net",
+      "x": 1821,
+      "y": 2242,
+      "anchor": "middle",
+      "bbox": [
+        1815,
+        2230,
+        1827,
+        2247
+      ]
+    },
+    {
+      "owner": "route:10",
+      "text": "d2",
+      "role": "net",
+      "x": 2465,
+      "y": 2284,
+      "anchor": "middle",
+      "bbox": [
+        2458,
+        2272,
+        2473,
+        2289
+      ]
+    },
+    {
+      "owner": "route:11",
+      "text": "d3",
+      "role": "net",
+      "x": 1855,
+      "y": 2334,
+      "anchor": "middle",
+      "bbox": [
+        1848,
+        2322,
+        1863,
+        2339
+      ]
+    },
+    {
+      "owner": "route:12",
+      "text": "dn_ck",
+      "role": "net",
+      "x": 2770,
+      "y": 2324,
+      "anchor": "middle",
+      "bbox": [
+        2756,
+        2312,
+        2784,
+        2329
+      ]
+    },
+    {
+      "owner": "route:13",
+      "text": "dn_ckb",
+      "role": "net",
+      "x": 2260,
+      "y": 1616,
+      "anchor": "start",
+      "bbox": [
+        2260,
+        1604,
+        2294,
+        1621
+      ]
+    },
+    {
+      "owner": "route:14",
+      "text": "dp_ck",
+      "role": "net",
+      "x": 2470,
+      "y": 2374,
+      "anchor": "middle",
+      "bbox": [
+        2456,
+        2362,
+        2484,
+        2379
+      ]
+    },
+    {
+      "owner": "route:15",
+      "text": "dp_ckb",
+      "role": "net",
+      "x": 2925,
+      "y": 1636,
+      "anchor": "middle",
+      "bbox": [
+        2908,
+        1624,
+        2942,
+        1641
+      ]
+    },
+    {
+      "owner": "route:16",
+      "text": "e0",
+      "role": "net",
+      "x": 3575,
+      "y": 2356,
+      "anchor": "middle",
+      "bbox": [
+        3568,
+        2344,
+        3583,
+        2361
+      ]
+    },
+    {
+      "owner": "route:17",
+      "text": "e0_intn",
+      "role": "net",
+      "x": 4060,
+      "y": 2414,
+      "anchor": "middle",
+      "bbox": [
+        4043,
+        2402,
+        4078,
+        2419
+      ]
+    },
+    {
+      "owner": "route:18",
+      "text": "e0_intp",
+      "role": "net",
+      "x": 1875,
+      "y": 2396,
+      "anchor": "middle",
+      "bbox": [
+        1858,
+        2384,
+        1893,
+        2401
+      ]
+    },
+    {
+      "owner": "route:19",
+      "text": "e1",
+      "role": "net",
+      "x": 2575,
+      "y": 2398,
+      "anchor": "middle",
+      "bbox": [
+        2569,
+        2386,
+        2581,
+        2403
+      ]
+    },
+    {
+      "owner": "route:20",
+      "text": "e1_intn",
+      "role": "net",
+      "x": 2505,
+      "y": 2488,
+      "anchor": "middle",
+      "bbox": [
+        2489,
+        2476,
+        2521,
+        2493
+      ]
+    },
+    {
+      "owner": "route:21",
+      "text": "e1_intp",
+      "role": "net",
+      "x": 2750,
+      "y": 2494,
+      "anchor": "middle",
+      "bbox": [
+        2734,
+        2482,
+        2766,
+        2499
+      ]
+    },
+    {
+      "owner": "route:22",
+      "text": "e2",
+      "role": "net",
+      "x": 4070,
+      "y": 2476,
+      "anchor": "middle",
+      "bbox": [
+        4063,
+        2464,
+        4078,
+        2481
+      ]
+    },
+    {
+      "owner": "route:23",
+      "text": "e3",
+      "role": "net",
+      "x": 3015,
+      "y": 2496,
+      "anchor": "middle",
+      "bbox": [
+        3008,
+        2484,
+        3023,
+        2501
+      ]
+    },
+    {
+      "owner": "route:24",
+      "text": "en_ck",
+      "role": "net",
+      "x": 3770,
+      "y": 2524,
+      "anchor": "end",
+      "bbox": [
+        3742,
+        2512,
+        3770,
+        2529
+      ]
+    },
+    {
+      "owner": "route:25",
+      "text": "en_ckb",
+      "role": "net",
+      "x": 3615,
+      "y": 1656,
+      "anchor": "middle",
+      "bbox": [
+        3598,
+        1644,
+        3632,
+        1661
+      ]
+    },
+    {
+      "owner": "route:26",
+      "text": "ep_ck",
+      "role": "net",
+      "x": 3750,
+      "y": 2544,
+      "anchor": "end",
+      "bbox": [
+        3722,
+        2532,
+        3750,
+        2549
+      ]
+    },
+    {
+      "owner": "route:27",
+      "text": "ep_ckb",
+      "role": "net",
+      "x": 4325,
+      "y": 1676,
+      "anchor": "middle",
+      "bbox": [
+        4308,
+        1664,
+        4342,
+        1681
+      ]
+    },
+    {
+      "owner": "route:28",
+      "text": "inj_en",
+      "role": "net",
+      "x": 2386,
+      "y": 2560,
+      "anchor": "end",
+      "bbox": [
+        2356,
+        2548,
+        2386,
+        2565
+      ]
+    },
+    {
+      "owner": "route:29",
+      "text": "rst",
+      "role": "net",
+      "x": 2435,
+      "y": 1164,
+      "anchor": "middle",
+      "bbox": [
+        2426,
+        1152,
+        2444,
+        1169
+      ]
+    },
+    {
+      "owner": "route:30",
+      "text": "rst_lat",
+      "role": "net",
+      "x": 3430,
+      "y": 2584,
+      "anchor": "middle",
+      "bbox": [
+        3415,
+        2572,
+        3446,
+        2589
+      ]
+    },
+    {
+      "owner": "route:31",
+      "text": "rst_n",
+      "role": "net",
+      "x": 2375,
+      "y": 1228,
+      "anchor": "middle",
+      "bbox": [
+        2363,
+        1216,
+        2387,
+        1233
+      ]
+    },
+    {
+      "owner": "route:32",
+      "text": "rst_n_lat",
+      "role": "net",
+      "x": 2575,
+      "y": 2648,
+      "anchor": "middle",
+      "bbox": [
+        2557,
+        2636,
+        2594,
+        2653
+      ]
+    },
+    {
+      "owner": "rail:0",
+      "text": "vdd",
+      "role": "power",
+      "x": 5228,
+      "y": 104,
+      "anchor": "start",
+      "bbox": [
+        5228,
+        92,
+        5248,
+        109
+      ]
+    },
+    {
+      "owner": "marker:0",
+      "text": "vdd",
+      "role": "power",
+      "x": 410,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        410,
+        222,
+        430,
+        239
+      ]
+    },
+    {
+      "owner": "marker:1",
+      "text": "vdd",
+      "role": "power",
+      "x": 960,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        960,
+        222,
+        980,
+        239
+      ]
+    },
+    {
+      "owner": "marker:2",
+      "text": "vdd",
+      "role": "power",
+      "x": 1470,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        1470,
+        222,
+        1490,
+        239
+      ]
+    },
+    {
+      "owner": "marker:3",
+      "text": "vdd",
+      "role": "power",
+      "x": 2060,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        2060,
+        222,
+        2080,
+        239
+      ]
+    },
+    {
+      "owner": "marker:4",
+      "text": "vdd",
+      "role": "power",
+      "x": 2730,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        2730,
+        222,
+        2750,
+        239
+      ]
+    },
+    {
+      "owner": "marker:5",
+      "text": "vdd",
+      "role": "power",
+      "x": 3420,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        3420,
+        222,
+        3440,
+        239
+      ]
+    },
+    {
+      "owner": "marker:6",
+      "text": "vdd",
+      "role": "power",
+      "x": 4130,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        4130,
+        222,
+        4150,
+        239
+      ]
+    },
+    {
+      "owner": "marker:7",
+      "text": "vdd",
+      "role": "power",
+      "x": 4820,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        4820,
+        222,
+        4840,
+        239
+      ]
+    },
+    {
+      "owner": "marker:8",
+      "text": "vdd",
+      "role": "power",
+      "x": 410,
+      "y": 674,
+      "anchor": "start",
+      "bbox": [
+        410,
+        662,
+        430,
+        679
+      ]
+    },
+    {
+      "owner": "marker:9",
+      "text": "vdd",
+      "role": "power",
+      "x": 960,
+      "y": 674,
+      "anchor": "start",
+      "bbox": [
+        960,
+        662,
+        980,
+        679
+      ]
+    },
+    {
+      "owner": "marker:10",
+      "text": "vdd",
+      "role": "power",
+      "x": 1470,
+      "y": 674,
+      "anchor": "start",
+      "bbox": [
+        1470,
+        662,
+        1490,
+        679
+      ]
+    },
+    {
+      "owner": "marker:11",
+      "text": "vdd",
+      "role": "power",
+      "x": 2060,
+      "y": 674,
+      "anchor": "start",
+      "bbox": [
+        2060,
+        662,
+        2080,
+        679
+      ]
+    },
+    {
+      "owner": "marker:12",
+      "text": "vdd",
+      "role": "power",
+      "x": 2730,
+      "y": 654,
+      "anchor": "start",
+      "bbox": [
+        2730,
+        642,
+        2750,
+        659
+      ]
+    },
+    {
+      "owner": "marker:13",
+      "text": "vdd",
+      "role": "power",
+      "x": 3420,
+      "y": 654,
+      "anchor": "start",
+      "bbox": [
+        3420,
+        642,
+        3440,
+        659
+      ]
+    },
+    {
+      "owner": "marker:14",
+      "text": "vdd",
+      "role": "power",
+      "x": 4130,
+      "y": 654,
+      "anchor": "start",
+      "bbox": [
+        4130,
+        642,
+        4150,
+        659
+      ]
+    },
+    {
+      "owner": "marker:15",
+      "text": "vdd",
+      "role": "power",
+      "x": 4820,
+      "y": 654,
+      "anchor": "start",
+      "bbox": [
+        4820,
+        642,
+        4840,
+        659
+      ]
+    },
+    {
+      "owner": "marker:16",
+      "text": "vdd",
+      "role": "power",
+      "x": 410,
+      "y": 1314,
+      "anchor": "start",
+      "bbox": [
+        410,
+        1302,
+        430,
+        1319
+      ]
+    },
+    {
+      "owner": "marker:17",
+      "text": "vdd",
+      "role": "power",
+      "x": 960,
+      "y": 1314,
+      "anchor": "start",
+      "bbox": [
+        960,
+        1302,
+        980,
+        1319
+      ]
+    },
+    {
+      "owner": "marker:18",
+      "text": "vdd",
+      "role": "power",
+      "x": 1470,
+      "y": 1314,
+      "anchor": "start",
+      "bbox": [
+        1470,
+        1302,
+        1490,
+        1319
+      ]
+    },
+    {
+      "owner": "marker:19",
+      "text": "vdd",
+      "role": "power",
+      "x": 2060,
+      "y": 1314,
+      "anchor": "start",
+      "bbox": [
+        2060,
+        1302,
+        2080,
+        1319
+      ]
+    },
+    {
+      "owner": "marker:20",
+      "text": "vdd",
+      "role": "power",
+      "x": 2730,
+      "y": 1314,
+      "anchor": "start",
+      "bbox": [
+        2730,
+        1302,
+        2750,
+        1319
+      ]
+    },
+    {
+      "owner": "marker:21",
+      "text": "vdd",
+      "role": "power",
+      "x": 3420,
+      "y": 1314,
+      "anchor": "start",
+      "bbox": [
+        3420,
+        1302,
+        3440,
+        1319
+      ]
+    },
+    {
+      "owner": "marker:22",
+      "text": "vdd",
+      "role": "power",
+      "x": 4130,
+      "y": 1314,
+      "anchor": "start",
+      "bbox": [
+        4130,
+        1302,
+        4150,
+        1319
+      ]
+    },
+    {
+      "owner": "marker:23",
+      "text": "vdd",
+      "role": "power",
+      "x": 2030,
+      "y": 1834,
+      "anchor": "end",
+      "bbox": [
+        2010,
+        1822,
+        2030,
+        1839
+      ]
+    },
+    {
+      "owner": "marker:24",
+      "text": "vdd",
+      "role": "power",
+      "x": 2700,
+      "y": 1834,
+      "anchor": "end",
+      "bbox": [
+        2680,
+        1822,
+        2700,
+        1839
+      ]
+    },
+    {
+      "owner": "marker:25",
+      "text": "vdd",
+      "role": "power",
+      "x": 3390,
+      "y": 1814,
+      "anchor": "end",
+      "bbox": [
+        3370,
+        1802,
+        3390,
+        1819
+      ]
+    },
+    {
+      "owner": "marker:26",
+      "text": "vdd",
+      "role": "power",
+      "x": 4100,
+      "y": 1814,
+      "anchor": "end",
+      "bbox": [
+        4080,
+        1802,
+        4100,
+        1819
+      ]
+    },
+    {
+      "owner": "marker:27",
+      "text": "vdd",
+      "role": "power",
+      "x": 4820,
+      "y": 1834,
+      "anchor": "start",
+      "bbox": [
+        4820,
+        1822,
+        4840,
+        1839
+      ]
+    },
+    {
+      "owner": "marker:28",
+      "text": "vdd",
+      "role": "power",
+      "x": 410,
+      "y": 2734,
+      "anchor": "start",
+      "bbox": [
+        410,
+        2722,
+        430,
+        2739
+      ]
+    },
+    {
+      "owner": "marker:29",
+      "text": "vdd",
+      "role": "power",
+      "x": 960,
+      "y": 2734,
+      "anchor": "start",
+      "bbox": [
+        960,
+        2722,
+        980,
+        2739
+      ]
+    },
+    {
+      "owner": "marker:30",
+      "text": "vdd",
+      "role": "power",
+      "x": 1470,
+      "y": 2734,
+      "anchor": "start",
+      "bbox": [
+        1470,
+        2722,
+        1490,
+        2739
+      ]
+    },
+    {
+      "owner": "marker:31",
+      "text": "vdd",
+      "role": "power",
+      "x": 2060,
+      "y": 2734,
+      "anchor": "start",
+      "bbox": [
+        2060,
+        2722,
+        2080,
+        2739
+      ]
+    },
+    {
+      "owner": "marker:32",
+      "text": "vdd",
+      "role": "power",
+      "x": 2730,
+      "y": 2734,
+      "anchor": "start",
+      "bbox": [
+        2730,
+        2722,
+        2750,
+        2739
+      ]
+    },
+    {
+      "owner": "marker:33",
+      "text": "vdd",
+      "role": "power",
+      "x": 3420,
+      "y": 2734,
+      "anchor": "start",
+      "bbox": [
+        3420,
+        2722,
+        3440,
+        2739
+      ]
+    },
+    {
+      "owner": "marker:34",
+      "text": "vdd",
+      "role": "power",
+      "x": 4130,
+      "y": 2734,
+      "anchor": "start",
+      "bbox": [
+        4130,
+        2722,
+        4150,
+        2739
+      ]
+    },
+    {
+      "owner": "marker:35",
+      "text": "vdd",
+      "role": "power",
+      "x": 4820,
+      "y": 2734,
+      "anchor": "start",
+      "bbox": [
+        4820,
+        2722,
+        4840,
+        2739
+      ]
+    }
+  ],
+  "implicit_ties": [],
+  "viewbox": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "markers": [
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        400,
+        240
+      ],
+      "tip": [
+        400,
+        230
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        950,
+        240
+      ],
+      "tip": [
+        950,
+        230
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        1460,
+        240
+      ],
+      "tip": [
+        1460,
+        230
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        2050,
+        240
+      ],
+      "tip": [
+        2050,
+        230
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        2720,
+        240
+      ],
+      "tip": [
+        2720,
+        230
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        3410,
+        240
+      ],
+      "tip": [
+        3410,
+        230
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        4120,
+        240
+      ],
+      "tip": [
+        4120,
+        230
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        4810,
+        240
+      ],
+      "tip": [
+        4810,
+        230
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        400,
+        680
+      ],
+      "tip": [
+        400,
+        670
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        950,
+        680
+      ],
+      "tip": [
+        950,
+        670
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        1460,
+        680
+      ],
+      "tip": [
+        1460,
+        670
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        2050,
+        680
+      ],
+      "tip": [
+        2050,
+        670
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        2720,
+        660
+      ],
+      "tip": [
+        2720,
+        650
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        3410,
+        660
+      ],
+      "tip": [
+        3410,
+        650
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        4120,
+        660
+      ],
+      "tip": [
+        4120,
+        650
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        4810,
+        660
+      ],
+      "tip": [
+        4810,
+        650
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        400,
+        1320
+      ],
+      "tip": [
+        400,
+        1310
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        950,
+        1320
+      ],
+      "tip": [
+        950,
+        1310
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        1460,
+        1320
+      ],
+      "tip": [
+        1460,
+        1310
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        2050,
+        1320
+      ],
+      "tip": [
+        2050,
+        1310
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        2720,
+        1320
+      ],
+      "tip": [
+        2720,
+        1310
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        3410,
+        1320
+      ],
+      "tip": [
+        3410,
+        1310
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        4120,
+        1320
+      ],
+      "tip": [
+        4120,
+        1310
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        2050,
+        1840
+      ],
+      "tip": [
+        2050,
+        1830
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        2720,
+        1840
+      ],
+      "tip": [
+        2720,
+        1830
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        3410,
+        1820
+      ],
+      "tip": [
+        3410,
+        1810
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        4120,
+        1820
+      ],
+      "tip": [
+        4120,
+        1810
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        4810,
+        1840
+      ],
+      "tip": [
+        4810,
+        1830
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        400,
+        2740
+      ],
+      "tip": [
+        400,
+        2730
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        950,
+        2740
+      ],
+      "tip": [
+        950,
+        2730
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        1460,
+        2740
+      ],
+      "tip": [
+        1460,
+        2730
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        2050,
+        2740
+      ],
+      "tip": [
+        2050,
+        2730
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        2720,
+        2740
+      ],
+      "tip": [
+        2720,
+        2730
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        3410,
+        2740
+      ],
+      "tip": [
+        3410,
+        2730
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        4120,
+        2740
+      ],
+      "tip": [
+        4120,
+        2730
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        4810,
+        2740
+      ],
+      "tip": [
+        4810,
+        2730
+      ]
+    }
+  ],
+  "route_labels": [
+    [
+      "ckd0",
+      [
+        310,
+        1010
+      ]
+    ],
+    [
+      "ckd1",
+      [
+        585,
+        1030
+      ]
+    ],
+    [
+      "ckd2",
+      [
+        840,
+        1050
+      ]
+    ],
+    [
+      "ckd3",
+      [
+        1135,
+        1070
+      ]
+    ],
+    [
+      "cke0",
+      [
+        1470,
+        1090
+      ]
+    ],
+    [
+      "cke1",
+      [
+        1815,
+        1110
+      ]
+    ],
+    [
+      "cke2",
+      [
+        2170,
+        1130
+      ]
+    ],
+    [
+      "cke3",
+      [
+        2515,
+        1150
+      ]
+    ],
+    [
+      "d0",
+      [
+        2415,
+        2250
+      ]
+    ],
+    [
+      "d1",
+      [
+        1845,
+        2270
+      ]
+    ],
+    [
+      "d2",
+      [
+        2465,
+        2290
+      ]
+    ],
+    [
+      "d3",
+      [
+        1855,
+        2310
+      ]
+    ],
+    [
+      "dn_ck",
+      [
+        2770,
+        2330
+      ]
+    ],
+    [
+      "dn_ckb",
+      [
+        2255,
+        1630
+      ]
+    ],
+    [
+      "dp_ck",
+      [
+        2470,
+        2350
+      ]
+    ],
+    [
+      "dp_ckb",
+      [
+        2915,
+        1650
+      ]
+    ],
+    [
+      "e0",
+      [
+        3585,
+        2370
+      ]
+    ],
+    [
+      "e0_intn",
+      [
+        4060,
+        2390
+      ]
+    ],
+    [
+      "e0_intp",
+      [
+        1875,
+        2410
+      ]
+    ],
+    [
+      "e1",
+      [
+        2575,
+        2430
+      ]
+    ],
+    [
+      "e1_intn",
+      [
+        2505,
+        2450
+      ]
+    ],
+    [
+      "e1_intp",
+      [
+        2750,
+        2470
+      ]
+    ],
+    [
+      "e2",
+      [
+        4070,
+        2490
+      ]
+    ],
+    [
+      "e3",
+      [
+        3015,
+        2510
+      ]
+    ],
+    [
+      "en_ck",
+      [
+        3785,
+        2530
+      ]
+    ],
+    [
+      "en_ckb",
+      [
+        3615,
+        1670
+      ]
+    ],
+    [
+      "ep_ck",
+      [
+        3755,
+        2550
+      ]
+    ],
+    [
+      "ep_ckb",
+      [
+        4315,
+        1690
+      ]
+    ],
+    [
+      "inj_en",
+      [
+        2415,
+        2570
+      ]
+    ],
+    [
+      "rst",
+      [
+        2435,
+        1170
+      ]
+    ],
+    [
+      "rst_lat",
+      [
+        3430,
+        2590
+      ]
+    ],
+    [
+      "rst_n",
+      [
+        2375,
+        1190
+      ]
+    ],
+    [
+      "rst_n_lat",
+      [
+        2575,
+        2610
+      ]
+    ]
+  ],
+  "stub_port_circles": [
+    true,
+    true,
+    true,
+    true
+  ]
+}

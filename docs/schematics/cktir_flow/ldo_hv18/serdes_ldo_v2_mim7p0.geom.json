@@ -1,0 +1,240 @@
+{
+  "module_name": "serdes_ldo_v2_mim7p0",
+  "grid_step": 10,
+  "geometry_plan_version": 2,
+  "elements": [
+    {
+      "ref": "X0",
+      "kind": "subckt",
+      "x": 220,
+      "y": 140,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            180,
+            140
+          ]
+        ],
+        [
+          "b",
+          [
+            260,
+            140
+          ]
+        ]
+      ],
+      "keepout": [
+        180,
+        110,
+        260,
+        170
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "serdes_ldo_v2_mim3p5",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "b",
+          "right"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "X1",
+      "kind": "subckt",
+      "x": 460,
+      "y": 140,
+      "orient": "R0",
+      "pins": [
+        [
+          "a",
+          [
+            420,
+            140
+          ]
+        ],
+        [
+          "b",
+          [
+            500,
+            140
+          ]
+        ]
+      ],
+      "keepout": [
+        420,
+        110,
+        500,
+        170
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "serdes_ldo_v2_mim3p5",
+      "pin_sides": [
+        [
+          "a",
+          "left"
+        ],
+        [
+          "b",
+          "right"
+        ]
+      ],
+      "symbol_hint": "box"
+    }
+  ],
+  "wires": [
+    [
+      "a",
+      [
+        [
+          180,
+          140,
+          180,
+          110
+        ],
+        [
+          180,
+          110,
+          420,
+          110
+        ],
+        [
+          420,
+          110,
+          420,
+          140
+        ]
+      ]
+    ],
+    [
+      "b",
+      [
+        [
+          260,
+          140,
+          260,
+          170
+        ],
+        [
+          260,
+          170,
+          500,
+          170
+        ],
+        [
+          500,
+          170,
+          500,
+          140
+        ]
+      ]
+    ]
+  ],
+  "junctions": [],
+  "stubs": [
+    [
+      "a",
+      [
+        180,
+        140
+      ],
+      [
+        160,
+        140
+      ]
+    ],
+    [
+      "b",
+      [
+        260,
+        140
+      ],
+      [
+        280,
+        140
+      ]
+    ]
+  ],
+  "rails": [],
+  "labels": [
+    {
+      "owner": "X0",
+      "text": "X0",
+      "role": "device",
+      "x": 220,
+      "y": 184,
+      "anchor": "middle",
+      "bbox": [
+        212,
+        172,
+        228,
+        189
+      ]
+    },
+    {
+      "owner": "X1",
+      "text": "X1",
+      "role": "device",
+      "x": 505,
+      "y": 144,
+      "anchor": "start",
+      "bbox": [
+        505,
+        132,
+        519,
+        149
+      ]
+    },
+    {
+      "owner": "stub:0",
+      "text": "a",
+      "role": "net",
+      "x": 152,
+      "y": 144,
+      "anchor": "end",
+      "bbox": [
+        144,
+        132,
+        152,
+        149
+      ]
+    },
+    {
+      "owner": "stub:1",
+      "text": "b",
+      "role": "net",
+      "x": 288,
+      "y": 144,
+      "anchor": "start",
+      "bbox": [
+        288,
+        132,
+        296,
+        149
+      ]
+    }
+  ],
+  "implicit_ties": [],
+  "viewbox": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "markers": [],
+  "route_labels": [],
+  "stub_port_circles": [
+    true,
+    true
+  ]
+}

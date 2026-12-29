@@ -1,0 +1,132 @@
+{
+  "module_name": "serdes_ldo_v2_r5k",
+  "grid_step": 10,
+  "geometry_plan_version": 2,
+  "elements": [
+    {
+      "ref": "Xr",
+      "kind": "res",
+      "x": 220,
+      "y": 130,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            220,
+            110
+          ]
+        ],
+        [
+          "N",
+          [
+            220,
+            150
+          ]
+        ]
+      ],
+      "keepout": [
+        212,
+        110,
+        228,
+        150
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    }
+  ],
+  "wires": [],
+  "junctions": [],
+  "stubs": [
+    [
+      "a",
+      [
+        220,
+        110
+      ],
+      [
+        220,
+        90
+      ]
+    ],
+    [
+      "b",
+      [
+        220,
+        150
+      ],
+      [
+        220,
+        170
+      ]
+    ]
+  ],
+  "rails": [],
+  "labels": [
+    {
+      "owner": "Xr",
+      "text": "Xr",
+      "role": "device",
+      "x": 233,
+      "y": 134,
+      "anchor": "start",
+      "bbox": [
+        233,
+        122,
+        247,
+        139
+      ]
+    },
+    {
+      "owner": "stub:0",
+      "text": "a",
+      "role": "net",
+      "x": 228,
+      "y": 94,
+      "anchor": "start",
+      "bbox": [
+        228,
+        82,
+        236,
+        99
+      ]
+    },
+    {
+      "owner": "stub:1",
+      "text": "b",
+      "role": "net",
+      "x": 220,
+      "y": 187,
+      "anchor": "middle",
+      "bbox": [
+        216,
+        175,
+        224,
+        192
+      ]
+    }
+  ],
+  "implicit_ties": [
+    [
+      "Xr",
+      "SUB",
+      "sub"
+    ]
+  ],
+  "viewbox": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "markers": [],
+  "route_labels": [],
+  "stub_port_circles": [
+    true,
+    true
+  ]
+}

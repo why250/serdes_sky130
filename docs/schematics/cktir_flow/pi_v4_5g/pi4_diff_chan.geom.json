@@ -1,0 +1,6501 @@
+{
+  "module_name": "pi4_diff_chan",
+  "grid_step": 10,
+  "geometry_plan_version": 2,
+  "elements": [
+    {
+      "ref": "Xman",
+      "kind": "subckt",
+      "x": 900,
+      "y": 370,
+      "orient": "R0",
+      "pins": [
+        [
+          "i0",
+          [
+            860,
+            260
+          ]
+        ],
+        [
+          "i1",
+          [
+            860,
+            280
+          ]
+        ],
+        [
+          "i2",
+          [
+            860,
+            300
+          ]
+        ],
+        [
+          "i3",
+          [
+            860,
+            320
+          ]
+        ],
+        [
+          "s0",
+          [
+            860,
+            340
+          ]
+        ],
+        [
+          "s1",
+          [
+            860,
+            360
+          ]
+        ],
+        [
+          "s2",
+          [
+            860,
+            380
+          ]
+        ],
+        [
+          "s3",
+          [
+            860,
+            400
+          ]
+        ],
+        [
+          "sb0",
+          [
+            860,
+            420
+          ]
+        ],
+        [
+          "sb1",
+          [
+            860,
+            440
+          ]
+        ],
+        [
+          "sb2",
+          [
+            860,
+            460
+          ]
+        ],
+        [
+          "sb3",
+          [
+            860,
+            480
+          ]
+        ],
+        [
+          "y",
+          [
+            940,
+            370
+          ]
+        ],
+        [
+          "vdd",
+          [
+            900,
+            240
+          ]
+        ],
+        [
+          "vss",
+          [
+            900,
+            500
+          ]
+        ]
+      ],
+      "keepout": [
+        860,
+        240,
+        940,
+        500
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_mux4_tg",
+      "pin_sides": [
+        [
+          "i0",
+          "left"
+        ],
+        [
+          "i1",
+          "left"
+        ],
+        [
+          "i2",
+          "left"
+        ],
+        [
+          "i3",
+          "left"
+        ],
+        [
+          "s0",
+          "left"
+        ],
+        [
+          "s1",
+          "left"
+        ],
+        [
+          "s2",
+          "left"
+        ],
+        [
+          "s3",
+          "left"
+        ],
+        [
+          "sb0",
+          "left"
+        ],
+        [
+          "sb1",
+          "left"
+        ],
+        [
+          "sb2",
+          "left"
+        ],
+        [
+          "sb3",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xmap",
+      "kind": "subckt",
+      "x": 1810,
+      "y": 370,
+      "orient": "R0",
+      "pins": [
+        [
+          "i0",
+          [
+            1770,
+            260
+          ]
+        ],
+        [
+          "i1",
+          [
+            1770,
+            280
+          ]
+        ],
+        [
+          "i2",
+          [
+            1770,
+            300
+          ]
+        ],
+        [
+          "i3",
+          [
+            1770,
+            320
+          ]
+        ],
+        [
+          "s0",
+          [
+            1770,
+            340
+          ]
+        ],
+        [
+          "s1",
+          [
+            1770,
+            360
+          ]
+        ],
+        [
+          "s2",
+          [
+            1770,
+            380
+          ]
+        ],
+        [
+          "s3",
+          [
+            1770,
+            400
+          ]
+        ],
+        [
+          "sb0",
+          [
+            1770,
+            420
+          ]
+        ],
+        [
+          "sb1",
+          [
+            1770,
+            440
+          ]
+        ],
+        [
+          "sb2",
+          [
+            1770,
+            460
+          ]
+        ],
+        [
+          "sb3",
+          [
+            1770,
+            480
+          ]
+        ],
+        [
+          "y",
+          [
+            1850,
+            370
+          ]
+        ],
+        [
+          "vdd",
+          [
+            1810,
+            240
+          ]
+        ],
+        [
+          "vss",
+          [
+            1810,
+            500
+          ]
+        ]
+      ],
+      "keepout": [
+        1770,
+        240,
+        1850,
+        500
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_mux4_tg",
+      "pin_sides": [
+        [
+          "i0",
+          "left"
+        ],
+        [
+          "i1",
+          "left"
+        ],
+        [
+          "i2",
+          "left"
+        ],
+        [
+          "i3",
+          "left"
+        ],
+        [
+          "s0",
+          "left"
+        ],
+        [
+          "s1",
+          "left"
+        ],
+        [
+          "s2",
+          "left"
+        ],
+        [
+          "s3",
+          "left"
+        ],
+        [
+          "sb0",
+          "left"
+        ],
+        [
+          "sb1",
+          "left"
+        ],
+        [
+          "sb2",
+          "left"
+        ],
+        [
+          "sb3",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xmbn",
+      "kind": "subckt",
+      "x": 2380,
+      "y": 370,
+      "orient": "R0",
+      "pins": [
+        [
+          "i0",
+          [
+            2340,
+            260
+          ]
+        ],
+        [
+          "i1",
+          [
+            2340,
+            280
+          ]
+        ],
+        [
+          "i2",
+          [
+            2340,
+            300
+          ]
+        ],
+        [
+          "i3",
+          [
+            2340,
+            320
+          ]
+        ],
+        [
+          "s0",
+          [
+            2340,
+            340
+          ]
+        ],
+        [
+          "s1",
+          [
+            2340,
+            360
+          ]
+        ],
+        [
+          "s2",
+          [
+            2340,
+            380
+          ]
+        ],
+        [
+          "s3",
+          [
+            2340,
+            400
+          ]
+        ],
+        [
+          "sb0",
+          [
+            2340,
+            420
+          ]
+        ],
+        [
+          "sb1",
+          [
+            2340,
+            440
+          ]
+        ],
+        [
+          "sb2",
+          [
+            2340,
+            460
+          ]
+        ],
+        [
+          "sb3",
+          [
+            2340,
+            480
+          ]
+        ],
+        [
+          "y",
+          [
+            2420,
+            370
+          ]
+        ],
+        [
+          "vdd",
+          [
+            2380,
+            240
+          ]
+        ],
+        [
+          "vss",
+          [
+            2380,
+            500
+          ]
+        ]
+      ],
+      "keepout": [
+        2340,
+        240,
+        2420,
+        500
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_mux4_tg",
+      "pin_sides": [
+        [
+          "i0",
+          "left"
+        ],
+        [
+          "i1",
+          "left"
+        ],
+        [
+          "i2",
+          "left"
+        ],
+        [
+          "i3",
+          "left"
+        ],
+        [
+          "s0",
+          "left"
+        ],
+        [
+          "s1",
+          "left"
+        ],
+        [
+          "s2",
+          "left"
+        ],
+        [
+          "s3",
+          "left"
+        ],
+        [
+          "sb0",
+          "left"
+        ],
+        [
+          "sb1",
+          "left"
+        ],
+        [
+          "sb2",
+          "left"
+        ],
+        [
+          "sb3",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xmbp",
+      "kind": "subckt",
+      "x": 2910,
+      "y": 370,
+      "orient": "R0",
+      "pins": [
+        [
+          "i0",
+          [
+            2870,
+            260
+          ]
+        ],
+        [
+          "i1",
+          [
+            2870,
+            280
+          ]
+        ],
+        [
+          "i2",
+          [
+            2870,
+            300
+          ]
+        ],
+        [
+          "i3",
+          [
+            2870,
+            320
+          ]
+        ],
+        [
+          "s0",
+          [
+            2870,
+            340
+          ]
+        ],
+        [
+          "s1",
+          [
+            2870,
+            360
+          ]
+        ],
+        [
+          "s2",
+          [
+            2870,
+            380
+          ]
+        ],
+        [
+          "s3",
+          [
+            2870,
+            400
+          ]
+        ],
+        [
+          "sb0",
+          [
+            2870,
+            420
+          ]
+        ],
+        [
+          "sb1",
+          [
+            2870,
+            440
+          ]
+        ],
+        [
+          "sb2",
+          [
+            2870,
+            460
+          ]
+        ],
+        [
+          "sb3",
+          [
+            2870,
+            480
+          ]
+        ],
+        [
+          "y",
+          [
+            2950,
+            370
+          ]
+        ],
+        [
+          "vdd",
+          [
+            2910,
+            240
+          ]
+        ],
+        [
+          "vss",
+          [
+            2910,
+            500
+          ]
+        ]
+      ],
+      "keepout": [
+        2870,
+        240,
+        2950,
+        500
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_mux4_tg",
+      "pin_sides": [
+        [
+          "i0",
+          "left"
+        ],
+        [
+          "i1",
+          "left"
+        ],
+        [
+          "i2",
+          "left"
+        ],
+        [
+          "i3",
+          "left"
+        ],
+        [
+          "s0",
+          "left"
+        ],
+        [
+          "s1",
+          "left"
+        ],
+        [
+          "s2",
+          "left"
+        ],
+        [
+          "s3",
+          "left"
+        ],
+        [
+          "sb0",
+          "left"
+        ],
+        [
+          "sb1",
+          "left"
+        ],
+        [
+          "sb2",
+          "left"
+        ],
+        [
+          "sb3",
+          "left"
+        ],
+        [
+          "y",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xmixn",
+      "kind": "subckt",
+      "x": 900,
+      "y": 1460,
+      "orient": "R0",
+      "pins": [
+        [
+          "ca",
+          [
+            860,
+            1280
+          ]
+        ],
+        [
+          "cb",
+          [
+            860,
+            1300
+          ]
+        ],
+        [
+          "mix",
+          [
+            860,
+            1320
+          ]
+        ],
+        [
+          "f0",
+          [
+            860,
+            1340
+          ]
+        ],
+        [
+          "f1",
+          [
+            860,
+            1360
+          ]
+        ],
+        [
+          "f2",
+          [
+            860,
+            1380
+          ]
+        ],
+        [
+          "f3",
+          [
+            860,
+            1400
+          ]
+        ],
+        [
+          "f4",
+          [
+            860,
+            1420
+          ]
+        ],
+        [
+          "f5",
+          [
+            860,
+            1440
+          ]
+        ],
+        [
+          "f6",
+          [
+            860,
+            1460
+          ]
+        ],
+        [
+          "f7",
+          [
+            860,
+            1480
+          ]
+        ],
+        [
+          "fb0",
+          [
+            860,
+            1500
+          ]
+        ],
+        [
+          "fb1",
+          [
+            860,
+            1520
+          ]
+        ],
+        [
+          "fb2",
+          [
+            860,
+            1540
+          ]
+        ],
+        [
+          "fb3",
+          [
+            860,
+            1560
+          ]
+        ],
+        [
+          "fb4",
+          [
+            860,
+            1580
+          ]
+        ],
+        [
+          "fb5",
+          [
+            860,
+            1600
+          ]
+        ],
+        [
+          "fb6",
+          [
+            860,
+            1620
+          ]
+        ],
+        [
+          "fb7",
+          [
+            860,
+            1640
+          ]
+        ],
+        [
+          "vdd",
+          [
+            900,
+            1260
+          ]
+        ],
+        [
+          "vss",
+          [
+            900,
+            1660
+          ]
+        ]
+      ],
+      "keepout": [
+        860,
+        1260,
+        940,
+        1660
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_mixer8",
+      "pin_sides": [
+        [
+          "ca",
+          "left"
+        ],
+        [
+          "cb",
+          "left"
+        ],
+        [
+          "mix",
+          "left"
+        ],
+        [
+          "f0",
+          "left"
+        ],
+        [
+          "f1",
+          "left"
+        ],
+        [
+          "f2",
+          "left"
+        ],
+        [
+          "f3",
+          "left"
+        ],
+        [
+          "f4",
+          "left"
+        ],
+        [
+          "f5",
+          "left"
+        ],
+        [
+          "f6",
+          "left"
+        ],
+        [
+          "f7",
+          "left"
+        ],
+        [
+          "fb0",
+          "left"
+        ],
+        [
+          "fb1",
+          "left"
+        ],
+        [
+          "fb2",
+          "left"
+        ],
+        [
+          "fb3",
+          "left"
+        ],
+        [
+          "fb4",
+          "left"
+        ],
+        [
+          "fb5",
+          "left"
+        ],
+        [
+          "fb6",
+          "left"
+        ],
+        [
+          "fb7",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xmixp",
+      "kind": "subckt",
+      "x": 1810,
+      "y": 1460,
+      "orient": "R0",
+      "pins": [
+        [
+          "ca",
+          [
+            1770,
+            1280
+          ]
+        ],
+        [
+          "cb",
+          [
+            1770,
+            1300
+          ]
+        ],
+        [
+          "mix",
+          [
+            1770,
+            1320
+          ]
+        ],
+        [
+          "f0",
+          [
+            1770,
+            1340
+          ]
+        ],
+        [
+          "f1",
+          [
+            1770,
+            1360
+          ]
+        ],
+        [
+          "f2",
+          [
+            1770,
+            1380
+          ]
+        ],
+        [
+          "f3",
+          [
+            1770,
+            1400
+          ]
+        ],
+        [
+          "f4",
+          [
+            1770,
+            1420
+          ]
+        ],
+        [
+          "f5",
+          [
+            1770,
+            1440
+          ]
+        ],
+        [
+          "f6",
+          [
+            1770,
+            1460
+          ]
+        ],
+        [
+          "f7",
+          [
+            1770,
+            1480
+          ]
+        ],
+        [
+          "fb0",
+          [
+            1770,
+            1500
+          ]
+        ],
+        [
+          "fb1",
+          [
+            1770,
+            1520
+          ]
+        ],
+        [
+          "fb2",
+          [
+            1770,
+            1540
+          ]
+        ],
+        [
+          "fb3",
+          [
+            1770,
+            1560
+          ]
+        ],
+        [
+          "fb4",
+          [
+            1770,
+            1580
+          ]
+        ],
+        [
+          "fb5",
+          [
+            1770,
+            1600
+          ]
+        ],
+        [
+          "fb6",
+          [
+            1770,
+            1620
+          ]
+        ],
+        [
+          "fb7",
+          [
+            1770,
+            1640
+          ]
+        ],
+        [
+          "vdd",
+          [
+            1810,
+            1260
+          ]
+        ],
+        [
+          "vss",
+          [
+            1810,
+            1660
+          ]
+        ]
+      ],
+      "keepout": [
+        1770,
+        1260,
+        1850,
+        1660
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_mixer8",
+      "pin_sides": [
+        [
+          "ca",
+          "left"
+        ],
+        [
+          "cb",
+          "left"
+        ],
+        [
+          "mix",
+          "left"
+        ],
+        [
+          "f0",
+          "left"
+        ],
+        [
+          "f1",
+          "left"
+        ],
+        [
+          "f2",
+          "left"
+        ],
+        [
+          "f3",
+          "left"
+        ],
+        [
+          "f4",
+          "left"
+        ],
+        [
+          "f5",
+          "left"
+        ],
+        [
+          "f6",
+          "left"
+        ],
+        [
+          "f7",
+          "left"
+        ],
+        [
+          "fb0",
+          "left"
+        ],
+        [
+          "fb1",
+          "left"
+        ],
+        [
+          "fb2",
+          "left"
+        ],
+        [
+          "fb3",
+          "left"
+        ],
+        [
+          "fb4",
+          "left"
+        ],
+        [
+          "fb5",
+          "left"
+        ],
+        [
+          "fb6",
+          "left"
+        ],
+        [
+          "fb7",
+          "left"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "Xrec",
+      "kind": "subckt",
+      "x": 2380,
+      "y": 1460,
+      "orient": "R0",
+      "pins": [
+        [
+          "mixp",
+          [
+            2340,
+            1450
+          ]
+        ],
+        [
+          "mixn",
+          [
+            2340,
+            1470
+          ]
+        ],
+        [
+          "op",
+          [
+            2420,
+            1450
+          ]
+        ],
+        [
+          "on",
+          [
+            2420,
+            1470
+          ]
+        ],
+        [
+          "vdd",
+          [
+            2380,
+            1430
+          ]
+        ],
+        [
+          "vss",
+          [
+            2380,
+            1490
+          ]
+        ]
+      ],
+      "keepout": [
+        2340,
+        1430,
+        2420,
+        1490
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": true,
+      "module_name": "pi4_diff_rec",
+      "pin_sides": [
+        [
+          "mixp",
+          "left"
+        ],
+        [
+          "mixn",
+          "left"
+        ],
+        [
+          "op",
+          "right"
+        ],
+        [
+          "on",
+          "right"
+        ],
+        [
+          "vdd",
+          "top"
+        ],
+        [
+          "vss",
+          "bottom"
+        ]
+      ],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "e0",
+      "kind": "port",
+      "x": 100,
+      "y": 670,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            670
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        664,
+        106,
+        676
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "e1",
+      "kind": "port",
+      "x": 100,
+      "y": 690,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            690
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        684,
+        106,
+        696
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "e2",
+      "kind": "port",
+      "x": 100,
+      "y": 710,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            710
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        704,
+        106,
+        716
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "e3",
+      "kind": "port",
+      "x": 100,
+      "y": 730,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            730
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        724,
+        106,
+        736
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "f0",
+      "kind": "port",
+      "x": 100,
+      "y": 1890,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1890
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1884,
+        106,
+        1896
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "f1",
+      "kind": "port",
+      "x": 100,
+      "y": 1910,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1910
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1904,
+        106,
+        1916
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "f2",
+      "kind": "port",
+      "x": 100,
+      "y": 1930,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1930
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1924,
+        106,
+        1936
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "f3",
+      "kind": "port",
+      "x": 100,
+      "y": 1950,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1950
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1944,
+        106,
+        1956
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "f4",
+      "kind": "port",
+      "x": 100,
+      "y": 1970,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1970
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1964,
+        106,
+        1976
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "f5",
+      "kind": "port",
+      "x": 100,
+      "y": 1990,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1990
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1984,
+        106,
+        1996
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "f6",
+      "kind": "port",
+      "x": 100,
+      "y": 2010,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            2010
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        2004,
+        106,
+        2016
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "f7",
+      "kind": "port",
+      "x": 100,
+      "y": 2030,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            2030
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        2024,
+        106,
+        2036
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "fb0",
+      "kind": "port",
+      "x": 100,
+      "y": 2050,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            2050
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        2044,
+        106,
+        2056
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "fb1",
+      "kind": "port",
+      "x": 100,
+      "y": 2070,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            2070
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        2064,
+        106,
+        2076
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "fb2",
+      "kind": "port",
+      "x": 100,
+      "y": 2090,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            2090
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        2084,
+        106,
+        2096
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "fb3",
+      "kind": "port",
+      "x": 100,
+      "y": 2110,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            2110
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        2104,
+        106,
+        2116
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "fb4",
+      "kind": "port",
+      "x": 100,
+      "y": 2130,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            2130
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        2124,
+        106,
+        2136
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "fb5",
+      "kind": "port",
+      "x": 100,
+      "y": 2150,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            2150
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        2144,
+        106,
+        2156
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "fb6",
+      "kind": "port",
+      "x": 100,
+      "y": 2170,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            2170
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        2164,
+        106,
+        2176
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "fb7",
+      "kind": "port",
+      "x": 100,
+      "y": 2190,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            2190
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        2184,
+        106,
+        2196
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "o0",
+      "kind": "port",
+      "x": 100,
+      "y": 750,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            750
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        744,
+        106,
+        756
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "o1",
+      "kind": "port",
+      "x": 100,
+      "y": 770,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            770
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        764,
+        106,
+        776
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "o2",
+      "kind": "port",
+      "x": 100,
+      "y": 790,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            790
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        784,
+        106,
+        796
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "o3",
+      "kind": "port",
+      "x": 100,
+      "y": 810,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            810
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        804,
+        106,
+        816
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sa0",
+      "kind": "port",
+      "x": 100,
+      "y": 830,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            830
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        824,
+        106,
+        836
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sa1",
+      "kind": "port",
+      "x": 100,
+      "y": 850,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            850
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        844,
+        106,
+        856
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sa2",
+      "kind": "port",
+      "x": 100,
+      "y": 870,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            870
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        864,
+        106,
+        876
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sa3",
+      "kind": "port",
+      "x": 100,
+      "y": 890,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            890
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        884,
+        106,
+        896
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sab0",
+      "kind": "port",
+      "x": 100,
+      "y": 910,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            910
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        904,
+        106,
+        916
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sab1",
+      "kind": "port",
+      "x": 100,
+      "y": 930,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            930
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        924,
+        106,
+        936
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sab2",
+      "kind": "port",
+      "x": 100,
+      "y": 950,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            950
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        944,
+        106,
+        956
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sab3",
+      "kind": "port",
+      "x": 100,
+      "y": 970,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            970
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        964,
+        106,
+        976
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sb0",
+      "kind": "port",
+      "x": 100,
+      "y": 990,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            990
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        984,
+        106,
+        996
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sb1",
+      "kind": "port",
+      "x": 100,
+      "y": 1010,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1010
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1004,
+        106,
+        1016
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sb2",
+      "kind": "port",
+      "x": 100,
+      "y": 1030,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1030
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1024,
+        106,
+        1036
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sb3",
+      "kind": "port",
+      "x": 100,
+      "y": 1050,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1050
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1044,
+        106,
+        1056
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sbb0",
+      "kind": "port",
+      "x": 100,
+      "y": 1070,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1070
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1064,
+        106,
+        1076
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sbb1",
+      "kind": "port",
+      "x": 100,
+      "y": 1090,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1090
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1084,
+        106,
+        1096
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sbb2",
+      "kind": "port",
+      "x": 100,
+      "y": 1110,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1110
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1104,
+        106,
+        1116
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    },
+    {
+      "ref": "sbb3",
+      "kind": "port",
+      "x": 100,
+      "y": 1130,
+      "orient": "R0",
+      "pins": [
+        [
+          "P",
+          [
+            100,
+            1130
+          ]
+        ]
+      ],
+      "keepout": [
+        94,
+        1124,
+        106,
+        1136
+      ],
+      "cohort": "",
+      "explicit_bulk": false,
+      "is_instance": false,
+      "module_name": "",
+      "pin_sides": [],
+      "symbol_hint": "box"
+    }
+  ],
+  "wires": [
+    [
+      "can",
+      [
+        [
+          940,
+          370,
+          1020,
+          370
+        ],
+        [
+          1020,
+          370,
+          1020,
+          1810
+        ],
+        [
+          860,
+          1280,
+          560,
+          1280
+        ],
+        [
+          560,
+          1280,
+          560,
+          1810
+        ],
+        [
+          560,
+          1810,
+          1020,
+          1810
+        ]
+      ]
+    ],
+    [
+      "cap",
+      [
+        [
+          1850,
+          370,
+          1930,
+          370
+        ],
+        [
+          1930,
+          370,
+          1930,
+          1830
+        ],
+        [
+          1770,
+          1280,
+          1470,
+          1280
+        ],
+        [
+          1470,
+          1280,
+          1470,
+          1830
+        ],
+        [
+          1470,
+          1830,
+          1930,
+          1830
+        ]
+      ]
+    ],
+    [
+      "cbn",
+      [
+        [
+          2420,
+          370,
+          2500,
+          370
+        ],
+        [
+          2500,
+          370,
+          2500,
+          1850
+        ],
+        [
+          860,
+          1300,
+          540,
+          1300
+        ],
+        [
+          540,
+          1300,
+          540,
+          1850
+        ],
+        [
+          540,
+          1850,
+          2500,
+          1850
+        ]
+      ]
+    ],
+    [
+      "cbp",
+      [
+        [
+          2950,
+          370,
+          3030,
+          370
+        ],
+        [
+          3030,
+          370,
+          3030,
+          1870
+        ],
+        [
+          1770,
+          1300,
+          1450,
+          1300
+        ],
+        [
+          1450,
+          1300,
+          1450,
+          1870
+        ],
+        [
+          1450,
+          1870,
+          3030,
+          1870
+        ]
+      ]
+    ],
+    [
+      "e0",
+      [
+        [
+          860,
+          300,
+          760,
+          300
+        ],
+        [
+          760,
+          300,
+          760,
+          670
+        ],
+        [
+          1770,
+          260,
+          1710,
+          260
+        ],
+        [
+          1710,
+          260,
+          1710,
+          670
+        ],
+        [
+          100,
+          670,
+          1710,
+          670
+        ]
+      ]
+    ],
+    [
+      "e1",
+      [
+        [
+          860,
+          320,
+          740,
+          320
+        ],
+        [
+          740,
+          320,
+          740,
+          690
+        ],
+        [
+          1770,
+          280,
+          1690,
+          280
+        ],
+        [
+          1690,
+          280,
+          1690,
+          690
+        ],
+        [
+          100,
+          690,
+          1690,
+          690
+        ]
+      ]
+    ],
+    [
+      "e2",
+      [
+        [
+          860,
+          260,
+          800,
+          260
+        ],
+        [
+          800,
+          260,
+          800,
+          710
+        ],
+        [
+          1770,
+          300,
+          1670,
+          300
+        ],
+        [
+          1670,
+          300,
+          1670,
+          710
+        ],
+        [
+          100,
+          710,
+          1670,
+          710
+        ]
+      ]
+    ],
+    [
+      "e3",
+      [
+        [
+          860,
+          280,
+          780,
+          280
+        ],
+        [
+          780,
+          280,
+          780,
+          730
+        ],
+        [
+          1770,
+          320,
+          1650,
+          320
+        ],
+        [
+          1650,
+          320,
+          1650,
+          730
+        ],
+        [
+          100,
+          730,
+          1650,
+          730
+        ]
+      ]
+    ],
+    [
+      "f0",
+      [
+        [
+          860,
+          1340,
+          520,
+          1340
+        ],
+        [
+          520,
+          1340,
+          520,
+          1890
+        ],
+        [
+          1770,
+          1340,
+          1430,
+          1340
+        ],
+        [
+          1430,
+          1340,
+          1430,
+          1890
+        ],
+        [
+          100,
+          1890,
+          1430,
+          1890
+        ]
+      ]
+    ],
+    [
+      "f1",
+      [
+        [
+          860,
+          1360,
+          500,
+          1360
+        ],
+        [
+          500,
+          1360,
+          500,
+          1910
+        ],
+        [
+          1770,
+          1360,
+          1410,
+          1360
+        ],
+        [
+          1410,
+          1360,
+          1410,
+          1910
+        ],
+        [
+          100,
+          1910,
+          1410,
+          1910
+        ]
+      ]
+    ],
+    [
+      "f2",
+      [
+        [
+          860,
+          1380,
+          480,
+          1380
+        ],
+        [
+          480,
+          1380,
+          480,
+          1930
+        ],
+        [
+          1770,
+          1380,
+          1390,
+          1380
+        ],
+        [
+          1390,
+          1380,
+          1390,
+          1930
+        ],
+        [
+          100,
+          1930,
+          1390,
+          1930
+        ]
+      ]
+    ],
+    [
+      "f3",
+      [
+        [
+          860,
+          1400,
+          460,
+          1400
+        ],
+        [
+          460,
+          1400,
+          460,
+          1950
+        ],
+        [
+          1770,
+          1400,
+          1370,
+          1400
+        ],
+        [
+          1370,
+          1400,
+          1370,
+          1950
+        ],
+        [
+          100,
+          1950,
+          1370,
+          1950
+        ]
+      ]
+    ],
+    [
+      "f4",
+      [
+        [
+          860,
+          1420,
+          440,
+          1420
+        ],
+        [
+          440,
+          1420,
+          440,
+          1970
+        ],
+        [
+          1770,
+          1420,
+          1350,
+          1420
+        ],
+        [
+          1350,
+          1420,
+          1350,
+          1970
+        ],
+        [
+          100,
+          1970,
+          1350,
+          1970
+        ]
+      ]
+    ],
+    [
+      "f5",
+      [
+        [
+          860,
+          1440,
+          420,
+          1440
+        ],
+        [
+          420,
+          1440,
+          420,
+          1990
+        ],
+        [
+          1770,
+          1440,
+          1330,
+          1440
+        ],
+        [
+          1330,
+          1440,
+          1330,
+          1990
+        ],
+        [
+          100,
+          1990,
+          1330,
+          1990
+        ]
+      ]
+    ],
+    [
+      "f6",
+      [
+        [
+          860,
+          1460,
+          400,
+          1460
+        ],
+        [
+          400,
+          1460,
+          400,
+          2010
+        ],
+        [
+          1770,
+          1460,
+          1310,
+          1460
+        ],
+        [
+          1310,
+          1460,
+          1310,
+          2010
+        ],
+        [
+          100,
+          2010,
+          1310,
+          2010
+        ]
+      ]
+    ],
+    [
+      "f7",
+      [
+        [
+          860,
+          1480,
+          380,
+          1480
+        ],
+        [
+          380,
+          1480,
+          380,
+          2030
+        ],
+        [
+          1770,
+          1480,
+          1290,
+          1480
+        ],
+        [
+          1290,
+          1480,
+          1290,
+          2030
+        ],
+        [
+          100,
+          2030,
+          1290,
+          2030
+        ]
+      ]
+    ],
+    [
+      "fb0",
+      [
+        [
+          860,
+          1500,
+          360,
+          1500
+        ],
+        [
+          360,
+          1500,
+          360,
+          2050
+        ],
+        [
+          1770,
+          1500,
+          1270,
+          1500
+        ],
+        [
+          1270,
+          1500,
+          1270,
+          2050
+        ],
+        [
+          100,
+          2050,
+          1270,
+          2050
+        ]
+      ]
+    ],
+    [
+      "fb1",
+      [
+        [
+          860,
+          1520,
+          340,
+          1520
+        ],
+        [
+          340,
+          1520,
+          340,
+          2070
+        ],
+        [
+          1770,
+          1520,
+          1250,
+          1520
+        ],
+        [
+          1250,
+          1520,
+          1250,
+          2070
+        ],
+        [
+          100,
+          2070,
+          1250,
+          2070
+        ]
+      ]
+    ],
+    [
+      "fb2",
+      [
+        [
+          860,
+          1540,
+          320,
+          1540
+        ],
+        [
+          320,
+          1540,
+          320,
+          2090
+        ],
+        [
+          1770,
+          1540,
+          1230,
+          1540
+        ],
+        [
+          1230,
+          1540,
+          1230,
+          2090
+        ],
+        [
+          100,
+          2090,
+          1230,
+          2090
+        ]
+      ]
+    ],
+    [
+      "fb3",
+      [
+        [
+          860,
+          1560,
+          300,
+          1560
+        ],
+        [
+          300,
+          1560,
+          300,
+          2110
+        ],
+        [
+          1770,
+          1560,
+          1210,
+          1560
+        ],
+        [
+          1210,
+          1560,
+          1210,
+          2110
+        ],
+        [
+          100,
+          2110,
+          1210,
+          2110
+        ]
+      ]
+    ],
+    [
+      "fb4",
+      [
+        [
+          860,
+          1580,
+          280,
+          1580
+        ],
+        [
+          280,
+          1580,
+          280,
+          2130
+        ],
+        [
+          1770,
+          1580,
+          1190,
+          1580
+        ],
+        [
+          1190,
+          1580,
+          1190,
+          2130
+        ],
+        [
+          100,
+          2130,
+          1190,
+          2130
+        ]
+      ]
+    ],
+    [
+      "fb5",
+      [
+        [
+          860,
+          1600,
+          260,
+          1600
+        ],
+        [
+          260,
+          1600,
+          260,
+          2150
+        ],
+        [
+          1770,
+          1600,
+          1170,
+          1600
+        ],
+        [
+          1170,
+          1600,
+          1170,
+          2150
+        ],
+        [
+          100,
+          2150,
+          1170,
+          2150
+        ]
+      ]
+    ],
+    [
+      "fb6",
+      [
+        [
+          860,
+          1620,
+          240,
+          1620
+        ],
+        [
+          240,
+          1620,
+          240,
+          2170
+        ],
+        [
+          1770,
+          1620,
+          1150,
+          1620
+        ],
+        [
+          1150,
+          1620,
+          1150,
+          2170
+        ],
+        [
+          100,
+          2170,
+          1150,
+          2170
+        ]
+      ]
+    ],
+    [
+      "fb7",
+      [
+        [
+          860,
+          1640,
+          220,
+          1640
+        ],
+        [
+          220,
+          1640,
+          220,
+          2190
+        ],
+        [
+          1770,
+          1640,
+          1130,
+          1640
+        ],
+        [
+          1130,
+          1640,
+          1130,
+          2190
+        ],
+        [
+          100,
+          2190,
+          1130,
+          2190
+        ]
+      ]
+    ],
+    [
+      "mixn",
+      [
+        [
+          860,
+          1320,
+          200,
+          1320
+        ],
+        [
+          200,
+          1320,
+          200,
+          2210
+        ],
+        [
+          2340,
+          1470,
+          2040,
+          1470
+        ],
+        [
+          2040,
+          1470,
+          2040,
+          2210
+        ],
+        [
+          200,
+          2210,
+          2040,
+          2210
+        ]
+      ]
+    ],
+    [
+      "mixp",
+      [
+        [
+          1770,
+          1320,
+          1110,
+          1320
+        ],
+        [
+          1110,
+          1320,
+          1110,
+          2230
+        ],
+        [
+          2340,
+          1450,
+          2020,
+          1450
+        ],
+        [
+          2020,
+          1450,
+          2020,
+          2230
+        ],
+        [
+          1110,
+          2230,
+          2020,
+          2230
+        ]
+      ]
+    ],
+    [
+      "o0",
+      [
+        [
+          2340,
+          300,
+          2240,
+          300
+        ],
+        [
+          2240,
+          300,
+          2240,
+          750
+        ],
+        [
+          2870,
+          260,
+          2810,
+          260
+        ],
+        [
+          2810,
+          260,
+          2810,
+          750
+        ],
+        [
+          100,
+          750,
+          2810,
+          750
+        ]
+      ]
+    ],
+    [
+      "o1",
+      [
+        [
+          2340,
+          320,
+          2220,
+          320
+        ],
+        [
+          2220,
+          320,
+          2220,
+          770
+        ],
+        [
+          2870,
+          280,
+          2790,
+          280
+        ],
+        [
+          2790,
+          280,
+          2790,
+          770
+        ],
+        [
+          100,
+          770,
+          2790,
+          770
+        ]
+      ]
+    ],
+    [
+      "o2",
+      [
+        [
+          2340,
+          260,
+          2280,
+          260
+        ],
+        [
+          2280,
+          260,
+          2280,
+          790
+        ],
+        [
+          2870,
+          300,
+          2770,
+          300
+        ],
+        [
+          2770,
+          300,
+          2770,
+          790
+        ],
+        [
+          100,
+          790,
+          2770,
+          790
+        ]
+      ]
+    ],
+    [
+      "o3",
+      [
+        [
+          2340,
+          280,
+          2260,
+          280
+        ],
+        [
+          2260,
+          280,
+          2260,
+          810
+        ],
+        [
+          2870,
+          320,
+          2750,
+          320
+        ],
+        [
+          2750,
+          320,
+          2750,
+          810
+        ],
+        [
+          100,
+          810,
+          2750,
+          810
+        ]
+      ]
+    ],
+    [
+      "sa0",
+      [
+        [
+          860,
+          340,
+          720,
+          340
+        ],
+        [
+          720,
+          340,
+          720,
+          830
+        ],
+        [
+          1770,
+          340,
+          1630,
+          340
+        ],
+        [
+          1630,
+          340,
+          1630,
+          830
+        ],
+        [
+          100,
+          830,
+          1630,
+          830
+        ]
+      ]
+    ],
+    [
+      "sa1",
+      [
+        [
+          860,
+          360,
+          700,
+          360
+        ],
+        [
+          700,
+          360,
+          700,
+          850
+        ],
+        [
+          1770,
+          360,
+          1610,
+          360
+        ],
+        [
+          1610,
+          360,
+          1610,
+          850
+        ],
+        [
+          100,
+          850,
+          1610,
+          850
+        ]
+      ]
+    ],
+    [
+      "sa2",
+      [
+        [
+          860,
+          380,
+          680,
+          380
+        ],
+        [
+          680,
+          380,
+          680,
+          870
+        ],
+        [
+          1770,
+          380,
+          1590,
+          380
+        ],
+        [
+          1590,
+          380,
+          1590,
+          870
+        ],
+        [
+          100,
+          870,
+          1590,
+          870
+        ]
+      ]
+    ],
+    [
+      "sa3",
+      [
+        [
+          860,
+          400,
+          660,
+          400
+        ],
+        [
+          660,
+          400,
+          660,
+          890
+        ],
+        [
+          1770,
+          400,
+          1570,
+          400
+        ],
+        [
+          1570,
+          400,
+          1570,
+          890
+        ],
+        [
+          100,
+          890,
+          1570,
+          890
+        ]
+      ]
+    ],
+    [
+      "sab0",
+      [
+        [
+          860,
+          420,
+          640,
+          420
+        ],
+        [
+          640,
+          420,
+          640,
+          910
+        ],
+        [
+          1770,
+          420,
+          1550,
+          420
+        ],
+        [
+          1550,
+          420,
+          1550,
+          910
+        ],
+        [
+          100,
+          910,
+          1550,
+          910
+        ]
+      ]
+    ],
+    [
+      "sab1",
+      [
+        [
+          860,
+          440,
+          620,
+          440
+        ],
+        [
+          620,
+          440,
+          620,
+          930
+        ],
+        [
+          1770,
+          440,
+          1530,
+          440
+        ],
+        [
+          1530,
+          440,
+          1530,
+          930
+        ],
+        [
+          100,
+          930,
+          1530,
+          930
+        ]
+      ]
+    ],
+    [
+      "sab2",
+      [
+        [
+          860,
+          460,
+          600,
+          460
+        ],
+        [
+          600,
+          460,
+          600,
+          950
+        ],
+        [
+          1770,
+          460,
+          1510,
+          460
+        ],
+        [
+          1510,
+          460,
+          1510,
+          950
+        ],
+        [
+          100,
+          950,
+          1510,
+          950
+        ]
+      ]
+    ],
+    [
+      "sab3",
+      [
+        [
+          860,
+          480,
+          580,
+          480
+        ],
+        [
+          580,
+          480,
+          580,
+          970
+        ],
+        [
+          1770,
+          480,
+          1490,
+          480
+        ],
+        [
+          1490,
+          480,
+          1490,
+          970
+        ],
+        [
+          100,
+          970,
+          1490,
+          970
+        ]
+      ]
+    ],
+    [
+      "sb0",
+      [
+        [
+          2340,
+          340,
+          2200,
+          340
+        ],
+        [
+          2200,
+          340,
+          2200,
+          990
+        ],
+        [
+          2870,
+          340,
+          2730,
+          340
+        ],
+        [
+          2730,
+          340,
+          2730,
+          990
+        ],
+        [
+          100,
+          990,
+          2730,
+          990
+        ]
+      ]
+    ],
+    [
+      "sb1",
+      [
+        [
+          2340,
+          360,
+          2180,
+          360
+        ],
+        [
+          2180,
+          360,
+          2180,
+          1010
+        ],
+        [
+          2870,
+          360,
+          2710,
+          360
+        ],
+        [
+          2710,
+          360,
+          2710,
+          1010
+        ],
+        [
+          100,
+          1010,
+          2710,
+          1010
+        ]
+      ]
+    ],
+    [
+      "sb2",
+      [
+        [
+          2340,
+          380,
+          2160,
+          380
+        ],
+        [
+          2160,
+          380,
+          2160,
+          1030
+        ],
+        [
+          2870,
+          380,
+          2690,
+          380
+        ],
+        [
+          2690,
+          380,
+          2690,
+          1030
+        ],
+        [
+          100,
+          1030,
+          2690,
+          1030
+        ]
+      ]
+    ],
+    [
+      "sb3",
+      [
+        [
+          2340,
+          400,
+          2140,
+          400
+        ],
+        [
+          2140,
+          400,
+          2140,
+          1050
+        ],
+        [
+          2870,
+          400,
+          2670,
+          400
+        ],
+        [
+          2670,
+          400,
+          2670,
+          1050
+        ],
+        [
+          100,
+          1050,
+          2670,
+          1050
+        ]
+      ]
+    ],
+    [
+      "sbb0",
+      [
+        [
+          2340,
+          420,
+          2120,
+          420
+        ],
+        [
+          2120,
+          420,
+          2120,
+          1070
+        ],
+        [
+          2870,
+          420,
+          2650,
+          420
+        ],
+        [
+          2650,
+          420,
+          2650,
+          1070
+        ],
+        [
+          100,
+          1070,
+          2650,
+          1070
+        ]
+      ]
+    ],
+    [
+      "sbb1",
+      [
+        [
+          2340,
+          440,
+          2100,
+          440
+        ],
+        [
+          2100,
+          440,
+          2100,
+          1090
+        ],
+        [
+          2870,
+          440,
+          2630,
+          440
+        ],
+        [
+          2630,
+          440,
+          2630,
+          1090
+        ],
+        [
+          100,
+          1090,
+          2630,
+          1090
+        ]
+      ]
+    ],
+    [
+      "sbb2",
+      [
+        [
+          2340,
+          460,
+          2080,
+          460
+        ],
+        [
+          2080,
+          460,
+          2080,
+          1110
+        ],
+        [
+          2870,
+          460,
+          2610,
+          460
+        ],
+        [
+          2610,
+          460,
+          2610,
+          1110
+        ],
+        [
+          100,
+          1110,
+          2610,
+          1110
+        ]
+      ]
+    ],
+    [
+      "sbb3",
+      [
+        [
+          2340,
+          480,
+          2060,
+          480
+        ],
+        [
+          2060,
+          480,
+          2060,
+          1130
+        ],
+        [
+          2870,
+          480,
+          2590,
+          480
+        ],
+        [
+          2590,
+          480,
+          2590,
+          1130
+        ],
+        [
+          100,
+          1130,
+          2590,
+          1130
+        ]
+      ]
+    ],
+    [
+      "vdd",
+      [
+        [
+          140,
+          100,
+          3200,
+          100
+        ]
+      ]
+    ],
+    [
+      "vss",
+      [
+        [
+          140,
+          2400,
+          3200,
+          2400
+        ],
+        [
+          900,
+          500,
+          900,
+          620
+        ],
+        [
+          900,
+          620,
+          1000,
+          620
+        ],
+        [
+          1000,
+          620,
+          1000,
+          1150
+        ],
+        [
+          1810,
+          500,
+          1810,
+          600
+        ],
+        [
+          1810,
+          600,
+          1910,
+          600
+        ],
+        [
+          1910,
+          600,
+          1910,
+          1150
+        ],
+        [
+          2380,
+          500,
+          2380,
+          580
+        ],
+        [
+          2380,
+          580,
+          2480,
+          580
+        ],
+        [
+          2480,
+          580,
+          2480,
+          1150
+        ],
+        [
+          2910,
+          500,
+          2910,
+          560
+        ],
+        [
+          2910,
+          560,
+          3010,
+          560
+        ],
+        [
+          3010,
+          560,
+          3010,
+          1150
+        ],
+        [
+          1000,
+          1150,
+          3160,
+          1150
+        ],
+        [
+          900,
+          1660,
+          900,
+          1760
+        ],
+        [
+          900,
+          1760,
+          1040,
+          1760
+        ],
+        [
+          1040,
+          1760,
+          1040,
+          2250
+        ],
+        [
+          1810,
+          1660,
+          1810,
+          1740
+        ],
+        [
+          1810,
+          1740,
+          1950,
+          1740
+        ],
+        [
+          1950,
+          1740,
+          1950,
+          2250
+        ],
+        [
+          2380,
+          1490,
+          2380,
+          1720
+        ],
+        [
+          2380,
+          1720,
+          2520,
+          1720
+        ],
+        [
+          2520,
+          1720,
+          2520,
+          2250
+        ],
+        [
+          1040,
+          2250,
+          3160,
+          2250
+        ],
+        [
+          3160,
+          1150,
+          3160,
+          2400
+        ]
+      ]
+    ]
+  ],
+  "junctions": [
+    [
+      "e0",
+      [
+        760,
+        670
+      ]
+    ],
+    [
+      "e1",
+      [
+        740,
+        690
+      ]
+    ],
+    [
+      "e2",
+      [
+        800,
+        710
+      ]
+    ],
+    [
+      "e3",
+      [
+        780,
+        730
+      ]
+    ],
+    [
+      "f0",
+      [
+        520,
+        1890
+      ]
+    ],
+    [
+      "f1",
+      [
+        500,
+        1910
+      ]
+    ],
+    [
+      "f2",
+      [
+        480,
+        1930
+      ]
+    ],
+    [
+      "f3",
+      [
+        460,
+        1950
+      ]
+    ],
+    [
+      "f4",
+      [
+        440,
+        1970
+      ]
+    ],
+    [
+      "f5",
+      [
+        420,
+        1990
+      ]
+    ],
+    [
+      "f6",
+      [
+        400,
+        2010
+      ]
+    ],
+    [
+      "f7",
+      [
+        380,
+        2030
+      ]
+    ],
+    [
+      "fb0",
+      [
+        360,
+        2050
+      ]
+    ],
+    [
+      "fb1",
+      [
+        340,
+        2070
+      ]
+    ],
+    [
+      "fb2",
+      [
+        320,
+        2090
+      ]
+    ],
+    [
+      "fb3",
+      [
+        300,
+        2110
+      ]
+    ],
+    [
+      "fb4",
+      [
+        280,
+        2130
+      ]
+    ],
+    [
+      "fb5",
+      [
+        260,
+        2150
+      ]
+    ],
+    [
+      "fb6",
+      [
+        240,
+        2170
+      ]
+    ],
+    [
+      "fb7",
+      [
+        220,
+        2190
+      ]
+    ],
+    [
+      "o0",
+      [
+        2240,
+        750
+      ]
+    ],
+    [
+      "o1",
+      [
+        2220,
+        770
+      ]
+    ],
+    [
+      "o2",
+      [
+        2280,
+        790
+      ]
+    ],
+    [
+      "o3",
+      [
+        2260,
+        810
+      ]
+    ],
+    [
+      "sa0",
+      [
+        720,
+        830
+      ]
+    ],
+    [
+      "sa1",
+      [
+        700,
+        850
+      ]
+    ],
+    [
+      "sa2",
+      [
+        680,
+        870
+      ]
+    ],
+    [
+      "sa3",
+      [
+        660,
+        890
+      ]
+    ],
+    [
+      "sab0",
+      [
+        640,
+        910
+      ]
+    ],
+    [
+      "sab1",
+      [
+        620,
+        930
+      ]
+    ],
+    [
+      "sab2",
+      [
+        600,
+        950
+      ]
+    ],
+    [
+      "sab3",
+      [
+        580,
+        970
+      ]
+    ],
+    [
+      "sb0",
+      [
+        2200,
+        990
+      ]
+    ],
+    [
+      "sb1",
+      [
+        2180,
+        1010
+      ]
+    ],
+    [
+      "sb2",
+      [
+        2160,
+        1030
+      ]
+    ],
+    [
+      "sb3",
+      [
+        2140,
+        1050
+      ]
+    ],
+    [
+      "sbb0",
+      [
+        2120,
+        1070
+      ]
+    ],
+    [
+      "sbb1",
+      [
+        2100,
+        1090
+      ]
+    ],
+    [
+      "sbb2",
+      [
+        2080,
+        1110
+      ]
+    ],
+    [
+      "sbb3",
+      [
+        2060,
+        1130
+      ]
+    ],
+    [
+      "vss",
+      [
+        1910,
+        1150
+      ]
+    ],
+    [
+      "vss",
+      [
+        1950,
+        2250
+      ]
+    ],
+    [
+      "vss",
+      [
+        2480,
+        1150
+      ]
+    ],
+    [
+      "vss",
+      [
+        2520,
+        2250
+      ]
+    ],
+    [
+      "vss",
+      [
+        3010,
+        1150
+      ]
+    ],
+    [
+      "vss",
+      [
+        3160,
+        2250
+      ]
+    ],
+    [
+      "vss",
+      [
+        3160,
+        2400
+      ]
+    ]
+  ],
+  "stubs": [
+    [
+      "on",
+      [
+        2420,
+        1470
+      ],
+      [
+        2440,
+        1470
+      ]
+    ],
+    [
+      "op",
+      [
+        2420,
+        1450
+      ],
+      [
+        2440,
+        1450
+      ]
+    ]
+  ],
+  "rails": [
+    {
+      "net": "vdd",
+      "role": "power",
+      "y": 100,
+      "x_span": [
+        140,
+        3200
+      ],
+      "marker_x": 180,
+      "taps": [
+        [
+          "__bus__",
+          "__bus__"
+        ]
+      ]
+    },
+    {
+      "net": "vss",
+      "role": "ground",
+      "y": 2400,
+      "x_span": [
+        140,
+        3200
+      ],
+      "marker_x": 180,
+      "taps": [
+        [
+          "__riser__",
+          "__riser__"
+        ]
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "owner": "Xman",
+      "text": "Xman",
+      "role": "device",
+      "x": 945,
+      "y": 356,
+      "anchor": "start",
+      "bbox": [
+        945,
+        344,
+        975,
+        361
+      ]
+    },
+    {
+      "owner": "Xmap",
+      "text": "Xmap",
+      "role": "device",
+      "x": 1855,
+      "y": 356,
+      "anchor": "start",
+      "bbox": [
+        1855,
+        344,
+        1885,
+        361
+      ]
+    },
+    {
+      "owner": "Xmbn",
+      "text": "Xmbn",
+      "role": "device",
+      "x": 2425,
+      "y": 356,
+      "anchor": "start",
+      "bbox": [
+        2425,
+        344,
+        2455,
+        361
+      ]
+    },
+    {
+      "owner": "Xmbp",
+      "text": "Xmbp",
+      "role": "device",
+      "x": 2955,
+      "y": 356,
+      "anchor": "start",
+      "bbox": [
+        2955,
+        344,
+        2985,
+        361
+      ]
+    },
+    {
+      "owner": "Xmixn",
+      "text": "Xmixn",
+      "role": "device",
+      "x": 945,
+      "y": 1464,
+      "anchor": "start",
+      "bbox": [
+        945,
+        1452,
+        979,
+        1469
+      ]
+    },
+    {
+      "owner": "Xmixp",
+      "text": "Xmixp",
+      "role": "device",
+      "x": 1855,
+      "y": 1464,
+      "anchor": "start",
+      "bbox": [
+        1855,
+        1452,
+        1889,
+        1469
+      ]
+    },
+    {
+      "owner": "Xrec",
+      "text": "Xrec",
+      "role": "device",
+      "x": 2380,
+      "y": 1406,
+      "anchor": "middle",
+      "bbox": [
+        2368,
+        1394,
+        2393,
+        1411
+      ]
+    },
+    {
+      "owner": "port:e0",
+      "text": "e0",
+      "role": "port",
+      "x": 93,
+      "y": 674,
+      "anchor": "end",
+      "bbox": [
+        78,
+        662,
+        93,
+        679
+      ]
+    },
+    {
+      "owner": "port:e1",
+      "text": "e1",
+      "role": "port",
+      "x": 93,
+      "y": 694,
+      "anchor": "end",
+      "bbox": [
+        81,
+        682,
+        93,
+        699
+      ]
+    },
+    {
+      "owner": "port:e2",
+      "text": "e2",
+      "role": "port",
+      "x": 93,
+      "y": 714,
+      "anchor": "end",
+      "bbox": [
+        78,
+        702,
+        93,
+        719
+      ]
+    },
+    {
+      "owner": "port:e3",
+      "text": "e3",
+      "role": "port",
+      "x": 93,
+      "y": 734,
+      "anchor": "end",
+      "bbox": [
+        78,
+        722,
+        93,
+        739
+      ]
+    },
+    {
+      "owner": "port:f0",
+      "text": "f0",
+      "role": "port",
+      "x": 93,
+      "y": 1894,
+      "anchor": "end",
+      "bbox": [
+        81,
+        1882,
+        93,
+        1899
+      ]
+    },
+    {
+      "owner": "port:f1",
+      "text": "f1",
+      "role": "port",
+      "x": 93,
+      "y": 1914,
+      "anchor": "end",
+      "bbox": [
+        84,
+        1902,
+        93,
+        1919
+      ]
+    },
+    {
+      "owner": "port:f2",
+      "text": "f2",
+      "role": "port",
+      "x": 93,
+      "y": 1934,
+      "anchor": "end",
+      "bbox": [
+        81,
+        1922,
+        93,
+        1939
+      ]
+    },
+    {
+      "owner": "port:f3",
+      "text": "f3",
+      "role": "port",
+      "x": 93,
+      "y": 1954,
+      "anchor": "end",
+      "bbox": [
+        81,
+        1942,
+        93,
+        1959
+      ]
+    },
+    {
+      "owner": "port:f4",
+      "text": "f4",
+      "role": "port",
+      "x": 93,
+      "y": 1974,
+      "anchor": "end",
+      "bbox": [
+        81,
+        1962,
+        93,
+        1979
+      ]
+    },
+    {
+      "owner": "port:f5",
+      "text": "f5",
+      "role": "port",
+      "x": 93,
+      "y": 1994,
+      "anchor": "end",
+      "bbox": [
+        81,
+        1982,
+        93,
+        1999
+      ]
+    },
+    {
+      "owner": "port:f6",
+      "text": "f6",
+      "role": "port",
+      "x": 93,
+      "y": 2014,
+      "anchor": "end",
+      "bbox": [
+        81,
+        2002,
+        93,
+        2019
+      ]
+    },
+    {
+      "owner": "port:f7",
+      "text": "f7",
+      "role": "port",
+      "x": 93,
+      "y": 2034,
+      "anchor": "end",
+      "bbox": [
+        81,
+        2022,
+        93,
+        2039
+      ]
+    },
+    {
+      "owner": "port:fb0",
+      "text": "fb0",
+      "role": "port",
+      "x": 93,
+      "y": 2054,
+      "anchor": "end",
+      "bbox": [
+        74,
+        2042,
+        93,
+        2059
+      ]
+    },
+    {
+      "owner": "port:fb1",
+      "text": "fb1",
+      "role": "port",
+      "x": 93,
+      "y": 2074,
+      "anchor": "end",
+      "bbox": [
+        76,
+        2062,
+        93,
+        2079
+      ]
+    },
+    {
+      "owner": "port:fb2",
+      "text": "fb2",
+      "role": "port",
+      "x": 93,
+      "y": 2094,
+      "anchor": "end",
+      "bbox": [
+        74,
+        2082,
+        93,
+        2099
+      ]
+    },
+    {
+      "owner": "port:fb3",
+      "text": "fb3",
+      "role": "port",
+      "x": 93,
+      "y": 2114,
+      "anchor": "end",
+      "bbox": [
+        74,
+        2102,
+        93,
+        2119
+      ]
+    },
+    {
+      "owner": "port:fb4",
+      "text": "fb4",
+      "role": "port",
+      "x": 93,
+      "y": 2134,
+      "anchor": "end",
+      "bbox": [
+        74,
+        2122,
+        93,
+        2139
+      ]
+    },
+    {
+      "owner": "port:fb5",
+      "text": "fb5",
+      "role": "port",
+      "x": 93,
+      "y": 2154,
+      "anchor": "end",
+      "bbox": [
+        74,
+        2142,
+        93,
+        2159
+      ]
+    },
+    {
+      "owner": "port:fb6",
+      "text": "fb6",
+      "role": "port",
+      "x": 93,
+      "y": 2174,
+      "anchor": "end",
+      "bbox": [
+        74,
+        2162,
+        93,
+        2179
+      ]
+    },
+    {
+      "owner": "port:fb7",
+      "text": "fb7",
+      "role": "port",
+      "x": 93,
+      "y": 2194,
+      "anchor": "end",
+      "bbox": [
+        74,
+        2182,
+        93,
+        2199
+      ]
+    },
+    {
+      "owner": "port:o0",
+      "text": "o0",
+      "role": "port",
+      "x": 93,
+      "y": 754,
+      "anchor": "end",
+      "bbox": [
+        78,
+        742,
+        93,
+        759
+      ]
+    },
+    {
+      "owner": "port:o1",
+      "text": "o1",
+      "role": "port",
+      "x": 93,
+      "y": 774,
+      "anchor": "end",
+      "bbox": [
+        81,
+        762,
+        93,
+        779
+      ]
+    },
+    {
+      "owner": "port:o2",
+      "text": "o2",
+      "role": "port",
+      "x": 93,
+      "y": 794,
+      "anchor": "end",
+      "bbox": [
+        78,
+        782,
+        93,
+        799
+      ]
+    },
+    {
+      "owner": "port:o3",
+      "text": "o3",
+      "role": "port",
+      "x": 93,
+      "y": 814,
+      "anchor": "end",
+      "bbox": [
+        78,
+        802,
+        93,
+        819
+      ]
+    },
+    {
+      "owner": "port:sa0",
+      "text": "sa0",
+      "role": "port",
+      "x": 93,
+      "y": 834,
+      "anchor": "end",
+      "bbox": [
+        71,
+        822,
+        93,
+        839
+      ]
+    },
+    {
+      "owner": "port:sa1",
+      "text": "sa1",
+      "role": "port",
+      "x": 93,
+      "y": 854,
+      "anchor": "end",
+      "bbox": [
+        73,
+        842,
+        93,
+        859
+      ]
+    },
+    {
+      "owner": "port:sa2",
+      "text": "sa2",
+      "role": "port",
+      "x": 93,
+      "y": 874,
+      "anchor": "end",
+      "bbox": [
+        71,
+        862,
+        93,
+        879
+      ]
+    },
+    {
+      "owner": "port:sa3",
+      "text": "sa3",
+      "role": "port",
+      "x": 93,
+      "y": 894,
+      "anchor": "end",
+      "bbox": [
+        71,
+        882,
+        93,
+        899
+      ]
+    },
+    {
+      "owner": "port:sab0",
+      "text": "sab0",
+      "role": "port",
+      "x": 93,
+      "y": 914,
+      "anchor": "end",
+      "bbox": [
+        63,
+        902,
+        93,
+        919
+      ]
+    },
+    {
+      "owner": "port:sab1",
+      "text": "sab1",
+      "role": "port",
+      "x": 93,
+      "y": 934,
+      "anchor": "end",
+      "bbox": [
+        65,
+        922,
+        93,
+        939
+      ]
+    },
+    {
+      "owner": "port:sab2",
+      "text": "sab2",
+      "role": "port",
+      "x": 93,
+      "y": 954,
+      "anchor": "end",
+      "bbox": [
+        63,
+        942,
+        93,
+        959
+      ]
+    },
+    {
+      "owner": "port:sab3",
+      "text": "sab3",
+      "role": "port",
+      "x": 93,
+      "y": 974,
+      "anchor": "end",
+      "bbox": [
+        63,
+        962,
+        93,
+        979
+      ]
+    },
+    {
+      "owner": "port:sb0",
+      "text": "sb0",
+      "role": "port",
+      "x": 93,
+      "y": 994,
+      "anchor": "end",
+      "bbox": [
+        71,
+        982,
+        93,
+        999
+      ]
+    },
+    {
+      "owner": "port:sb1",
+      "text": "sb1",
+      "role": "port",
+      "x": 93,
+      "y": 1014,
+      "anchor": "end",
+      "bbox": [
+        73,
+        1002,
+        93,
+        1019
+      ]
+    },
+    {
+      "owner": "port:sb2",
+      "text": "sb2",
+      "role": "port",
+      "x": 93,
+      "y": 1034,
+      "anchor": "end",
+      "bbox": [
+        71,
+        1022,
+        93,
+        1039
+      ]
+    },
+    {
+      "owner": "port:sb3",
+      "text": "sb3",
+      "role": "port",
+      "x": 93,
+      "y": 1054,
+      "anchor": "end",
+      "bbox": [
+        71,
+        1042,
+        93,
+        1059
+      ]
+    },
+    {
+      "owner": "port:sbb0",
+      "text": "sbb0",
+      "role": "port",
+      "x": 93,
+      "y": 1074,
+      "anchor": "end",
+      "bbox": [
+        63,
+        1062,
+        93,
+        1079
+      ]
+    },
+    {
+      "owner": "port:sbb1",
+      "text": "sbb1",
+      "role": "port",
+      "x": 93,
+      "y": 1094,
+      "anchor": "end",
+      "bbox": [
+        65,
+        1082,
+        93,
+        1099
+      ]
+    },
+    {
+      "owner": "port:sbb2",
+      "text": "sbb2",
+      "role": "port",
+      "x": 93,
+      "y": 1114,
+      "anchor": "end",
+      "bbox": [
+        63,
+        1102,
+        93,
+        1119
+      ]
+    },
+    {
+      "owner": "port:sbb3",
+      "text": "sbb3",
+      "role": "port",
+      "x": 93,
+      "y": 1134,
+      "anchor": "end",
+      "bbox": [
+        63,
+        1122,
+        93,
+        1139
+      ]
+    },
+    {
+      "owner": "stub:0",
+      "text": "on",
+      "role": "net",
+      "x": 2448,
+      "y": 1474,
+      "anchor": "start",
+      "bbox": [
+        2448,
+        1462,
+        2464,
+        1479
+      ]
+    },
+    {
+      "owner": "stub:1",
+      "text": "op",
+      "role": "net",
+      "x": 2448,
+      "y": 1454,
+      "anchor": "start",
+      "bbox": [
+        2448,
+        1442,
+        2464,
+        1459
+      ]
+    },
+    {
+      "owner": "route:0",
+      "text": "can",
+      "role": "net",
+      "x": 790,
+      "y": 1796,
+      "anchor": "middle",
+      "bbox": [
+        778,
+        1784,
+        802,
+        1801
+      ]
+    },
+    {
+      "owner": "route:1",
+      "text": "cap",
+      "role": "net",
+      "x": 1700,
+      "y": 1816,
+      "anchor": "middle",
+      "bbox": [
+        1688,
+        1804,
+        1712,
+        1821
+      ]
+    },
+    {
+      "owner": "route:2",
+      "text": "cbn",
+      "role": "net",
+      "x": 1520,
+      "y": 1818,
+      "anchor": "middle",
+      "bbox": [
+        1508,
+        1806,
+        1532,
+        1823
+      ]
+    },
+    {
+      "owner": "route:3",
+      "text": "cbp",
+      "role": "net",
+      "x": 2240,
+      "y": 1894,
+      "anchor": "middle",
+      "bbox": [
+        2228,
+        1882,
+        2252,
+        1899
+      ]
+    },
+    {
+      "owner": "route:4",
+      "text": "e0",
+      "role": "net",
+      "x": 905,
+      "y": 656,
+      "anchor": "middle",
+      "bbox": [
+        898,
+        644,
+        913,
+        661
+      ]
+    },
+    {
+      "owner": "route:5",
+      "text": "e1",
+      "role": "net",
+      "x": 871,
+      "y": 662,
+      "anchor": "middle",
+      "bbox": [
+        865,
+        650,
+        877,
+        667
+      ]
+    },
+    {
+      "owner": "route:6",
+      "text": "e2",
+      "role": "net",
+      "x": 885,
+      "y": 704,
+      "anchor": "middle",
+      "bbox": [
+        878,
+        692,
+        893,
+        709
+      ]
+    },
+    {
+      "owner": "route:7",
+      "text": "e3",
+      "role": "net",
+      "x": 875,
+      "y": 724,
+      "anchor": "middle",
+      "bbox": [
+        868,
+        712,
+        883,
+        729
+      ]
+    },
+    {
+      "owner": "route:8",
+      "text": "f0",
+      "role": "net",
+      "x": 765,
+      "y": 1876,
+      "anchor": "middle",
+      "bbox": [
+        759,
+        1864,
+        771,
+        1881
+      ]
+    },
+    {
+      "owner": "route:9",
+      "text": "f1",
+      "role": "net",
+      "x": 731,
+      "y": 1882,
+      "anchor": "middle",
+      "bbox": [
+        727,
+        1870,
+        736,
+        1887
+      ]
+    },
+    {
+      "owner": "route:10",
+      "text": "f2",
+      "role": "net",
+      "x": 745,
+      "y": 1880,
+      "anchor": "middle",
+      "bbox": [
+        739,
+        1868,
+        751,
+        1885
+      ]
+    },
+    {
+      "owner": "route:11",
+      "text": "f3",
+      "role": "net",
+      "x": 735,
+      "y": 1944,
+      "anchor": "middle",
+      "bbox": [
+        729,
+        1932,
+        741,
+        1949
+      ]
+    },
+    {
+      "owner": "route:12",
+      "text": "f4",
+      "role": "net",
+      "x": 725,
+      "y": 1964,
+      "anchor": "middle",
+      "bbox": [
+        719,
+        1952,
+        731,
+        1969
+      ]
+    },
+    {
+      "owner": "route:13",
+      "text": "f5",
+      "role": "net",
+      "x": 715,
+      "y": 1984,
+      "anchor": "middle",
+      "bbox": [
+        709,
+        1972,
+        721,
+        1989
+      ]
+    },
+    {
+      "owner": "route:14",
+      "text": "f6",
+      "role": "net",
+      "x": 705,
+      "y": 2004,
+      "anchor": "middle",
+      "bbox": [
+        699,
+        1992,
+        711,
+        2009
+      ]
+    },
+    {
+      "owner": "route:15",
+      "text": "f7",
+      "role": "net",
+      "x": 695,
+      "y": 2024,
+      "anchor": "middle",
+      "bbox": [
+        689,
+        2012,
+        701,
+        2029
+      ]
+    },
+    {
+      "owner": "route:16",
+      "text": "fb0",
+      "role": "net",
+      "x": 685,
+      "y": 2044,
+      "anchor": "middle",
+      "bbox": [
+        676,
+        2032,
+        695,
+        2049
+      ]
+    },
+    {
+      "owner": "route:17",
+      "text": "fb1",
+      "role": "net",
+      "x": 675,
+      "y": 2064,
+      "anchor": "middle",
+      "bbox": [
+        667,
+        2052,
+        684,
+        2069
+      ]
+    },
+    {
+      "owner": "route:18",
+      "text": "fb2",
+      "role": "net",
+      "x": 665,
+      "y": 2084,
+      "anchor": "middle",
+      "bbox": [
+        656,
+        2072,
+        675,
+        2089
+      ]
+    },
+    {
+      "owner": "route:19",
+      "text": "fb3",
+      "role": "net",
+      "x": 655,
+      "y": 2104,
+      "anchor": "middle",
+      "bbox": [
+        646,
+        2092,
+        665,
+        2109
+      ]
+    },
+    {
+      "owner": "route:20",
+      "text": "fb4",
+      "role": "net",
+      "x": 645,
+      "y": 2124,
+      "anchor": "middle",
+      "bbox": [
+        636,
+        2112,
+        655,
+        2129
+      ]
+    },
+    {
+      "owner": "route:21",
+      "text": "fb5",
+      "role": "net",
+      "x": 635,
+      "y": 2144,
+      "anchor": "middle",
+      "bbox": [
+        626,
+        2132,
+        645,
+        2149
+      ]
+    },
+    {
+      "owner": "route:22",
+      "text": "fb6",
+      "role": "net",
+      "x": 625,
+      "y": 2164,
+      "anchor": "middle",
+      "bbox": [
+        616,
+        2152,
+        635,
+        2169
+      ]
+    },
+    {
+      "owner": "route:23",
+      "text": "fb7",
+      "role": "net",
+      "x": 615,
+      "y": 2228,
+      "anchor": "middle",
+      "bbox": [
+        606,
+        2216,
+        625,
+        2233
+      ]
+    },
+    {
+      "owner": "route:24",
+      "text": "mixn",
+      "role": "net",
+      "x": 1149,
+      "y": 2200,
+      "anchor": "start",
+      "bbox": [
+        1149,
+        2188,
+        1181,
+        2205
+      ]
+    },
+    {
+      "owner": "route:25",
+      "text": "mixp",
+      "role": "net",
+      "x": 1565,
+      "y": 2198,
+      "anchor": "middle",
+      "bbox": [
+        1549,
+        2186,
+        1581,
+        2203
+      ]
+    },
+    {
+      "owner": "route:26",
+      "text": "o0",
+      "role": "net",
+      "x": 1455,
+      "y": 744,
+      "anchor": "middle",
+      "bbox": [
+        1448,
+        732,
+        1463,
+        749
+      ]
+    },
+    {
+      "owner": "route:27",
+      "text": "o1",
+      "role": "net",
+      "x": 1445,
+      "y": 764,
+      "anchor": "middle",
+      "bbox": [
+        1439,
+        752,
+        1451,
+        769
+      ]
+    },
+    {
+      "owner": "route:28",
+      "text": "o2",
+      "role": "net",
+      "x": 1435,
+      "y": 784,
+      "anchor": "middle",
+      "bbox": [
+        1428,
+        772,
+        1443,
+        789
+      ]
+    },
+    {
+      "owner": "route:29",
+      "text": "o3",
+      "role": "net",
+      "x": 1425,
+      "y": 804,
+      "anchor": "middle",
+      "bbox": [
+        1418,
+        792,
+        1433,
+        809
+      ]
+    },
+    {
+      "owner": "route:30",
+      "text": "sa0",
+      "role": "net",
+      "x": 865,
+      "y": 824,
+      "anchor": "middle",
+      "bbox": [
+        854,
+        812,
+        876,
+        829
+      ]
+    },
+    {
+      "owner": "route:31",
+      "text": "sa1",
+      "role": "net",
+      "x": 855,
+      "y": 844,
+      "anchor": "middle",
+      "bbox": [
+        845,
+        832,
+        865,
+        849
+      ]
+    },
+    {
+      "owner": "route:32",
+      "text": "sa2",
+      "role": "net",
+      "x": 845,
+      "y": 864,
+      "anchor": "middle",
+      "bbox": [
+        834,
+        852,
+        856,
+        869
+      ]
+    },
+    {
+      "owner": "route:33",
+      "text": "sa3",
+      "role": "net",
+      "x": 835,
+      "y": 884,
+      "anchor": "middle",
+      "bbox": [
+        824,
+        872,
+        846,
+        889
+      ]
+    },
+    {
+      "owner": "route:34",
+      "text": "sab0",
+      "role": "net",
+      "x": 825,
+      "y": 904,
+      "anchor": "middle",
+      "bbox": [
+        810,
+        892,
+        840,
+        909
+      ]
+    },
+    {
+      "owner": "route:35",
+      "text": "sab1",
+      "role": "net",
+      "x": 815,
+      "y": 924,
+      "anchor": "middle",
+      "bbox": [
+        801,
+        912,
+        829,
+        929
+      ]
+    },
+    {
+      "owner": "route:36",
+      "text": "sab2",
+      "role": "net",
+      "x": 805,
+      "y": 944,
+      "anchor": "middle",
+      "bbox": [
+        790,
+        932,
+        820,
+        949
+      ]
+    },
+    {
+      "owner": "route:37",
+      "text": "sab3",
+      "role": "net",
+      "x": 795,
+      "y": 964,
+      "anchor": "middle",
+      "bbox": [
+        780,
+        952,
+        810,
+        969
+      ]
+    },
+    {
+      "owner": "route:38",
+      "text": "sb0",
+      "role": "net",
+      "x": 1415,
+      "y": 984,
+      "anchor": "middle",
+      "bbox": [
+        1404,
+        972,
+        1426,
+        989
+      ]
+    },
+    {
+      "owner": "route:39",
+      "text": "sb1",
+      "role": "net",
+      "x": 1405,
+      "y": 1004,
+      "anchor": "middle",
+      "bbox": [
+        1395,
+        992,
+        1415,
+        1009
+      ]
+    },
+    {
+      "owner": "route:40",
+      "text": "sb2",
+      "role": "net",
+      "x": 1395,
+      "y": 1024,
+      "anchor": "middle",
+      "bbox": [
+        1384,
+        1012,
+        1406,
+        1029
+      ]
+    },
+    {
+      "owner": "route:41",
+      "text": "sb3",
+      "role": "net",
+      "x": 1385,
+      "y": 1044,
+      "anchor": "middle",
+      "bbox": [
+        1374,
+        1032,
+        1396,
+        1049
+      ]
+    },
+    {
+      "owner": "route:42",
+      "text": "sbb0",
+      "role": "net",
+      "x": 1375,
+      "y": 1064,
+      "anchor": "middle",
+      "bbox": [
+        1360,
+        1052,
+        1390,
+        1069
+      ]
+    },
+    {
+      "owner": "route:43",
+      "text": "sbb1",
+      "role": "net",
+      "x": 1365,
+      "y": 1084,
+      "anchor": "middle",
+      "bbox": [
+        1351,
+        1072,
+        1379,
+        1089
+      ]
+    },
+    {
+      "owner": "route:44",
+      "text": "sbb2",
+      "role": "net",
+      "x": 1355,
+      "y": 1104,
+      "anchor": "middle",
+      "bbox": [
+        1340,
+        1092,
+        1370,
+        1109
+      ]
+    },
+    {
+      "owner": "route:45",
+      "text": "sbb3",
+      "role": "net",
+      "x": 1345,
+      "y": 1168,
+      "anchor": "middle",
+      "bbox": [
+        1330,
+        1156,
+        1360,
+        1173
+      ]
+    },
+    {
+      "owner": "rail:0",
+      "text": "vdd",
+      "role": "power",
+      "x": 3208,
+      "y": 104,
+      "anchor": "start",
+      "bbox": [
+        3208,
+        92,
+        3228,
+        109
+      ]
+    },
+    {
+      "owner": "marker:0",
+      "text": "vdd",
+      "role": "power",
+      "x": 910,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        910,
+        222,
+        930,
+        239
+      ]
+    },
+    {
+      "owner": "marker:1",
+      "text": "vdd",
+      "role": "power",
+      "x": 1820,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        1820,
+        222,
+        1840,
+        239
+      ]
+    },
+    {
+      "owner": "marker:2",
+      "text": "vdd",
+      "role": "power",
+      "x": 2390,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        2390,
+        222,
+        2410,
+        239
+      ]
+    },
+    {
+      "owner": "marker:3",
+      "text": "vdd",
+      "role": "power",
+      "x": 2920,
+      "y": 234,
+      "anchor": "start",
+      "bbox": [
+        2920,
+        222,
+        2940,
+        239
+      ]
+    },
+    {
+      "owner": "marker:4",
+      "text": "vdd",
+      "role": "power",
+      "x": 910,
+      "y": 1254,
+      "anchor": "start",
+      "bbox": [
+        910,
+        1242,
+        930,
+        1259
+      ]
+    },
+    {
+      "owner": "marker:5",
+      "text": "vdd",
+      "role": "power",
+      "x": 1820,
+      "y": 1254,
+      "anchor": "start",
+      "bbox": [
+        1820,
+        1242,
+        1840,
+        1259
+      ]
+    },
+    {
+      "owner": "marker:6",
+      "text": "vdd",
+      "role": "power",
+      "x": 2360,
+      "y": 1424,
+      "anchor": "end",
+      "bbox": [
+        2340,
+        1412,
+        2360,
+        1429
+      ]
+    }
+  ],
+  "implicit_ties": [],
+  "viewbox": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "markers": [
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        900,
+        240
+      ],
+      "tip": [
+        900,
+        230
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        1810,
+        240
+      ],
+      "tip": [
+        1810,
+        230
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        2380,
+        240
+      ],
+      "tip": [
+        2380,
+        230
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        2910,
+        240
+      ],
+      "tip": [
+        2910,
+        230
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        900,
+        1260
+      ],
+      "tip": [
+        900,
+        1250
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        1810,
+        1260
+      ],
+      "tip": [
+        1810,
+        1250
+      ]
+    },
+    {
+      "net": "vdd",
+      "role": "power",
+      "anchor": [
+        2380,
+        1430
+      ],
+      "tip": [
+        2380,
+        1420
+      ]
+    }
+  ],
+  "route_labels": [
+    [
+      "can",
+      [
+        790,
+        1810
+      ]
+    ],
+    [
+      "cap",
+      [
+        1700,
+        1830
+      ]
+    ],
+    [
+      "cbn",
+      [
+        1520,
+        1850
+      ]
+    ],
+    [
+      "cbp",
+      [
+        2240,
+        1870
+      ]
+    ],
+    [
+      "e0",
+      [
+        905,
+        670
+      ]
+    ],
+    [
+      "e1",
+      [
+        895,
+        690
+      ]
+    ],
+    [
+      "e2",
+      [
+        885,
+        710
+      ]
+    ],
+    [
+      "e3",
+      [
+        875,
+        730
+      ]
+    ],
+    [
+      "f0",
+      [
+        765,
+        1890
+      ]
+    ],
+    [
+      "f1",
+      [
+        755,
+        1910
+      ]
+    ],
+    [
+      "f2",
+      [
+        745,
+        1930
+      ]
+    ],
+    [
+      "f3",
+      [
+        735,
+        1950
+      ]
+    ],
+    [
+      "f4",
+      [
+        725,
+        1970
+      ]
+    ],
+    [
+      "f5",
+      [
+        715,
+        1990
+      ]
+    ],
+    [
+      "f6",
+      [
+        705,
+        2010
+      ]
+    ],
+    [
+      "f7",
+      [
+        695,
+        2030
+      ]
+    ],
+    [
+      "fb0",
+      [
+        685,
+        2050
+      ]
+    ],
+    [
+      "fb1",
+      [
+        675,
+        2070
+      ]
+    ],
+    [
+      "fb2",
+      [
+        665,
+        2090
+      ]
+    ],
+    [
+      "fb3",
+      [
+        655,
+        2110
+      ]
+    ],
+    [
+      "fb4",
+      [
+        645,
+        2130
+      ]
+    ],
+    [
+      "fb5",
+      [
+        635,
+        2150
+      ]
+    ],
+    [
+      "fb6",
+      [
+        625,
+        2170
+      ]
+    ],
+    [
+      "fb7",
+      [
+        615,
+        2190
+      ]
+    ],
+    [
+      "mixn",
+      [
+        1120,
+        2210
+      ]
+    ],
+    [
+      "mixp",
+      [
+        1565,
+        2230
+      ]
+    ],
+    [
+      "o0",
+      [
+        1455,
+        750
+      ]
+    ],
+    [
+      "o1",
+      [
+        1445,
+        770
+      ]
+    ],
+    [
+      "o2",
+      [
+        1435,
+        790
+      ]
+    ],
+    [
+      "o3",
+      [
+        1425,
+        810
+      ]
+    ],
+    [
+      "sa0",
+      [
+        865,
+        830
+      ]
+    ],
+    [
+      "sa1",
+      [
+        855,
+        850
+      ]
+    ],
+    [
+      "sa2",
+      [
+        845,
+        870
+      ]
+    ],
+    [
+      "sa3",
+      [
+        835,
+        890
+      ]
+    ],
+    [
+      "sab0",
+      [
+        825,
+        910
+      ]
+    ],
+    [
+      "sab1",
+      [
+        815,
+        930
+      ]
+    ],
+    [
+      "sab2",
+      [
+        805,
+        950
+      ]
+    ],
+    [
+      "sab3",
+      [
+        795,
+        970
+      ]
+    ],
+    [
+      "sb0",
+      [
+        1415,
+        990
+      ]
+    ],
+    [
+      "sb1",
+      [
+        1405,
+        1010
+      ]
+    ],
+    [
+      "sb2",
+      [
+        1395,
+        1030
+      ]
+    ],
+    [
+      "sb3",
+      [
+        1385,
+        1050
+      ]
+    ],
+    [
+      "sbb0",
+      [
+        1375,
+        1070
+      ]
+    ],
+    [
+      "sbb1",
+      [
+        1365,
+        1090
+      ]
+    ],
+    [
+      "sbb2",
+      [
+        1355,
+        1110
+      ]
+    ],
+    [
+      "sbb3",
+      [
+        1345,
+        1130
+      ]
+    ]
+  ],
+  "stub_port_circles": [
+    true,
+    true
+  ]
+}
